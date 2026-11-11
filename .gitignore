@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# captures enregistrees pendant une session (les captures annotees restent suivies)
+captures/session_*
+# sorties d'outils
+eval_out/
+_debug_overlay.png
+rapports/*.json
+!rapports/.gitkeep
+# modeles de rangs appris automatiquement, en attente de validation
+backend/vision/templates/pending/

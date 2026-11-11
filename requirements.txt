@@ -1,0 +1,11 @@
+fastapi==0.162.1
+uvicorn==0.54.0
+websockets==17.4
+pydantic==2.14.3
+opencv-python==5.0.0.93
+numpy==2.5.4
+pytesseract==0.3.13
+mss==10.2.0
+pillow==13.0.0
+# + le binaire Tesseract-OCR (Windows : https://github.com/UB-Mannheim/tesseract/wiki),
+#   detecte automatiquement dans C:\Program Files\Tesseract-OCR ou via TESSERACT_CMD

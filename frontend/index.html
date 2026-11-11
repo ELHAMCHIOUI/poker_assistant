@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenGTO Hero</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">◆</span>
+      <span class="brand-name">OpenGTO<span class="brand-dot">·</span>Hero</span>
+    </div>
+    <div class="pills" id="pills">
+      <span class="pill" id="pill-ws"><i class="dot"></i><span>Déconnecté</span></span>
+      <span class="pill" id="pill-src">—</span>
+      <span class="pill mono" id="pill-fps">— fps</span>
+      <span class="pill mono" id="pill-hz">— Hz</span>
+      <span class="pill mono" id="pill-ms">— ms</span>
+    </div>
+  </header>
+
+  <div id="alert" class="alert hidden"></div>
+
+  <main class="layout">
+    <!-- ===================== colonne 1 : flux + table ===================== -->
+    <section class="col col-live">
+      <div class="card">
+        <div class="card-head">
+          <h2>Flux direct</h2>
+          <div class="head-actions">
+            <label class="switch" title="Calque de détection">
+              <input type="checkbox" id="tg-overlay"><span class="slider"></span><span class="switch-label">Calque</span>
+            </label>
+            <button class="btn ghost sm" id="btn-select" title="Tracer la zone de la table sur le flux">Zone</button>
+            <button class="btn ghost sm" id="btn-full" title="Revenir à l'écran complet">Écran</button>
+            <button class="btn sm" id="btn-snap" title="Enregistrer l'image courante dans le dossier captures/">Capture</button>
+          </div>
+        </div>
+        <div class="stream-wrap" id="stream-wrap">
+          <img id="stream" alt="Flux de la table">
+          <div id="sel-rect" class="sel-rect hidden"></div>
+          <div class="stream-empty" id="stream-empty">En attente du flux…</div>
+          <div class="stream-hint hidden" id="sel-hint">Glissez pour encadrer la table</div>
+        </div>
+        <div class="vision-line mono" id="vision-line">—</div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Table</h2>
+          <span class="muted mono" id="table-meta">—</span>
+        </div>
+        <svg id="table-svg" viewBox="0 0 600 340" role="img" aria-label="Schéma de la table"></svg>
+      </div>
+    </section>
+
+    <!-- ===================== colonne 2 : matrice ===================== -->
+    <section class="col col-matrix">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Stratégie</h2>
+            <div class="spot-label" id="spot-label">—</div>
+          </div>
+          <div class="legend" id="legend">
+            <span><i class="sw raise"></i><b id="lg-raise">Raise</b></span>
+            <span><i class="sw call"></i><b id="lg-call">Call</b></span>
+            <span><i class="sw fold"></i><b id="lg-fold">Fold</b></span>
+          </div>
+        </div>
+        <div class="matrix" id="matrix"></div>
+        <div class="matrix-foot">
+          <div class="cell-info mono" id="cell-info">Survolez une main</div>
+          <div class="muted small" id="spot-note"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== colonne 3 : action + réglages ===================== -->
+    <section class="col col-side">
+      <div class="card action-card">
+        <div class="hero-row">
+          <div class="hero-cards" id="hero-cards"></div>
+          <div class="hero-meta">
+            <div class="hand-class" id="hand-class">—</div>
+            <div class="hand-rank" id="hand-rank">—</div>
+            <div class="muted small" id="hand-made"></div>
+          </div>
+        </div>
+        <div class="primary" id="primary">
+          <div class="primary-label">EN ATTENTE</div>
+          <div class="primary-sub muted">Aucune main détectée</div>
+        </div>
+        <div class="actions" id="actions"></div>
+        <div class="kpis">
+          <div class="kpi"><span>Équité</span><b id="k-eq">—</b><small id="k-eq-l"></small></div>
+          <div class="kpi"><span>Pot</span><b id="k-pot">—</b><small id="k-street"></small></div>
+          <div class="kpi"><span>Cote</span><b id="k-odds">—</b><small>à payer</small></div>
+        </div>
+        <div class="summary mono" id="summary">—</div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>Spot</h2><span class="muted small">appliqué en direct</span></div>
+        <div class="field">
+          <label>Format</label>
+          <div class="seg" id="seg-size">
+            <button data-v="6">6-max</button><button data-v="8">8-max</button>
+          </div>
+        </div>
+        <div class="field">
+          <label>Position du héros <span class="muted" id="pos-src"></span></label>
+          <div class="pos-grid" id="pos-grid"></div>
+          <label class="switch" style="margin-top:8px;display:inline-flex">
+            <input type="checkbox" id="tg-autopos"><span class="slider"></span><span class="switch-label">Position auto (bouton D)</span>
+          </label>
+        </div>
+        <div class="field">
+          <label for="sel-scenario">Scénario préflop</label>
+          <select id="sel-scenario">
+            <option value="auto">Auto (selon la mise à payer)</option>
+            <option value="RFI">Open (RFI)</option>
+            <option value="vs_open">Face à un open</option>
+            <option value="vs_3bet">Face à un 3-bet</option>
+          </select>
+        </div>
+        <div class="field two">
+          <div>
+            <label for="sel-opener">Ouvreur</label>
+            <select id="sel-opener"></select>
+          </div>
+          <div>
+            <label for="in-facing">Mise à payer (BB)</label>
+            <input id="in-facing" type="number" min="0" step="0.5" value="0">
+          </div>
+        </div>
+        <div class="chips" id="facing-chips">
+          <button data-v="0">0</button><button data-v="2.5">2.5</button><button data-v="3">3</button>
+          <button data-v="9">9</button><button data-v="22">22</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>Capture</h2><span class="muted small" id="tess"></span></div>
+        <div class="field two">
+          <div>
+            <label for="sel-monitor">Écran</label>
+            <select id="sel-monitor"></select>
+          </div>
+          <div>
+            <label for="in-bb">Big blind (€)</label>
+            <input id="in-bb" type="number" min="0.01" step="0.01" value="0.10">
+          </div>
+        </div>
+        <div class="field">
+          <label for="sel-window">Fenêtre ciblée</label>
+          <div class="inline">
+            <select id="sel-window"><option value="">— choisir une fenêtre —</option></select>
+            <button class="btn sm" id="btn-winrefresh" title="Rafraîchir la liste">↻</button>
+            <button class="btn sm" id="btn-window">Suivre</button>
+          </div>
+          <div class="muted small" id="win-hint">La fenêtre ne doit pas être réduite ; elle peut être recouverte.</div>
+        </div>
+        <div class="field two">
+          <div>
+            <label for="in-hz">Analyse max (Hz)</label>
+            <input id="in-hz" type="number" min="0.2" max="10" step="0.5" value="3">
+          </div>
+          <div>
+            <label for="in-thr">Seuil MSE</label>
+            <input id="in-thr" type="number" min="0" step="0.5" value="6">
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <label class="switch" title="Une image PNG + sa lecture JSON à chaque nouvelle main ou street, dans captures/">
+            <input type="checkbox" id="tg-autosave"><span class="slider"></span><span class="switch-label">Enregistrer à chaque main / street</span>
+          </label>
+          <label class="switch">
+            <input type="checkbox" id="tg-4color"><span class="slider"></span><span class="switch-label">Jeu 4 couleurs</span>
+          </label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

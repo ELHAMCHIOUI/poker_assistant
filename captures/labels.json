@@ -1,0 +1,59 @@
+{
+  "_doc": "Verite terrain. board/hero : de gauche a droite, null = carte cachee (non evaluee). hero_position : verifiee par les blindes posees sur la table. Un champ absent ou null n'est pas evalue. crop = [x0, y0, x1, y1] pour les copies d'ecran de l'interface.",
+  "Capture d'écran 2026-11-07 162930.png": {
+    "board": ["Ah", "3d", null], "hero": [], "pot": 0.67, "opponents": 2,
+    "note": "3e carte du board masquee par l'infobulle 'En attente de la Big Blind'"
+  },
+  "Capture d'écran 2026-11-07 165126.png": {
+    "board": ["5c", "4s", "6c"], "hero": ["3h", "Jh"], "pot": 0.12, "opponents": 1, "hero_position": "BB"
+  },
+  "Capture d'écran 2026-11-07 165127.png": {
+    "board": ["5c", "4s", "6c"], "hero": ["3h", "Jh"], "pot": 0.12, "opponents": 1, "hero_position": "BB"
+  },
+  "Capture d’écran (24).png": {
+    "board": ["Ac", "6c", "Ad", "5s"], "hero": ["Qd", "Ah"], "pot": 1.45, "opponents": 3
+  },
+  "Capture d’écran (27).png": {
+    "board": [], "hero": ["3h", "Jh"], "pot": 0.12, "opponents": 1, "hero_position": "BB",
+    "note": "donneur scorpion1319 ; SB TheBakerBio 0,02, BB hero 0,05"
+  },
+  "Capture d’écran (28).png": {
+    "board": ["5c", "4s", "6c"], "hero": ["3h", "Jh"], "pot": 0.12, "opponents": 1, "hero_position": "BB"
+  },
+  "Capture d’écran (29).png": {
+    "board": [], "hero": ["Jh", "As"], "pot": 0.07, "opponents": 4, "hero_position": "SB",
+    "note": "donneur TheBakerBio ; SB hero 0,02, BB mergezkeb25 0,05"
+  },
+  "Capture d’écran (30).png": {
+    "board": [], "hero": ["Jh", "As"], "pot": 0.20, "opponents": 3, "hero_position": "SB"
+  },
+  "Capture d’écran (31).png": {
+    "board": [], "hero": ["9s", "8d"], "pot": 0.12, "opponents": 5, "hero_position": "BTN",
+    "note": "donneur hero ; SB mergezkeb25 0,02, BB MaRiE-sTuArT 0,05"
+  },
+  "Capture d’écran (32).png": {
+    "board": [], "hero": ["9s", "8d"], "pot": 0.17, "opponents": 4, "hero_position": "BTN"
+  },
+  "Capture d’écran (33).png": {
+    "board": ["7s", "8d", "6d", "6c"], "hero": ["Kc", "6h"], "pot": 0.79, "opponents": 1, "hero_position": "BTN",
+    "note": "deux montants sur la meme ligne : Pot total 0,79 et jetons 0,24"
+  },
+  "Capture d’écran (34).png": {
+    "board": [], "hero": ["Kc", "Ah"], "pot": 0.07, "opponents": 2, "hero_position": "BTN",
+    "note": "3 joueurs ; donneur hero ; SB yohannb16 0,02, BB spules 0,05"
+  },
+  "Capture d’écran (35).png": {
+    "board": [], "hero": ["Kc", "Ah"], "pot": 0.20, "opponents": 1, "hero_position": "BTN"
+  },
+  "Capture d’écran (36).png": {
+    "board": [], "hero": ["Kc", "Ah"], "pot": 0.20, "opponents": 1, "hero_position": "BTN"
+  },
+  "Capture d’écran (37).png": {
+    "board": ["7h", "2s", "6d", "Qd"], "hero": ["5s", "4s"], "pot": 0.22, "opponents": 1, "hero_position": "BB",
+    "note": "3 joueurs ; donneur yohannb16, SB spules, BB hero"
+  },
+  "Capture d’écran (38).png": {
+    "board": [], "hero": ["Td", "Ad"], "pot": 0.07, "opponents": 2, "hero_position": "SB",
+    "note": "rang 10 ; donneur spules ; SB hero 0,02, BB yohannb16 0,05"
+  }
+}
