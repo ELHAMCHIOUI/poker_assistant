@@ -31,8 +31,9 @@ class Spot:
     scenario: str = "auto"                         # auto | RFI | vs_open | vs_3bet
     opener: str = "CO"
     facing_bet_bb: float = 0.0                     # mise a payer (0 = personne n'a mise)
-    stack_bb: float = 100.0
+    stack_bb: float = 100.0                        # tapis effectif restant (hors mises deja posees)
     iters: int = 6000
+    villain_position: str = None                   # position de l'adversaire principal (si connue)
 
 
 def _sig(x):
@@ -96,9 +97,16 @@ class Solver:
             key = f"VS_OPEN:BB:{g}"
             return ("w", key, "call"), "vs range de defense BB (call)"
         if scenario == "vs_3bet":
-            g = opener_group(spot.position)
-            key = f"VS_OPEN:BB:{g if g != 'SB' else 'SB'}"
-            return ("w", key, "raise"), "vs range de 3-bet"
+            # Range de 3-bet du VRAI 3-betteur : son chart "face a l'open" contre
+            # la position du hero. Inconnu (ou incoherent : il doit parler apres
+            # l'ouvreur) -> la BB, cas le plus frequent.
+            order = POSITIONS[size]
+            vp = spot.villain_position
+            if (vp not in order or spot.position not in order
+                    or order.index(vp) <= order.index(spot.position)):
+                vp = "BB"
+            key = self.book.resolve(size, vp, "vs_open", spot.position)[0]
+            return ("w", key, "raise"), f"vs range de 3-bet {vp}"
         return None, "vs main aleatoire"
 
     def _weights(self, model):
@@ -106,6 +114,17 @@ class Solver:
             return None
         _, key, part = model
         return self.book.weights(key, part)
+
+    @staticmethod
+    def _cap(size, stack):
+        """Borne une mise au tapis. -> (taille, est_all_in).
+
+        Au-dela de 60 % du tapis, miser revient a s'engager : on pousse tout.
+        """
+        stack = max(0.0, float(stack))
+        if size >= 0.6 * stack:
+            return round(stack, 2), True
+        return size, False
 
     # ---------------------------------------------------------------- entree principale
     def solve(self, spot):
@@ -139,9 +158,10 @@ class Solver:
         scenario = self._scenario(spot)
         key, chart, label, note = self.book.resolve(spot.table_size, spot.position,
                                                     scenario, spot.opener)
-        if key and key.startswith("VS_OPEN:BB:SB") and scenario == "RFI":
-            scenario = "vs_open"
         pos = spot.position
+        if scenario == "RFI" and pos == "BB":
+            # Personne n'a relance : la BB a deja paye, elle checke ou relance.
+            return self._bb_option(spot, hero)
         oop = pos in ("SB", "BB")
         posted = {"SB": 0.5, "BB": 1.0}.get(pos, 0.0)
         size_t = 8 if spot.table_size >= 7 else 6
@@ -172,6 +192,13 @@ class Solver:
             mlabels = {"raise": f"4-bet {_fmt_bb(size)}", "call": "Call", "fold": "Fold"}
             fe = 0.5
             to_call = max(0.0, three - (3.0 if pos == "SB" else 2.5))
+        # Tapis : aucune relance au-dela du tapis effectif (blinde posee comprise).
+        total = spot.stack_bb + posted
+        size, allin = self._cap(size, total)
+        if allin:
+            names = (f"ALL-IN {_fmt_bb(size)} BB",) + names[1:]
+            mlabels = dict(mlabels, **{"raise": f"All-in {_fmt_bb(size)}"})
+        to_call = min(to_call, spot.stack_bb)
 
         res = {
             "street": "preflop", "valid": hero is not None, "message": "",
@@ -206,6 +233,44 @@ class Solver:
         ]
         res.update(hand_class=hc, actions=acts, equity=round(e, 4),
                    equity_label=model_label,
+                   hand=eq.describe_hand(hero, []))
+        self._finish(res)
+        return res
+
+    def _bb_option(self, spot, hero):
+        """BB sans relance devant elle : check gratuit ou relance d'isolation."""
+        size_t = 8 if spot.table_size >= 7 else 6
+        iso = self.book.charts["VS_OPEN:BB:SB"]
+        chart = {h: [f[0], round(1.0 - f[0], 3), 0.0] for h, f in iso.items()}
+        pot = spot.pot_bb or 2.0
+        size, allin = self._cap(4.0, spot.stack_bb + 1.0)
+        name = f"{'ALL-IN' if allin else 'RAISE'} {_fmt_bb(size)} BB"
+        mlabels = {"raise": f"Raise {_fmt_bb(size)}", "call": "Check", "fold": "Fold"}
+        res = {
+            "street": "preflop", "valid": hero is not None, "message": "",
+            "board": [], "matrix": chart, "matrix_labels": mlabels,
+            "spot": {"label": f"BB sans relance (check / raise) - {size_t}-max",
+                     "key": "BB_OPTION", "note": "Le check est gratuit : aucune main ne se couche",
+                     "scenario": "bb_option", "position": "BB", "opener": None,
+                     "table_size": size_t, "n_opp": spot.n_opp},
+            "pot_bb": round(pot, 2), "facing_bet_bb": 0.0, "pot_odds": None,
+            "hero_cards": hero or [], "hand_class": None, "actions": [], "primary": None,
+            "summary": "En attente des cartes du hero", "equity": None,
+            "texture": None, "hand": None,
+        }
+        if hero is None:
+            return res
+        hc = hand_class(*hero)
+        r, c, _ = chart[hc]
+        e = self._cache.get_or(("pre", tuple(hero), None, spot.n_opp),
+                               lambda: eq.equity(hero, (), spot.n_opp, None,
+                                                 iters=spot.iters, rng=self.rng))
+        invest = size - 1.0
+        ev_raise = 0.5 * pot + 0.5 * (e * 0.9 * 0.78 * (pot + 2 * invest) - invest)
+        acts = [self._act("raise", name, r, size, size / pot * 100, ev_raise),
+                self._act("call", "CHECK", c, None, None, e * 0.78 * pot)]
+        res.update(hand_class=hc, actions=acts, equity=round(e, 4),
+                   equity_label=f"vs {spot.n_opp} main(s) aleatoire(s)",
                    hand=eq.describe_hand(hero, []))
         self._finish(res)
         return res
@@ -250,14 +315,15 @@ class Solver:
         bet_in = spot.facing_bet_bb or 0.0
 
         if facing:
-            size = round(3 * bet_in, 1)
+            bet_in = min(bet_in, spot.stack_bb)
+            size, allin = self._cap(round(3 * bet_in, 1), spot.stack_bb)
             mlabels = {"raise": f"Raise {_fmt_bb(size)}", "call": "Call", "fold": "Fold"}
-            names = (f"RAISE {_fmt_bb(size)} BB", "CALL", "FOLD")
+            names = (f"{'ALL-IN' if allin else 'RAISE'} {_fmt_bb(size)} BB", "CALL", "FOLD")
         else:
             pct = 75 if street == "river" else (33 if wet < 0.3 else 50 if wet < 0.55 else 75)
-            size = round(pot * pct / 100.0, 1)
-            mlabels = {"raise": f"Bet {pct}%", "call": "Check", "fold": "Fold"}
-            names = (f"BET {pct}% POT", "CHECK", "FOLD")
+            size, allin = self._cap(round(pot * pct / 100.0, 1), spot.stack_bb)
+            mlabels = {"raise": "All-in" if allin else f"Bet {pct}%", "call": "Check", "fold": "Fold"}
+            names = (f"ALL-IN {_fmt_bb(size)} BB" if allin else f"BET {pct}% POT", "CHECK", "FOLD")
 
         ckey = ("post", tuple(board), spot.n_opp, model)
         eqs = self._cache.get_or(ckey, lambda: eq.class_equities(

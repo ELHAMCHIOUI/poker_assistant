@@ -321,6 +321,33 @@ def hand_rank(hero_cards, board=()):
     return out
 
 
+def _straight_hi(ranks):
+    """Rang haut de la meilleure quinte contenue dans un ensemble de rangs, ou -1."""
+    m = 0
+    for r in ranks:
+        m |= 1 << r
+    return int(STRAIGHT_HI[m])
+
+
+def _straight_draw(all_ranks, board_ranks):
+    """Type de tirage quinte, d'apres les rangs qui completent VRAIMENT une quinte.
+
+    Un rang ne compte que si la quinte obtenue depasse celle que le board
+    ferait seul avec la meme carte (sinon le tirage appartient a tout le monde).
+    2 rangs gagnants + 4 cartes consecutives = bilateral ; 2 rangs sans
+    4 consecutives = double ventral ; 1 rang = ventral (AKQJ et A234 compris :
+    une seule carte les complete).
+    """
+    outs = [r for r in range(13) if r not in all_ranks
+            and _straight_hi(all_ranks | {r}) > _straight_hi(board_ranks | {r})]
+    if not outs:
+        return None
+    if len(outs) == 1:
+        return "Tirage quinte ventral"
+    consecutive = any(all(r in all_ranks for r in range(lo, lo + 4)) for lo in range(0, 10))
+    return "Tirage quinte bilatéral" if consecutive else "Tirage quinte double ventral"
+
+
 def describe_hand(hero_cards, board):
     """Categorie de la main faite + tirages, pour l'affichage."""
     h = [card_to_int(c) for c in hero_cards]
@@ -338,21 +365,9 @@ def describe_hand(hero_cards, board):
             if suits.count(s) == 4 and any(c % 4 == s for c in h):
                 draws.append("Tirage couleur")
         if category(sc) < 4:
-            rs = {c // 4 for c in allc}
-            if 12 in rs:
-                rs.add(-1)
-            best = 0
-            open_end = False
-            for lo in range(-1, 9):
-                win = set(range(lo, lo + 5))
-                k = len(win & rs)
-                if k == 4:
-                    best = 4
-                    missing = (win - rs).pop()
-                    if missing in (lo, lo + 4) and lo >= 0 and lo + 4 <= 12:
-                        open_end = True
-            if best == 4:
-                draws.append("Tirage quinte bilatéral" if open_end else "Tirage quinte ventral")
+            d = _straight_draw({c // 4 for c in allc}, {c // 4 for c in b})
+            if d:
+                draws.append(d)
     return {"made": made, "draws": draws}
 
 

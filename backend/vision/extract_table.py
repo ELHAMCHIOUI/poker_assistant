@@ -949,7 +949,7 @@ def draw_overlay(img, st, copy=True):
     for i, (x, y, w, h) in enumerate(st["opponent_boxes"], 1):
         cv2.rectangle(out, (x, y), (x + w, y + h), (0, 0, 255), t)
         cv2.putText(out, str(i), (x, y - 4), cv2.FONT_HERSHEY_SIMPLEX, fs, (0, 0, 255), t)
-    x0, x1, y0, y1 = POT_ROI
+    x0, x1, y0, y1 = POT_BAND                     # la zone reellement lue par detect_pot_amount
     cv2.rectangle(out, (int(fx + fw * x0), int(fy + fh * y0)),
                   (int(fx + fw * x1), int(fy + fh * y1)), (0, 255, 0), t)
     d = st.get("dealer")

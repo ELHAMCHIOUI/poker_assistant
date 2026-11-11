@@ -139,6 +139,7 @@ class LiveEngine:
 
         self.lock = threading.Lock()
         self.cfg_lock = threading.Lock()
+        self.stats_lock = threading.Lock()
         self.stop_evt = threading.Event()
         self.work_evt = threading.Event()
 
@@ -181,6 +182,21 @@ class LiveEngine:
         self.extractor.close()
         self.recorder.close()          # termine les ecritures en cours
 
+    # ---------------------------------------------------------------- statistiques
+    def _stat(self, **kw):
+        """Ecrit des statistiques (trois fils les mettent a jour : verrou)."""
+        with self.stats_lock:
+            self.stats.update(kw)
+
+    def _stat_inc(self, key, n=1):
+        with self.stats_lock:
+            self.stats[key] += n
+
+    def get_stats(self):
+        """Copie coherente des statistiques, pour le serveur."""
+        with self.stats_lock:
+            return dict(self.stats)
+
     # ---------------------------------------------------------------- configuration
     def get_config(self):
         with self.cfg_lock:
@@ -193,14 +209,15 @@ class LiveEngine:
             cfg = copy.deepcopy(self.cfg)
         if cfg["capture"] != old_cap:
             self.capture.set_target(cfg["capture"])
-            self.stab.reset()
             with self.lock:
+                self.stab = Stabilizer(cfg["smoothing"])
                 self._vision = None
                 self._ref_thumb = None
         if "save_dir" in patch:
             self.recorder.folder = cfg["save_dir"]
         if "smoothing" in patch:
-            self.stab = Stabilizer(cfg["smoothing"])
+            with self.lock:
+                self.stab = Stabilizer(cfg["smoothing"])
         # Le solver seul est relance (position, scenario, mise...) sans OCR.
         with self.lock:
             self._resolve_only = True
@@ -216,10 +233,9 @@ class LiveEngine:
             t0 = time.perf_counter()
             try:
                 frame, rect = self.capture.grab(t0)
-                self.stats["error"] = None
+                self._stat(error=None)
             except Exception as e:                          # fenetre fermee, reduite...
-                self.stats["error"] = str(e)
-                self.stats["source"] = "hors ligne"
+                self._stat(error=str(e), source="hors ligne")
                 time.sleep(0.5)
                 continue
             self._capture_rect = rect
@@ -228,7 +244,7 @@ class LiveEngine:
             _, src = self.capture.resolve_rect(t0)
             if cfg["capture"].get("mode") == "window" and self.capture.method:
                 src = f"{src} ({self.capture.method})"
-            self.stats["source"] = src
+            self._stat(source=src)
 
             # -- faut-il relancer l'analyse ?
             thumb = self.diff.thumb(frame)
@@ -236,7 +252,8 @@ class LiveEngine:
                 mse = self.diff.mse(thumb, self._ref_thumb)
                 busy = self._busy
                 vision = self._vision
-            self.stats["mse"] = None if mse == float("inf") else round(mse, 2)
+                confirm = self._confirm
+            self._stat(mse=None if mse == float("inf") else round(mse, 2))
             min_gap = 1.0 / max(0.2, float(cfg["analysis_hz"]))
             idle = cfg["idle_refresh_s"]
             changed = mse > cfg["diff_threshold"]
@@ -244,7 +261,6 @@ class LiveEngine:
             # Le lissage exige 2 lectures identiques : sans cette relance, une
             # image immobile n'etait jamais re-analysee et l'etat restait fige
             # sur une ancienne lecture ("Lecture du board incomplete").
-            confirm = self._confirm
             if (changed or stale or confirm) and not busy and (t0 - self._last_trigger) >= min_gap:
                 with self.lock:
                     self._pending_frame = frame
@@ -254,7 +270,7 @@ class LiveEngine:
                 self._last_trigger = t0
                 self.work_evt.set()
             elif not changed:
-                self.stats["skipped"] += 1
+                self._stat_inc("skipped")
 
             # -- flux video (raw + calque redessine sur la frame courante)
             raw, scale = encode_jpeg(frame, cfg["stream_width"], cfg["jpeg_quality"])
@@ -277,7 +293,7 @@ class LiveEngine:
             n += 1
             now = time.perf_counter()
             if now - t_win >= 1.0:
-                self.stats["capture_fps"] = round(n / (now - t_win), 1)
+                self._stat(capture_fps=round(n / (now - t_win), 1))
                 n, t_win = 0, now
             dt = time.perf_counter() - t0
             if dt < period:
@@ -299,27 +315,28 @@ class LiveEngine:
             try:
                 if frame is not None:
                     raw = self.extractor.analyze(frame)
-                    vision = self.stab.push(raw)
+                    with self.lock:
+                        stab = self.stab          # update_config peut le remplacer
+                    vision = stab.push(raw)
                     vision["raw_hero"], vision["raw_board"] = raw["hero"], raw["board"]
+                    pending = stab.pending()
                     with self.lock:
                         self._vision = vision
-                        self._confirm = self.stab.pending()
+                        self._confirm = pending
                     cfg = self.get_config()
                     if cfg.get("save_captures") and cfg["capture"].get("mode") != "image":
-                        name = self.recorder.maybe_auto(frame, vision,
-                                                        confirmed=not self._confirm)
+                        name = self.recorder.maybe_auto(frame, vision, confirmed=not pending)
                         if name:
-                            self.stats["saved"] = self.recorder.count
-                            self.stats["last_saved"] = name
-                    self.stats["analyses"] += 1
-                    self.stats["last_analysis_ms"] = raw["analysis_ms"]
+                            self._stat(saved=self.recorder.count, last_saved=name)
+                    self._stat_inc("analyses")
+                    self._stat(last_analysis_ms=raw["analysis_ms"])
                     times.append(time.perf_counter())
                     if len(times) >= 2:
-                        self.stats["analysis_hz"] = round(
-                            (len(times) - 1) / (times[-1] - times[0]), 2)
+                        self._stat(analysis_hz=round(
+                            (len(times) - 1) / (times[-1] - times[0]), 2))
                 self._publish()
             except Exception as e:
-                self.stats["error"] = f"analyse: {e}"
+                self._stat(error=f"analyse: {e}")
                 traceback.print_exc()
             finally:
                 with self.lock:
@@ -332,8 +349,7 @@ class LiveEngine:
             vision = copy.deepcopy(self._vision)
         name = self.recorder.save(frame, vision, reason="manuel")
         if name:
-            self.stats["saved"] = self.recorder.count
-            self.stats["last_saved"] = name
+            self._stat(saved=self.recorder.count, last_saved=name)
         return name
 
     def _publish(self):
@@ -379,17 +395,17 @@ class LiveEngine:
                     stack_bb=float(cfg["stack_bb"]), iters=int(cfg["mc_iterations"]))
         review = cfg["capture"].get("mode") == "image"
         
-        live_decision = bool(cfg.get("live_decision", True))
+        live_decision = bool(cfg.get("live_decision", False))
         if not review and not live_decision:
             gto = self.solver._empty(spot, vision.get("street_key", "unknown"),
-                                     "Mode revue : la decision se calcule sur une capture "
-                                     "(python run.py --image capture.png)")
+                                     "Decision desactivee en direct : elle se calcule en revue, "
+                                     "sur une capture (python run.py --image capture.png)")
             gto["live_locked"] = True
         elif board_for_solver is None:
             gto = self.solver._empty(spot, "unknown", "Lecture du board incomplete")
         else:
             gto = self.solver.solve(spot)
-        self.stats["last_solver_ms"] = gto.get("compute_ms")
+        self._stat(last_solver_ms=gto.get("compute_ms"))
         state = {
             "status": "ok",
             "ts": time.time(),

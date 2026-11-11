@@ -122,12 +122,12 @@ def create_app(engine):
         if not name:
             raise HTTPException(409, "aucune image a enregistrer (capture inactive ou limite atteinte)")
         return {"file": name, "folder": engine.get_config()["save_dir"],
-                "saved": engine.stats["saved"]}
+                "saved": engine.get_stats()["saved"]}
 
     @app.get("/api/state")
     def state():
         _, _, seq, st = engine.snapshot()
-        return {"seq": seq, "state": st, "stats": engine.stats}
+        return {"seq": seq, "state": st, "stats": engine.get_stats()}
 
     # ------------------------------------------------------------ WebSocket
     @app.websocket("/ws/live")
@@ -166,7 +166,7 @@ def create_app(engine):
                     last_frame = fseq
                 now = loop.time()
                 if now - last_stats > 1.0:
-                    await ws.send_text(json.dumps({"type": "stats", "stats": engine.stats}))
+                    await ws.send_text(json.dumps({"type": "stats", "stats": engine.get_stats()}))
                     last_stats = now
                 await asyncio.sleep(TICK)
         except (WebSocketDisconnect, RuntimeError):
