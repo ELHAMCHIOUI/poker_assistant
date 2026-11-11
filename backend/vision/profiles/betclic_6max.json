@@ -1,0 +1,32 @@
+{
+  "_doc": "Profil de table : tout ce qui depend du client et du skin. Les couleurs sont en HSV OpenCV (H 0-179, S et V 0-255). Les zones sont en fractions du FEUTRE (x0, x1, y0, y1), donc independantes de la taille de la fenetre. Sieges dans le sens horaire a partir du hero (index 0, en bas). Outil de calibrage : python tools/calibrate.py capture.png",
+  "name": "Betclic 6-max",
+  "seats": 6,
+
+  "_doc_colors": "FELT : vert tres sature du feutre (le decor sarcelle autour est plus terne). WHITE : blanc des cartes face visible. BACK : rouge carmin du dos des cartes, volontairement etroit pour exclure coeurs, carreaux et boutons.",
+  "FELT_LO": [70, 190, 65],
+  "FELT_HI": [95, 255, 200],
+  "WHITE_LO": [0, 0, 190],
+  "WHITE_HI": [180, 45, 255],
+  "BACK_LO": [167, 150, 165],
+  "BACK_HI": [179, 235, 255],
+
+  "_doc_zones": "POT_BAND : 'Pot total 0,70 EUR' ou jetons + montant. BOARD_BAND : cartes du board. HERO_ROI : cartes du hero, sous le bord du feutre. SEATS_ROI : zone des sieges adverses (exclut les badges du client). POT_ROI : ancien libelle 'Total Pot' (detect_pot).",
+  "POT_ROI": [0.34, 0.52, 0.20, 0.40],
+  "POT_BAND": [0.33, 0.72, 0.14, 0.38],
+  "BOARD_BAND": [0.10, 0.90, 0.25, 0.85],
+  "CARD_RATIO": 1.45,
+  "HERO_ROI": [0.28, 0.72, 0.78, 1.16],
+  "SEATS_ROI": [-0.20, 1.20, -0.45, 0.95],
+
+  "_doc_seats": "SEAT_ANCHORS : centre de la plaque du nom. DEALER_SPOTS : position du bouton 'D' quand ce siege est donneur. BET_SPOTS : centre du montant mise devant le siege ; BET_HALF : demi-taille (x, y) de la zone lue. STACK_ROIS : ligne du tapis dans la plaque (centre x, centre y, demi-largeur, demi-hauteur) ; pour le hero le tapis est a droite de la plaque.",
+  "SEAT_ANCHORS": [[0.39, 1.28], [-0.06, 0.53], [0.17, -0.06], [0.50, -0.06], [0.82, -0.06], [1.06, 0.53]],
+  "DEALER_SPOTS": [[0.155, 0.913], [0.021, 0.381], [0.27, 0.05], [0.59, 0.048], [0.73, 0.05], [0.975, 0.385]],
+  "BET_SPOTS": [[0.50, 0.836], [0.093, 0.60], [0.175, 0.094], [0.50, 0.094], [0.826, 0.094], [0.91, 0.60]],
+  "BET_HALF": [0.11, 0.042],
+  "STACK_ROIS": [[0.50, 1.285, 0.085, 0.05], [-0.06, 0.585, 0.07, 0.042], [0.17, -0.02, 0.07, 0.042],
+                 [0.50, -0.02, 0.07, 0.042], [0.82, -0.02, 0.07, 0.042], [1.06, 0.585, 0.07, 0.042]],
+
+  "_doc_order": "Ordre de parole preflop ; avec n joueurs on garde les n dernieres places.",
+  "ACTION_ORDER": ["UTG", "HJ", "CO", "BTN", "SB", "BB"]
+}

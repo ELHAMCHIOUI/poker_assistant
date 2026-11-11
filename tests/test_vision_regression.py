@@ -50,3 +50,7 @@ def test_capture(nom, extracteur):
     for champ in ("pot", "opponents", "hero_position"):
         if lab.get(champ) is not None:
             assert st[champ] == lab[champ], (champ, st[champ], lab[champ])
+    if lab.get("bets") is not None:                # mise posee devant chaque siege
+        assert st["bets"] == lab["bets"], (st["bets"], lab["bets"])
+    if lab.get("stacks") is not None:
+        assert st["stacks"] == lab["stacks"], (st["stacks"], lab["stacks"])

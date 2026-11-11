@@ -13,6 +13,7 @@ ce module y ajoute :
 """
 import argparse
 import hashlib
+import json
 import os
 import re
 import shutil
@@ -24,6 +25,8 @@ from concurrent.futures import ThreadPoolExecutor
 import cv2
 import numpy as np
 import pytesseract
+
+from . import card_classifier
 
 
 def _locate_tesseract():
@@ -117,42 +120,43 @@ def _cached(tag):
 def _norm_rank(rank):
     return "T" if rank == "10" else rank
 
-# ---------------------------------------------------------------- reperes couleur
-# Feutre vert de la table : sert d'ancre, tout le reste est mesure par rapport a lui.
-# Feutre Betclic : vert tres sature (S >= 245, V 85-115). Le decor sarcelle
-# autour de la table est terne et sombre (S 100-175, V 40-73) : avec l'ancien
-# seuil (S, V >= 40) il etait fusionne au feutre, decalant toutes les zones.
-FELT_LO, FELT_HI = (70, 190, 65), (95, 255, 200)
-# Blanc des cartes face visible.
-WHITE_LO, WHITE_HI = (0, 0, 190), (180, 45, 255)
-# Rouge SPECIFIQUE du dos des cartes (teinte ~174, rose-carmin).
-# Volontairement etroit : il exclut le rouge pur (H 0-10) des coeurs/carreaux
-# et des boutons Fold/Raise, qui etaient la source des faux positifs.
-BACK_LO, BACK_HI = (167, 150, 165), (179, 235, 255)
+# ---------------------------------------------------------------- profil de table
+# Tout ce qui depend du client (couleurs, zones, sieges) vit dans un fichier
+# JSON : backend/vision/profiles/<nom>.json. Changer de client ou de format de
+# table = ecrire un profil, sans toucher au code. Le profil est choisi par la
+# variable POKER_PROFILE (nom ou chemin) ou par `load_profile()`.
+PROFILE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "profiles")
+PROFILE_KEYS = ("FELT_LO", "FELT_HI", "WHITE_LO", "WHITE_HI", "BACK_LO", "BACK_HI",
+                "POT_ROI", "POT_BAND", "BOARD_BAND", "CARD_RATIO", "HERO_ROI", "SEATS_ROI",
+                "SEAT_ANCHORS", "DEALER_SPOTS", "BET_SPOTS", "BET_HALF", "STACK_ROIS",
+                "ACTION_ORDER")
+PROFILE = {}
 
-# ROI du libelle "Total Pot", en fractions DU FEUTRE.
-POT_ROI = (0.34, 0.52, 0.20, 0.40)
 
-# ---------------------------------------------------------------- gabarit Betclic
-# Zones mesurees sur des captures Betclic (1654 a 1920 px de large), en
-# fractions du FEUTRE : elles restent valables quelle que soit la taille de la
-# fenetre ou le cadrage de la capture.
-BOARD_BAND = (0.10, 0.90, 0.25, 0.85)      # x0, x1, y0, y1 : cartes du board (y 0.39-0.71)
-CARD_RATIO = 1.45                          # hauteur / largeur d'une carte du board
-HERO_ROI = (0.28, 0.72, 0.78, 1.16)        # cartes du hero, SOUS le bord du feutre (y 0.87-1.11)
-POT_BAND = (0.33, 0.72, 0.14, 0.38)        # "Pot total 0,70 EUR" ou jetons + montant
-SEATS_ROI = (-0.20, 1.20, -0.45, 0.95)     # zone des sieges adverses (exclut les badges du client)
+def _tuples(v):
+    return tuple(_tuples(x) for x in v) if isinstance(v, list) else v
 
-# Table 6 places : sieges dans le sens horaire a partir du hero (en bas).
-# SEAT_ANCHORS = centre de la plaque du nom ; DEALER_SPOTS = endroit ou
-# Betclic pose le bouton "D" quand ce siege est donneur. Mesures sur 16
-# captures (le 3e point, haut gauche, est deduit par symetrie du 5e).
-SEAT_ANCHORS = [(0.39, 1.28), (-0.06, 0.53), (0.17, -0.06),
-                (0.50, -0.06), (0.82, -0.06), (1.06, 0.53)]
-DEALER_SPOTS = [(0.155, 0.913), (0.021, 0.381), (0.27, 0.05),
-                (0.59, 0.048), (0.73, 0.05), (0.975, 0.385)]
-# Ordre de parole preflop ; avec n joueurs on garde les n dernieres places.
-ACTION_ORDER = ["UTG", "HJ", "CO", "BTN", "SB", "BB"]
+
+def load_profile(name="betclic_6max"):
+    """Charge un profil (nom dans profiles/ ou chemin) et l'applique au module."""
+    path = name if os.path.isfile(name) else os.path.join(PROFILE_DIR, name + ".json")
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    missing = [k for k in PROFILE_KEYS if k not in data]
+    if missing:
+        raise ValueError(f"profil {path} incomplet : {missing}")
+    n = len(data["SEAT_ANCHORS"])
+    for k in ("DEALER_SPOTS", "BET_SPOTS", "STACK_ROIS"):
+        if len(data[k]) != n:
+            raise ValueError(f"profil {path} : {k} doit avoir {n} sieges")
+    for k in PROFILE_KEYS:
+        globals()[k] = list(data[k]) if k == "ACTION_ORDER" else _tuples(data[k])
+    PROFILE.clear()
+    PROFILE.update(data, path=path)
+    return data
+
+
+load_profile(os.environ.get("POKER_PROFILE", "betclic_6max"))
 
 
 def find_felt(img):
@@ -279,9 +283,32 @@ def _text_blocks(text):
 
 @_cached("amount")
 def _ocr_amount(roi):
+    """Montant ecrit en blanc sur le feutre (pot, mises)."""
     hsv = cv2.cvtColor(roi, cv2.COLOR_BGR2HSV)
     text = ((hsv[:, :, 2] > 160) & (hsv[:, :, 1] < 80)).astype(np.uint8)
-    min_h = max(6, 0.06 * roi.shape[0])
+    return _read_amount(text)
+
+
+@_cached("amount_plaque")
+def _ocr_amount_plaque(roi):
+    """Montant d'une plaque de joueur : texte clair sur fond sombre, ou l'inverse
+    (joueur actif). Le texte est la classe minoritaire d'un seuillage d'Otsu."""
+    gray = cv2.cvtColor(roi, cv2.COLOR_BGR2GRAY)
+    if gray.size == 0 or int(gray.max()) - int(gray.min()) < 40:
+        return None
+    # Petite fenetre : les chiffres font ~12 px. On agrandit AVANT de seuiller,
+    # sinon la virgule disparait et les boucles des chiffres se referment.
+    scale = max(1.0, 120.0 / gray.shape[0])
+    if scale > 1.0:
+        gray = cv2.resize(gray, (0, 0), fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
+    _, th = cv2.threshold(gray, 0, 1, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+    text = th if th.mean() < 0.5 else 1 - th
+    return _read_amount(text.astype(np.uint8))
+
+
+def _read_amount(text):
+    """Montant lu dans un masque binaire de texte (1 = encre). float ou None."""
+    min_h = max(6, 0.06 * text.shape[0])
     # Ordre de priorite des blocs : d'abord celui qui a un libelle au-dessus
     # d'un montant ("Pot total" / "0,79 EUR"), puis les autres du plus central
     # au plus excentre (jetons + montant seuls, apres le preflop).
@@ -359,6 +386,8 @@ def _line_glyphs(band, prefer_x=None):
     # Icones de jetons : plus hautes que le texte, ou nettement plus larges que hautes.
     keep = [c for c in comps if c[3] <= 1.25 * text_h and not (c[2] > 1.3 * c[3] and c[3] > 0.6 * text_h)]
     big = [c for c in keep if c[3] >= 0.5 * text_h]
+    if not big:
+        return [], None
     # Chiffres alignes sur le haut du texte : ecarte les fragments d'icone de
     # jeton, decales vers le bas quand la fenetre est petite.
     top = float(np.median([c[1] for c in big if c[3] >= 0.8 * text_h] or [c[1] for c in big]))
@@ -392,6 +421,50 @@ def _line_glyphs(band, prefer_x=None):
                 and y + h >= base - 0.15 * text_h):
             comma_x = x
     return [tuple(c) for c in out], comma_x
+
+
+# ---------------------------------------------------------------- mises et tapis par siege
+def _roi_px(img, felt, cx, cy, hw, hh):
+    """Decoupe centree en (cx, cy), demi-tailles (hw, hh), en fractions du feutre."""
+    fx, fy, fw, fh = felt
+    h, w = img.shape[:2]
+    x0, x1 = int(max(0, fx + (cx - hw) * fw)), int(min(w, fx + (cx + hw) * fw))
+    y0, y1 = int(max(0, fy + (cy - hh) * fh)), int(min(h, fy + (cy + hh) * fh))
+    return img[y0:y1, x0:x1]
+
+
+def _bet_job(img, felt, k):
+    cx, cy = BET_SPOTS[k]
+    roi = _roi_px(img, felt, cx, cy, *BET_HALF)
+    if roi.size == 0:
+        return None
+    hsv = cv2.cvtColor(roi, cv2.COLOR_BGR2HSV)
+    white = (hsv[:, :, 2] > 200) & (hsv[:, :, 1] < 50)
+    if white.mean() < 0.02:                     # pas de texte : aucune mise posee
+        return None
+    return _ocr_amount(roi)
+
+
+def _stack_job(img, felt, k):
+    cx, cy, hw, hh = STACK_ROIS[k]
+    roi = _roi_px(img, felt, cx, cy, hw, hh)
+    return _ocr_amount_plaque(roi) if roi.size else None
+
+
+def detect_bets(img, felt, pool=None):
+    """Mise posee devant chaque siege (euros, None = aucune), siege 0 = hero."""
+    n = len(BET_SPOTS)
+    if pool is None:
+        return [_bet_job(img, felt, k) for k in range(n)]
+    return [f.result() for f in [pool.submit(_bet_job, img, felt, k) for k in range(n)]]
+
+
+def detect_stacks(img, felt, pool=None):
+    """Tapis restant de chaque siege (euros, None = illisible ou siege vide)."""
+    n = len(STACK_ROIS)
+    if pool is None:
+        return [_stack_job(img, felt, k) for k in range(n)]
+    return [f.result() for f in [pool.submit(_stack_job, img, felt, k) for k in range(n)]]
 
 
 # ---------------------------------------------------------------- board
@@ -645,16 +718,84 @@ def _is_red(patch):
     return red.mean() > 0.08
 
 
-@_cached("suit")
-def _classify_suit(patch):
-    """Enseigne d'un symbole isole ('h', 'd', 'c', 's') ou None."""
+# Lecture des cartes : "auto" = classifieur si son modele existe et qu'il est
+# sur de lui, sinon modeles de rangs, sinon Tesseract / regles geometriques.
+# Les autres modes isolent une methode, pour la comparer (tools/evaluate.py).
+CARD_MODE = "auto"                       # auto | classifier | templates | ocr
+CLASSIFIER = card_classifier.load()
+CLASSIFIER_MIN_RANK = 0.90               # confiance minimale pour accepter le classifieur
+CLASSIFIER_MIN_SUIT = 0.80
+CARD_STATS = {"rank_classifier": 0, "suit_classifier": 0, "suit_rules": 0}
+# Si c'est une liste, chaque lecture y depose (type, glyphe binaire, rouge ?) :
+# c'est ainsi que tools/train_cards.py recolte ses exemples.
+TAP = None
+
+
+def suit_blob(patch):
+    """Symbole d'enseigne isole (masque binaire recadre) ou None."""
     big = cv2.resize(patch, (0, 0), fx=10, fy=10, interpolation=cv2.INTER_CUBIC)
     blob = _largest_blob(_ink_mask(big))
     if blob is None or blob.shape[0] < 8 or blob.shape[1] < 8:
         return None
+    return blob
+
+
+def rank_glyph(patch):
+    """Glyphe du rang isole (masque binaire recadre) ou None."""
+    ink = _ink_mask(patch)
+    n, _, stats, _ = cv2.connectedComponentsWithStats(ink, 8)
+    if n < 2:
+        return None
+    biggest = stats[1:, 4].max()
+    keep = [i for i in range(1, n) if stats[i, 4] > 0.15 * biggest]
+    if not keep:
+        return None
+    x0 = min(stats[i, 0] for i in keep)
+    y0 = min(stats[i, 1] for i in keep)
+    x1 = max(stats[i, 0] + stats[i, 2] for i in keep)
+    y1 = max(stats[i, 1] + stats[i, 3] for i in keep)
+    glyph = ink[y0:y1, x0:x1]
+    if glyph.size == 0 or glyph.shape[0] < 4:
+        return None
+    return glyph
+
+
+def _cached_mode(tag):
+    """Comme _cached, mais la cle depend du mode de lecture (les resultats different)."""
+    def deco(fn):
+        def wrapper(patch, *args):
+            if patch is None or getattr(patch, "size", 0) == 0:
+                return fn(patch, *args)
+            k = OCR_CACHE.key((tag, CARD_MODE, TAP is not None), patch)
+            found, val = OCR_CACHE.get(k)
+            if found and TAP is None:
+                return val
+            val = fn(patch, *args)
+            OCR_CACHE.put(k, val)
+            return val
+        wrapper.__name__, wrapper.__doc__ = fn.__name__, fn.__doc__
+        return wrapper
+    return deco
+
+
+@_cached_mode("suit")
+def _classify_suit(patch):
+    """Enseigne d'un symbole isole ('h', 'd', 'c', 's') ou None."""
+    blob = suit_blob(patch)
+    if blob is None:
+        return None
+    red = _is_red(patch)
+    if TAP is not None:
+        TAP.append(("suit", blob.copy(), red))
+    if CLASSIFIER is not None and CARD_MODE in ("auto", "classifier"):
+        suit, conf = CLASSIFIER.predict_suit(blob, red)
+        if conf >= CLASSIFIER_MIN_SUIT or CARD_MODE == "classifier":
+            CARD_STATS["suit_classifier"] += 1
+            return suit
+    CARD_STATS["suit_rules"] += 1
     p = _width_profile(blob)
     top, bottom = p[0], p[-1]
-    if _is_red(patch):
+    if red:
         # Le carreau est pointu en haut (2e tranche ~0.25 de large), le coeur a
         # deja ses deux lobes (~0.8). Ce critere tient meme quand la pointe du
         # bas est coupee (cartes du hero masquees par la plaque du nom), ce qui
@@ -670,12 +811,16 @@ def _classify_suit(patch):
 
 
 # ---------------------------------------------------------------- modeles de rangs appris
-# Chaque rang lu par Tesseract avec une majorite nette (>= 3 votes sur 5) est
-# memorise comme modele : glyphe binaire normalise en 24 x 32. Les lectures
-# suivantes passent par une correlation normalisee (~1 ms) au lieu de 5
-# processus Tesseract (~400 ms). Les modeles sont persistes sur disque et se
-# completent au fil des mains (un rang jamais vu repasse par l'OCR).
+# Un modele = glyphe binaire d'un rang, normalise en 24 x 32. Une lecture par
+# correlation normalisee coute ~1 ms au lieu de 5 processus Tesseract
+# (~400 ms). Chaque rang lu par Tesseract avec une majorite nette (>= 3 votes
+# sur 5) est PROPOSE comme nouveau modele, dans un dossier d'attente : il n'est
+# utilise qu'apres validation humaine.
 TEMPLATE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "templates", "ranks")
+# Un modele appris automatiquement n'est PAS utilise tel quel : une mauvaise
+# lecture polluerait toutes les suivantes. Il attend dans ce dossier d'etre
+# valide (python tools/validate_templates.py).
+PENDING_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "templates", "pending")
 TEMPLATE_SIZE = (24, 32)                 # largeur, hauteur
 TEMPLATE_MIN_SCORE = 0.86                # correlation minimale pour accepter
 TEMPLATE_MAX_PER_RANK = 6
@@ -683,8 +828,9 @@ TEMPLATE_STATS = {"template": 0, "ocr": 0, "learned": 0}
 
 
 class _RankTemplates:
-    def __init__(self, folder):
+    def __init__(self, folder, pending=None):
         self.folder = folder
+        self.pending = pending or PENDING_DIR
         self.lock = threading.Lock()
         self.items = []                  # (rang, glyphe float32 centre-reduit)
         if os.path.isdir(folder):
@@ -719,52 +865,74 @@ class _RankTemplates:
         return best, score
 
     def learn(self, rank, glyph_bin):
+        """Propose un nouveau modele : ecrit dans le dossier d'attente, sans l'activer."""
         im = self.norm(glyph_bin)
         p = self._prep(im)
         with self.lock:
             same = [t for r, t in self.items if r == rank]
-            # inutile de stocker un quasi-doublon, ni plus de N modeles par rang
+            # inutile de proposer un quasi-doublon, ni plus de N modeles par rang
             if len(same) >= TEMPLATE_MAX_PER_RANK or any(float((p * t).sum()) > 0.97 for t in same):
                 return False
-            self.items.append((rank, p))
-        os.makedirs(self.folder, exist_ok=True)
         name = f"{rank}_{hashlib.blake2b(im.tobytes(), digest_size=4).hexdigest()}.png"
+        path = os.path.join(self.pending, name)
+        if os.path.exists(path):
+            return False
+        os.makedirs(self.pending, exist_ok=True)
         ok, buf = cv2.imencode(".png", im)
         if ok:
-            buf.tofile(os.path.join(self.folder, name))
-        return True
+            buf.tofile(path)
+        return bool(ok)
+
+    def accept(self, name, rank=None):
+        """Valide un modele en attente (eventuellement avec un rang corrige) et l'active."""
+        src = os.path.join(self.pending, name)
+        im = cv2.imdecode(np.fromfile(src, np.uint8), cv2.IMREAD_GRAYSCALE)
+        if im is None:
+            raise FileNotFoundError(src)
+        rank = rank or name.split("_")[0]
+        os.makedirs(self.folder, exist_ok=True)
+        dst = os.path.join(self.folder, f"{rank}_{name.split('_', 1)[1]}")
+        os.replace(src, dst)
+        with self.lock:
+            self.items.append((rank, self._prep(im)))
+        return dst
+
+    def reject(self, name):
+        os.remove(os.path.join(self.pending, name))
+
+    def pending_names(self):
+        if not os.path.isdir(self.pending):
+            return []
+        return sorted(n for n in os.listdir(self.pending) if n.endswith(".png"))
 
 
 RANK_TEMPLATES = _RankTemplates(TEMPLATE_DIR)
 
 
-@_cached("rank")
+@_cached_mode("rank")
 def _ocr_rank(patch):
     """Rang d'une carte ('A', '10', 'K', ...) ou None.
 
-    Modele appris si la correlation est suffisante, sinon vote multi-psm
-    Tesseract (et apprentissage du modele si le vote est net).
+    Classifieur s'il est sur de lui ; sinon modele appris si la correlation
+    est suffisante ; sinon vote multi-psm Tesseract (qui propose alors un
+    nouveau modele, a valider).
     """
-    ink = _ink_mask(patch)
-    n, _, stats, _ = cv2.connectedComponentsWithStats(ink, 8)
-    if n < 2:
-        return None
-    biggest = stats[1:, 4].max()
-    keep = [i for i in range(1, n) if stats[i, 4] > 0.15 * biggest]
-    if not keep:
-        return None
-    x0 = min(stats[i, 0] for i in keep)
-    y0 = min(stats[i, 1] for i in keep)
-    x1 = max(stats[i, 0] + stats[i, 2] for i in keep)
-    y1 = max(stats[i, 1] + stats[i, 3] for i in keep)
-    glyph = ink[y0:y1, x0:x1]
-    if glyph.size == 0 or glyph.shape[0] < 4:
+    glyph = rank_glyph(patch)
+    if glyph is None:
         return None
     raw_glyph = glyph.copy()
-    rank, score = RANK_TEMPLATES.match(raw_glyph)
-    if rank is not None and score >= TEMPLATE_MIN_SCORE:
-        TEMPLATE_STATS["template"] += 1
-        return rank
+    if TAP is not None:
+        TAP.append(("rank", raw_glyph.copy(), None))
+    if CLASSIFIER is not None and CARD_MODE in ("auto", "classifier"):
+        rank, conf = CLASSIFIER.predict_rank(raw_glyph)
+        if conf >= CLASSIFIER_MIN_RANK or CARD_MODE == "classifier":
+            CARD_STATS["rank_classifier"] += 1
+            return rank
+    if CARD_MODE in ("auto", "templates"):
+        rank, score = RANK_TEMPLATES.match(raw_glyph)
+        if rank is not None and score >= TEMPLATE_MIN_SCORE:
+            TEMPLATE_STATS["template"] += 1
+            return rank
 
     scale = 90.0 / glyph.shape[0]
     glyph = cv2.resize(glyph, (0, 0), fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
@@ -783,7 +951,7 @@ def _ocr_rank(patch):
     if not votes:
         return None
     best, n_votes = votes.most_common(1)[0]
-    if n_votes >= 3 and RANK_TEMPLATES.learn(best, raw_glyph):
+    if n_votes >= 3 and CARD_MODE == "auto" and RANK_TEMPLATES.learn(best, raw_glyph):
         TEMPLATE_STATS["learned"] += 1
     return best
 
@@ -958,6 +1126,14 @@ def draw_overlay(img, st, copy=True):
         label = st.get("hero_position") or "?"
         cv2.putText(out, f"D  hero={label}", (d["x"] + d["r"] + 4 * t, d["y"] + 4 * t),
                     cv2.FONT_HERSHEY_SIMPLEX, fs, (255, 0, 255), t)
+    for k, b in enumerate(st.get("bets") or []):
+        if b is not None and k < len(BET_SPOTS):
+            cx, cy = BET_SPOTS[k]
+            hw, hh = BET_HALF
+            cv2.rectangle(out, (int(fx + fw * (cx - hw)), int(fy + fh * (cy - hh))),
+                          (int(fx + fw * (cx + hw)), int(fy + fh * (cy + hh))), (0, 200, 255), t)
+            cv2.putText(out, f"{b:g}", (int(fx + fw * (cx - hw)), int(fy + fh * (cy - hh)) - 4),
+                        cv2.FONT_HERSHEY_SIMPLEX, fs, (0, 200, 255), t)
     pot = st.get("pot")
     cv2.putText(out, f"POT {pot if pot is not None else '?'}",
                 (int(fx + fw * x0), int(fy + fh * y0) - 6),
@@ -1004,9 +1180,15 @@ class TableExtractor:
         f_board = [self.pool.submit(read_board_card, img, b) for b in board]
         f_hero = self.pool.submit(detect_hero_cards, img, felt)
         f_pot = self.pool.submit(detect_pot_amount, img, felt)
+        f_bets = [self.pool.submit(_bet_job, img, felt, k) for k in range(len(BET_SPOTS))]
+        # Tapis : seulement les sieges occupes (un siege vide n'a pas de plaque).
+        f_stacks = [self.pool.submit(_stack_job, img, felt, k) if occupied[k] else None
+                    for k in range(len(STACK_ROIS))]
         read = [f.result() for f in f_board]
         hero = f_hero.result()
         pot = f_pot.result()
+        bets = [f.result() for f in f_bets]
+        stacks = [f.result() if f is not None else None for f in f_stacks]
         h, w = img.shape[:2]
 
         def box(b):
@@ -1030,8 +1212,11 @@ class TableExtractor:
             "dealer": None if dealer is None else {"x": dealer[0], "y": dealer[1],
                                                     "r": dealer[2], "seat": dealer[3]},
             "seats": [{"seat": k, "occupied": occupied[k],
-                       "position": positions[k] if positions else None}
+                       "position": positions[k] if positions else None,
+                       "bet": bets[k], "stack": stacks[k]}
                       for k in range(len(occupied))],
+            "bets": bets,                                 # mise posee par siege (euros ou None)
+            "stacks": stacks,                             # tapis par siege (euros ou None)
             "hero_position": positions[0] if positions else None,
             "players_in_hand": len(opponents) + 1,
             "board_complete": all(board_codes) and len(board_codes) in (0, 3, 4, 5),

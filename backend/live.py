@@ -29,6 +29,7 @@ import cv2
 
 try:  # import normal : module d'un package (python run.py / python -m backend.live)
     from .capture_recorder import CaptureRecorder
+    from .hand_state import HandTracker
     from .gto_engine.equity import hand_rank
     from .gto_engine.solver import Solver, Spot
     from .vision.extract_table import TableExtractor
@@ -39,6 +40,7 @@ except ImportError:  # execute directement (python backend/live.py, bouton Run d
 
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from backend.capture_recorder import CaptureRecorder
+    from backend.hand_state import HandTracker
     from backend.gto_engine.equity import hand_rank
     from backend.gto_engine.solver import Solver, Spot
     from backend.vision.extract_table import TableExtractor
@@ -68,6 +70,8 @@ DEFAULT_CONFIG = {
     "stack_bb": 100.0,
     "mc_iterations": 6000,
     "live_decision": False,        # autorise le calcul de la decision en direct
+    "auto_tracking": True,      # scenario, ouvreur, mise a payer et tapis lus sur la table
+    "auto_bb": True,            # valeur de la BB lue sur les blindes posees
 }
 
 
@@ -87,7 +91,7 @@ class Stabilizer:
     fenetre ; sinon la valeur adoptee precedente est conservee.
     """
 
-    FIELDS = ("hero", "board", "pot", "opponents", "hero_position")
+    FIELDS = ("hero", "board", "pot", "opponents", "hero_position", "bets", "stacks")
 
     def __init__(self, window=3):
         self.window = max(1, int(window))
@@ -136,6 +140,7 @@ class LiveEngine:
         self.diff = FrameDiff()
         self.stab = Stabilizer(self.cfg["smoothing"])
         self.recorder = CaptureRecorder(self.cfg["save_dir"])
+        self.tracker = HandTracker()
 
         self.lock = threading.Lock()
         self.cfg_lock = threading.Lock()
@@ -211,6 +216,7 @@ class LiveEngine:
             self.capture.set_target(cfg["capture"])
             with self.lock:
                 self.stab = Stabilizer(cfg["smoothing"])
+                self.tracker = HandTracker()
                 self._vision = None
                 self._ref_thumb = None
         if "save_dir" in patch:
@@ -320,6 +326,16 @@ class LiveEngine:
                     vision = stab.push(raw)
                     vision["raw_hero"], vision["raw_board"] = raw["hero"], raw["board"]
                     pending = stab.pending()
+                    if not pending:
+                        # Lecture confirmee : la machine a etats de la main avance.
+                        cfg0 = self.get_config()
+                        with self.lock:
+                            tracker = self.tracker
+                        manual = float(cfg0["big_blind"])
+                        if cfg0.get("auto_bb", True):
+                            tracker.update(vision, fallback=manual)
+                        else:
+                            tracker.update(vision, bb=manual)
                     with self.lock:
                         self._vision = vision
                         self._confirm = pending
@@ -383,16 +399,38 @@ class LiveEngine:
                 vision["hand_rank"] = hand_rank(hero_cards, board_for_solver)
             except (ValueError, IndexError):
                 pass                     # carte mal lue : pas de nom plutot qu'un faux
+        # Suivi de main : ce que la table montre (ligne preflop, ouvreur, mise a
+        # payer, tapis, historique) remplace la saisie manuelle tant que le
+        # scenario est sur "auto". Un scenario choisi a la main garde la main.
+        with self.lock:
+            tracker = self.tracker
+        track = tracker.spot() if cfg.get("auto_tracking", True) else {}
+        if cfg.get("auto_bb", True) and track.get("bb"):
+            cfg["big_blind"] = track["bb"]
+            cfg["big_blind_source"] = "auto"
+        else:
+            cfg["big_blind_source"] = "manuel"
         bb = float(cfg["big_blind"]) or 1.0
         pot = vision.get("pot")
+        kw = dict(scenario=cfg["scenario"], opener=cfg["opener"],
+                  facing_bet_bb=float(cfg["facing_bet_bb"] or 0),
+                  stack_bb=float(cfg["stack_bb"]))
+        auto = bool(track) and cfg["scenario"] == "auto"
+        if auto:
+            for k in ("scenario", "opener", "facing_bet_bb", "stack_bb", "villain_position",
+                      "hero_invested_bb", "history"):
+                if track.get(k) is not None:
+                    kw[k] = track[k]
+            for k in ("scenario", "opener", "facing_bet_bb", "stack_bb"):
+                cfg[k + "_effective"] = kw[k]
+        cfg["tracking_source"] = "auto" if auto else "manuel"
+        vision["tracking"] = track or None
         spot = Spot(hero=[c for c in vision.get("hero") or [] if c],
                     board=board_for_solver or [],
                     pot_bb=(pot / bb) if pot else None,
                     n_opp=max(1, vision.get("opponents") or 1),
                     position=cfg["hero_position"], table_size=int(cfg["table_size"]),
-                    scenario=cfg["scenario"], opener=cfg["opener"],
-                    facing_bet_bb=float(cfg["facing_bet_bb"] or 0),
-                    stack_bb=float(cfg["stack_bb"]), iters=int(cfg["mc_iterations"]))
+                    iters=int(cfg["mc_iterations"]), **kw)
         review = cfg["capture"].get("mode") == "image"
         
         live_decision = bool(cfg.get("live_decision", False))
@@ -403,8 +441,21 @@ class LiveEngine:
             gto["live_locked"] = True
         elif board_for_solver is None:
             gto = self.solver._empty(spot, "unknown", "Lecture du board incomplete")
+        elif auto and track.get("waiting"):
+            gto = self.solver._empty(spot, vision.get("street_key", "unknown"),
+                                     "Le hero a deja mise : en attente de l'adversaire")
         else:
             gto = self.solver.solve(spot)
+            if auto and gto.get("spot"):
+                # Ce que le suivi de main a deduit, visible sous le libelle du spot.
+                bits = [f"ligne {kw['scenario']}"]
+                if kw.get("villain_position"):
+                    bits.append(f"adversaire {kw['villain_position']}")
+                if kw["facing_bet_bb"]:
+                    bits.append(f"a payer {kw['facing_bet_bb']:g} BB")
+                bits.append(f"tapis {kw['stack_bb']:g} BB")
+                note = gto["spot"].get("note") or ""
+                gto["spot"]["note"] = (note + " - " if note else "") + "Suivi auto : " + ", ".join(bits)
         self._stat(last_solver_ms=gto.get("compute_ms"))
         state = {
             "status": "ok",

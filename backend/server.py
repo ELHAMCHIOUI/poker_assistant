@@ -61,6 +61,8 @@ class ConfigPatch(BaseModel):
     stack_bb: Optional[float] = Field(None, gt=0)
     mc_iterations: Optional[int] = Field(None, ge=500, le=50000)
     live_decision: Optional[bool] = None
+    auto_tracking: Optional[bool] = None
+    auto_bb: Optional[bool] = None
 
 
 def _clean_patch(engine, data):

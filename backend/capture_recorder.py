@@ -69,6 +69,8 @@ class CaptureRecorder:
             "pot": vision.get("pot"),
             "opponents": vision.get("opponents"),
             "hero_position": vision.get("hero_position"),
+            "bets": vision.get("bets"),
+            "stacks": vision.get("stacks"),
             "note": f"lu automatiquement ({reason}, {time.strftime('%H:%M:%S')}) : a verifier",
         }
         self.last_file = name + ".png"

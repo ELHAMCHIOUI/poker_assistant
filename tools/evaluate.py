@@ -6,7 +6,8 @@
 
 Pour chaque image et chaque echelle (simule une fenetre plus petite), compare
 la lecture a la verite terrain : cartes du board et du hero (carte par carte),
-pot, nombre d'adversaires, position du hero (bouton donneur). Affiche la precision par champ, les confusions de
+pot, nombre d'adversaires, position du hero (bouton donneur), mise et tapis de
+chaque siege. Affiche la precision par champ, les confusions de
 cartes, les temps d'analyse et la part des rangs lus par modele / par OCR.
 """
 import argparse
@@ -51,7 +52,10 @@ def main():
     ap.add_argument("--scales", type=float, nargs="+", default=[1.0, 0.75, 0.55])
     ap.add_argument("--cold", action="store_true", help="vide le cache OCR avant chaque image")
     ap.add_argument("--overlay", help="dossier ou ecrire les calques annotes")
+    ap.add_argument("--cards", choices=("auto", "classifier", "templates", "ocr"), default="auto",
+                    help="methode de lecture des cartes (pour comparer avant / apres)")
     a = ap.parse_args()
+    E.CARD_MODE = a.cards
 
     with open(a.labels, encoding="utf-8") as f:
         labels = {k: v for k, v in json.load(f).items() if not k.startswith("_")}
@@ -60,7 +64,8 @@ def main():
         os.makedirs(a.overlay, exist_ok=True)
 
     ex = E.TableExtractor()
-    score = {k: [0, 0] for k in ("board", "hero", "pot", "opponents", "hero_position")}
+    score = {k: [0, 0] for k in ("board", "hero", "pot", "opponents", "hero_position",
+                                 "bets", "stacks")}
     conf = Counter()
     times = []
     rows = []
@@ -93,6 +98,12 @@ def main():
                     score[k][0] += good
                     score[k][1] += 1
                     marks.append(f"{k} {'ok' if good else 'X (' + str(st[k]) + ')'}")
+            for k in ("bets", "stacks"):                 # siege par siege
+                if lab.get(k) is not None:
+                    ok = sum(1 for g, e in zip(st[k], lab[k]) if g == e)
+                    score[k][0] += ok
+                    score[k][1] += len(lab[k])
+                    marks.append(f"{k} {ok}/{len(lab[k])}")
             rows.append((name[:34], sc, img.shape[1], " | ".join(marks)))
             if a.overlay:
                 base = os.path.splitext(name)[0].replace(" ", "_")
@@ -114,9 +125,12 @@ def main():
     print("\n--- temps d'analyse : "
           f"median {statistics.median(times):.0f} ms, max {max(times):.0f} ms"
           f"{' (a froid)' if a.cold else ''}")
-    s = E.TEMPLATE_STATS
-    print(f"--- rangs : {s['template']} par modele, {s['ocr']} par OCR, "
-          f"{s['learned']} modeles appris ({len(E.RANK_TEMPLATES.items)} en tout)")
+    s, c = E.TEMPLATE_STATS, E.CARD_STATS
+    print(f"--- cartes (mode {a.cards}) : rangs {c['rank_classifier']} par classifieur, "
+          f"{s['template']} par modele, {s['ocr']} par OCR ; enseignes "
+          f"{c['suit_classifier']} par classifieur, {c['suit_rules']} par regles")
+    print(f"--- modeles de rangs : {len(E.RANK_TEMPLATES.items)} actifs, "
+          f"{len(E.RANK_TEMPLATES.pending_names())} en attente de validation")
     ex.close()
 
 
