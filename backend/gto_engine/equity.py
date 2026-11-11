@@ -54,21 +54,21 @@ STRAIGHT_HI, TOP5 = _build_tables()
 _SHIFT = 16 ** 5
 
 
-def evaluate(cards):
-    """cards : (N, k) int, k = 5..7 -> scores (N,) int64 (plus grand = meilleur)."""
-    cards = np.asarray(cards)
-    n, k = cards.shape
-    ranks = (cards // 4).astype(np.int32)
-    suits = (cards % 4).astype(np.int32)
+def rank_score(ranks):
+    """Score SANS couleur d'une main donnee par ses rangs. ranks : (N, k) -> (N,) int64.
+
+    Sert seul quand la couleur est traitee a part (rangecalc) : le score ne
+    depend que du multi-ensemble des rangs.
+    """
+    ranks = np.asarray(ranks).astype(np.int32)
+    n, k = ranks.shape
     rows = np.arange(n)
 
-    # Comptages par rang / couleur : k affectations indexees, pas de tenseur (N, k, 13).
+    # Comptages par rang : k affectations indexees, pas de tenseur (N, k, 13).
     counts = np.zeros((n, 13), dtype=np.int32)
-    suit_cnt = np.zeros((n, 4), dtype=np.int32)
     rmask = np.zeros(n, dtype=np.int32)
     for j in range(k):
         counts[rows, ranks[:, j]] += 1
-        suit_cnt[rows, suits[:, j]] += 1
         rmask |= 1 << ranks[:, j]
 
     # Groupes tries par (multiplicite, rang) decroissants.
@@ -95,17 +95,34 @@ def evaluate(cards):
     score = np.where(c0 == 4, 7 * _SHIFT + r0 * P4 + best_rest1 * P3, score)
 
     sh = STRAIGHT_HI[rmask]
-    score = np.maximum(score, np.where(sh >= 0, 4 * _SHIFT + sh.astype(np.int64) * P4, 0))
+    return np.maximum(score, np.where(sh >= 0, 4 * _SHIFT + sh.astype(np.int64) * P4, 0))
 
+
+def flush_score(fmask):
+    """Score d'une couleur (ou quinte flush) d'apres le masque des rangs de la couleur."""
+    fsh = STRAIGHT_HI[fmask].astype(np.int64)
+    return np.where(fsh >= 0, 8 * _SHIFT + fsh * 16 ** 4, 5 * _SHIFT + TOP5[fmask])
+
+
+def evaluate(cards):
+    """cards : (N, k) int, k = 5..7 -> scores (N,) int64 (plus grand = meilleur)."""
+    cards = np.asarray(cards)
+    n, k = cards.shape
+    ranks = (cards // 4).astype(np.int32)
+    suits = (cards % 4).astype(np.int32)
+    rows = np.arange(n)
+    score = rank_score(ranks)
+
+    suit_cnt = np.zeros((n, 4), dtype=np.int32)
+    for j in range(k):
+        suit_cnt[rows, suits[:, j]] += 1
     fsuit = np.argmax(suit_cnt, axis=1)
     has_flush = suit_cnt[rows, fsuit] >= 5
     if has_flush.any():
         fr = np.nonzero(has_flush)[0]
         in_suit = suits[fr] == fsuit[fr, None]
         fmask = np.bitwise_or.reduce(np.where(in_suit, 1 << ranks[fr], 0), axis=1)
-        fsh = STRAIGHT_HI[fmask].astype(np.int64)
-        fl = np.where(fsh >= 0, 8 * _SHIFT + fsh * P4, 5 * _SHIFT + TOP5[fmask])
-        score[fr] = np.maximum(score[fr], fl)
+        score[fr] = np.maximum(score[fr], flush_score(fmask))
     return score
 
 
