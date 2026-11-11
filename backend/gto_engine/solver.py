@@ -446,16 +446,19 @@ class Solver:
         # le modele "le hero a ouvert / paye" selon sa position.
         return "RFI" if spot.position in ("CO", "BTN", "SB") else "vs_open"
 
-    def ranges(self, spot, board):
+    def ranges(self, spot, board, before=None):
         """Ranges (hero, [adversaires]) au moment de decider, filtrees par l'historique.
 
+        before : nom d'une street dont on ignore les actions (ranges a l'entree
+        de cette street, pour le solveur river).
         -> (w_hero, [w_vilain, ...], libelle, en_position)
         """
         scenario = self._postflop_line(spot)
         model, label = self._villain_model(spot, scenario)
         w_h = rc.class_to_combo_weights(self._weights(self._hero_model(spot, scenario)))
         w_v = rc.class_to_combo_weights(self._weights(model))
-        w_h, w_v = pf.track(self._calcs, board, w_h, w_v, spot.history, spot.flop_runouts)
+        history = [h for h in (spot.history or []) if h.get("street") != before]
+        w_h, w_v = pf.track(self._calcs, board, w_h, w_v, history, spot.flop_runouts)
         vills = [w_v]
         if spot.n_opp > 1:
             cold = rc.class_to_combo_weights(self.book.weights(COLD_CALL_KEY, "continue"))
@@ -488,14 +491,13 @@ class Solver:
             if (vills[0] * p).sum() > 1e-9:
                 vills = [vills[0] * p] + vills[1:]
             model_label += ", qui mise" if not raised else ", qui relance"
-        if street == "river" and spot.n_opp == 1 and spot.use_cfr and stack > 0:
-            d = self._river_cfr(spot, calc, w_h, vills[0], hero_idx, pot, to_call, stack, ip,
-                                raised)
-            if d is not None:
-                method = "CFR river"
-        if d is None:
-            d = pf.decide(calc, w_h, vills, hero_idx, pot=pot, bet=to_call, stack=stack,
-                          ip=ip, wet=tex["wet"], raised=raised)
+        d = pf.decide(calc, w_h, vills, hero_idx, pot=pot, bet=to_call, stack=stack,
+                      ip=ip, wet=tex["wet"], raised=raised)
+        if street == "river" and spot.n_opp == 1 and spot.use_cfr and stack > 0 and not raised:
+            solved = self._river_cfr(spot, board, calc, hero_idx, d, pot, to_call, stack, ip)
+            if solved is not None:
+                d, method = solved, "CFR river"
+                model_label = model_label.replace(", qui mise", "") + " (range d'equilibre)"
 
         F, acts_meta = d["F"], d["actions"]
         ids = [a["id"] for a in acts_meta]
@@ -551,17 +553,17 @@ class Solver:
         self._finish(res)
         return res
 
-    def _river_cfr(self, spot, calc, w_h, w_v, hero_idx, pot, to_call, stack, ip, raised):
-        """Equilibre du sous-jeu river (voir river_cfr.py). None -> repli sur l'heuristique."""
+    def _river_cfr(self, spot, board, calc, hero_idx, base, pot, to_call, stack, ip):
+        """Equilibre du sous-jeu river (river_cfr.py). None -> on garde l'heuristique.
+
+        Le solveur part des ranges a l'ENTREE de la river : il modelise lui-meme
+        qui mise et qui checke sur cette street.
+        """
+        from . import river_cfr
+        w_h, vills, _, _ = self.ranges(spot, board, before="river")
         try:
-            from . import river_cfr
-        except ImportError:
-            return None
-        if raised:
-            return None                                    # relance d'une relance : hors de l'arbre
-        try:
-            return river_cfr.decide(calc, w_h, w_v, hero_idx, pot=pot, bet=to_call, stack=stack,
-                                    ip=ip, seconds=spot.cfr_seconds)
+            return river_cfr.decide(calc, w_h, vills[0], hero_idx, base, pot=pot, bet=to_call,
+                                    stack=stack, ip=ip, seconds=spot.cfr_seconds)
         except river_cfr.Unsupported:
             return None
 
@@ -571,7 +573,7 @@ class Solver:
         return {"id": aid, "label": label, "freq": round(float(freq), 3),
                 "size_bb": None if size_bb is None else round(float(size_bb), 2),
                 "size_pct": None if size_pct is None else round(float(size_pct)),
-                "ev": None if ev is None else round(float(ev), 2)}
+                "ev": None if ev is None else round(float(ev), 2) + 0.0}
 
     @staticmethod
     def _finish(res):
