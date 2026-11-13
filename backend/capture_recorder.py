@@ -1,9 +1,11 @@
 """Enregistrement des captures pendant le jeu, pour la revue et l'evaluation.
 
 Deux declencheurs :
-  - automatique : a chaque nouvelle main ou nouvelle street (cartes du hero ou
-    board qui changent), et seulement sur une lecture CONFIRMEE par le lissage,
-    pour ne pas enregistrer d'image prise en pleine animation ;
+  - automatique, active par defaut : a chaque nouvelle main ou nouvelle street
+    (mode "street"), ou a chaque action (mode "action" : le pot ou une mise
+    change). Seulement sur une lecture CONFIRMEE par le lissage (pas d'image
+    prise en pleine animation) et BIEN CALIBREE (`quality`) : fenetre d'au
+    moins 900 px, feutre trouve, cartes du hero et du board toutes lues ;
   - manuel : bouton "Capture" de l'interface (route POST /api/snapshot).
 
 Chaque image PNG est accompagnee d'un fichier JSON de meme nom contenant ce
@@ -21,6 +23,10 @@ from concurrent.futures import ThreadPoolExecutor
 import cv2
 
 
+MIN_WIDTH = 900              # en dessous, la lecture des cartes n'est plus fiable
+SAVE_MODES = ("street", "action")
+
+
 class CaptureRecorder:
     def __init__(self, folder="captures", max_files=500):
         self.folder = folder
@@ -30,25 +36,58 @@ class CaptureRecorder:
         self.session = time.strftime("%Y%m%d-%H%M%S")
         self.count = 0
         self.last_file = None
+        self.last_skip = None        # raison du dernier refus (affichee dans l'interface)
         self._last_key = None
 
     # ------------------------------------------------------------ declencheurs
     @staticmethod
-    def _key(vision):
-        return (tuple(vision.get("hero") or ()), tuple(vision.get("board") or ()))
+    def _key(vision, mode):
+        """Ce qui doit changer pour justifier une nouvelle image.
 
-    def maybe_auto(self, frame, vision, confirmed):
-        """Enregistre si la lecture est confirmee et que la main ou la street a change."""
+        street : nouvelle main ou nouvelle carte au board ;
+        action : en plus, toute variation du pot ou d'une mise (chaque action).
+        """
+        key = (tuple(vision.get("hero") or ()), tuple(vision.get("board") or ()))
+        if mode == "action":
+            key += (vision.get("pot"), tuple(vision.get("bets") or ()))
+        return key
+
+    @staticmethod
+    def quality(vision):
+        """(True, None) si l'image est bien calibree, sinon (False, raison).
+
+        On n'enregistre que ce qui peut servir de verite terrain : fenetre assez
+        grande, feutre trouve (pas le repli sur l'image entiere), cartes du
+        hero et du board toutes lues.
+        """
+        w, h = vision.get("image_size") or (0, 0)
+        if w < MIN_WIDTH:
+            return False, f"fenetre trop petite ({w} px, minimum {MIN_WIDTH})"
+        fx, fy, fw, fh = vision.get("felt") or (0, 0, w, h)
+        if (fx, fy, fw, fh) == (0, 0, w, h) or not 0.3 <= fw / float(w) <= 0.95:
+            return False, "feutre non detecte"
         hero = vision.get("hero") or []
-        board = vision.get("board") or []
-        if not confirmed or len(hero) != 2 or not all(hero) or not all(board):
+        if len(hero) != 2 or not all(hero):
+            return False, "cartes du hero non lues"
+        if not all(vision.get("board") or []):
+            return False, "carte du board non lue"
+        return True, None
+
+    def maybe_auto(self, frame, vision, confirmed, mode="street"):
+        """Enregistre si la lecture est confirmee, bien calibree, et que le jeu a avance."""
+        if not confirmed:
             return None
-        key = self._key(vision)
+        ok, why = self.quality(vision)
+        if not ok:
+            self.last_skip = why
+            return None
+        key = self._key(vision, mode if mode in SAVE_MODES else "street")
         with self.lock:
             if key == self._last_key:
                 return None
             self._last_key = key
-        return self.save(frame, vision, reason="auto")
+        self.last_skip = None
+        return self.save(frame, vision, reason=f"auto, {mode}")
 
     def save(self, frame, vision=None, reason="manuel"):
         """Enregistre l'image (et la lecture si fournie). Renvoie le nom du fichier."""

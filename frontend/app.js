@@ -75,6 +75,10 @@
     $("pill-src").textContent = s.source || "—";
     $("btn-snap").textContent = s.saved ? `Capture (${s.saved})` : "Capture";
     if (s.last_saved) $("btn-snap").title = `Dernière image : ${s.last_saved}`;
+    // Pourquoi la derniere image n'a pas ete gardee (fenetre trop petite, carte non lue...)
+    $("save-info").textContent = s.save_skip
+      ? `Image non gardée : ${s.save_skip}`
+      : (s.saved ? `${s.saved} image(s) enregistrée(s) · dernière : ${s.last_saved}` : "Seules les images bien lues sont gardées (fenêtre ≥ 900 px, feutre et cartes lus).");
     const al = $("alert");
     if (s.error) { al.textContent = "Capture : " + s.error; al.classList.remove("hidden"); }
     else al.classList.add("hidden");
@@ -381,6 +385,7 @@
     grid.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === c.hero_position));
     $("tg-autopos").checked = c.auto_position !== false;
     $("tg-autosave").checked = !!c.save_captures;
+    setIfIdle("sel-savemode", c.save_mode || "street");
     $("pos-src").textContent = c.hero_position_source === "auto" ? "· détectée" : "";
     setIfIdle("sel-scenario", c.scenario);
     setIfIdle("sel-opener", c.opener);
@@ -434,6 +439,7 @@
     };
     $("tg-autopos").onchange = (e) => sendConfig({ auto_position: e.target.checked });
     $("tg-autosave").onchange = (e) => sendConfig({ save_captures: e.target.checked });
+    $("sel-savemode").onchange = (e) => sendConfig({ save_mode: e.target.value });
     $("btn-snap").onclick = async () => {
       try {
         const r = await fetch("/api/snapshot", { method: "POST" });

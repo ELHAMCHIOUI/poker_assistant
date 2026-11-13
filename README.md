@@ -29,6 +29,13 @@ python run.py --window "Betclic"                                     # vision se
 
 Puis ouvrir http://127.0.0.1:8000.
 
+Lancement rapide : double-cliquer sur `Lancer OpenGTO-Hero.bat`. Les réglages
+choisis dans l'interface (fenêtre suivie, big blind, enregistrement) sont
+retenus dans `opengto_settings.json`. En vision sur une fenêtre, les captures
+bien calibrées (fenêtre ≥ 900 px, feutre et cartes lus) sont enregistrées
+automatiquement dans `captures/`, à chaque main et street, ou à chaque action
+(`--save-mode action` ou le menu du panneau Capture) ; `--no-save` les coupe.
+
 ## Organisation
 
 | Dossier | Rôle |

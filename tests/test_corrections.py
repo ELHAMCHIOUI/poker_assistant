@@ -94,7 +94,7 @@ def test_range_de_3bet_depend_du_3_betteur(solver):
 # ---------------------------------------------------------------- live.py
 def test_live_decision_desactivee_par_defaut():
     from backend import live
-    eng = live.LiveEngine({"capture": {"mode": "monitor"}})
+    eng = live.LiveEngine({"capture": {"mode": "monitor"}}, settings_file=None)
     try:
         assert live.DEFAULT_CONFIG["live_decision"] is False
         with eng.cfg_lock:
@@ -109,7 +109,7 @@ def test_live_decision_desactivee_par_defaut():
 
 def test_stats_lues_par_copie():
     from backend import live
-    eng = live.LiveEngine({"capture": {"mode": "monitor"}})
+    eng = live.LiveEngine({"capture": {"mode": "monitor"}}, settings_file=None)
     try:
         s = eng.get_stats()
         s["analyses"] = 999

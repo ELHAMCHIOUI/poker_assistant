@@ -1,12 +1,18 @@
 """Lance OpenGTO-Hero : threads capture + analyse, puis le serveur web.
 
-    python run.py                          # ecran principal
+    python run.py                          # source et reglages du dernier lancement
     python run.py --monitor 2              # second ecran
     python run.py --window "Betclic"       # suit une fenetre par son titre
     python run.py --region 100 80 1280 900 # left top width height
     python run.py --image table1.png       # mode revue : decision GTO sur une capture
 
 Puis ouvrir http://127.0.0.1:8000
+
+Les reglages choisis dans l'interface (fenetre suivie, enregistrement des
+captures, big blind...) sont retenus dans opengto_settings.json et reappliques
+au lancement suivant : un double-clic sur "Lancer OpenGTO-Hero.bat" suffit.
+Les captures bien calibrees sont enregistrees par defaut dans captures/
+(--save-mode action pour une image a chaque action, --no-save pour aucune).
 """
 import argparse
 import os
@@ -29,16 +35,22 @@ def main():
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--fps", type=float, default=20, help="cadence du flux video")
-    ap.add_argument("--hz", type=float, default=3.0, help="cadence max de l'analyse vision")
-    ap.add_argument("--table-size", type=int, choices=(6, 8), default=6)
-    ap.add_argument("--position", default="BTN", help="position du hero")
-    ap.add_argument("--bb", type=float, default=0.10, help="valeur de la big blind en euros")
+    # Sans option, les valeurs retenues au dernier lancement (opengto_settings.json)
+    # s'appliquent ; une option donnee ici les remplace pour ce lancement.
+    ap.add_argument("--hz", type=float, help="cadence max de l'analyse vision (defaut 3)")
+    ap.add_argument("--table-size", type=int, choices=(6, 8))
+    ap.add_argument("--position", help="position du hero")
+    ap.add_argument("--bb", type=float, help="valeur de la big blind en euros (defaut 0.10)")
     ap.add_argument("--ranges", help="fichier JSON de ranges personnalisees")
     ap.add_argument("--save-captures", nargs="?", const="captures", metavar="DOSSIER",
-                    help="enregistre une image a chaque nouvelle main / street (defaut : captures)")
+                    help="enregistre les captures (actif par defaut) dans ce dossier")
+    ap.add_argument("--save-mode", choices=("street", "action"),
+                    help="street : a chaque main / street ; action : a chaque action")
+    ap.add_argument("--no-save", action="store_true", help="n'enregistre aucune capture")
     ap.add_argument("--no-browser", action="store_true")
     a = ap.parse_args()
 
+    cap = None                     # aucune source : celle retenue au dernier lancement
     if a.image:
         cap = {"mode": "image", "image_path": os.path.abspath(a.image)}
     elif a.window:
@@ -46,14 +58,17 @@ def main():
     elif a.region:
         l, t, w, h = a.region
         cap = {"mode": "region", "region": {"left": l, "top": t, "width": w, "height": h}}
-    else:
-        cap = {"mode": "monitor", "monitor": a.monitor if a.monitor is not None else 1}
+    elif a.monitor is not None:
+        cap = {"mode": "monitor", "monitor": a.monitor}
 
-    engine = LiveEngine({"capture": cap, "capture_fps": a.fps, "analysis_hz": a.hz,
-                         "table_size": a.table_size, "hero_position": a.position.upper(),
-                         "big_blind": a.bb,
-                         "save_captures": bool(a.save_captures),
-                         "save_dir": a.save_captures or "captures"})
+    given = {"capture": cap, "capture_fps": a.fps, "analysis_hz": a.hz,
+             "table_size": a.table_size, "big_blind": a.bb, "save_mode": a.save_mode,
+             "hero_position": a.position.upper() if a.position else None}
+    if a.save_captures:
+        given.update(save_captures=True, save_dir=a.save_captures)
+    if a.no_save:
+        given["save_captures"] = False
+    engine = LiveEngine({k: v for k, v in given.items() if v is not None})
     if a.ranges:
         n = engine.solver.book.load_json(a.ranges)
         print(f"[ranges] {n} charts charges depuis {a.ranges}")

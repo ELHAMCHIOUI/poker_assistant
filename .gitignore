@@ -5,6 +5,8 @@ __pycache__/
 venv/
 # captures enregistrees pendant une session (les captures annotees restent suivies)
 captures/session_*
+# reglages retenus entre deux lancements (propres a chaque poste)
+opengto_settings.json
 # sorties d'outils
 eval_out/
 _debug_overlay.png

@@ -20,6 +20,8 @@ produite pendant la main.
 """
 import base64
 import copy
+import json
+import os
 import threading
 import time
 import traceback
@@ -57,7 +59,8 @@ DEFAULT_CONFIG = {
     "stream_width": 1280,
     "jpeg_quality": 70,
     "smoothing": 3,             # fenetre de vote des lectures (1 = desactive)
-    "save_captures": False,     # enregistre une image a chaque nouvelle main / street
+    "save_captures": True,      # enregistre les images bien calibrees pendant le jeu (vision)
+    "save_mode": "street",      # street : chaque nouvelle main / street ; action : chaque action
     "save_dir": "captures",     # dossier des images enregistrees (PNG + JSON de lecture)
     # -- jeu
     "table_size": 6,
@@ -69,10 +72,39 @@ DEFAULT_CONFIG = {
     "big_blind": 0.10,          # valeur d'une BB en euros (pot lu en EUR / BB = pot en BB)
     "stack_bb": 100.0,
     "mc_iterations": 6000,
-    "live_decision": True,        # autorise le calcul de la decision en direct
+    "live_decision": False,        # autorise le calcul de la decision en direct
     "auto_tracking": True,      # scenario, ouvreur, mise a payer et tapis lus sur la table
     "auto_bb": True,            # valeur de la BB lue sur les blindes posees
 }
+
+
+# Reglages retenus d'un lancement a l'autre : la source suivie (fenetre,
+# ecran, zone), l'enregistrement des captures et les parametres de la table.
+# Le mode revue (source "image") n'est jamais retenu : il se choisit a chaque fois.
+SETTINGS_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                             "opengto_settings.json")
+PERSIST_KEYS = ("capture", "save_captures", "save_mode", "save_dir", "big_blind",
+                "table_size", "auto_position", "analysis_hz", "diff_threshold")
+
+
+def load_settings(path=SETTINGS_FILE):
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    return {k: v for k, v in data.items() if k in PERSIST_KEYS} if isinstance(data, dict) else {}
+
+
+def save_settings(cfg, path=SETTINGS_FILE):
+    keep = {k: cfg[k] for k in PERSIST_KEYS if k in cfg}
+    if (keep.get("capture") or {}).get("mode") == "image":
+        keep.pop("capture")
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(keep, f, ensure_ascii=False, indent=2)
+    except OSError as e:
+        print(f"[reglages] non enregistres : {e}")
 
 
 def _merge(dst, src):
@@ -132,8 +164,11 @@ class Stabilizer:
 
 
 class LiveEngine:
-    def __init__(self, config=None):
-        self.cfg = _merge(copy.deepcopy(DEFAULT_CONFIG), config or {})
+    def __init__(self, config=None, settings_file=SETTINGS_FILE):
+        # Ordre : valeurs par defaut < reglages retenus < options de la ligne de commande.
+        self.settings_file = settings_file
+        base = _merge(copy.deepcopy(DEFAULT_CONFIG), load_settings(settings_file) if settings_file else {})
+        self.cfg = _merge(base, config or {})
         self.capture = ScreenCapture(self.cfg["capture"])
         self.extractor = TableExtractor()
         self.solver = Solver()
@@ -158,7 +193,7 @@ class LiveEngine:
         self.stats = {"capture_fps": 0.0, "analysis_hz": 0.0, "analyses": 0,
                       "skipped": 0, "last_analysis_ms": None, "last_solver_ms": None,
                       "mse": None, "source": "", "error": None,
-                      "saved": 0, "last_saved": None}
+                      "saved": 0, "last_saved": None, "save_skip": None}
 
         # Interne
         self._pending_frame = None
@@ -221,6 +256,8 @@ class LiveEngine:
                 self._ref_thumb = None
         if "save_dir" in patch:
             self.recorder.folder = cfg["save_dir"]
+        if self.settings_file:
+            save_settings(cfg, self.settings_file)
         if "smoothing" in patch:
             with self.lock:
                 self.stab = Stabilizer(cfg["smoothing"])
@@ -341,9 +378,11 @@ class LiveEngine:
                         self._confirm = pending
                     cfg = self.get_config()
                     if cfg.get("save_captures") and cfg["capture"].get("mode") != "image":
-                        name = self.recorder.maybe_auto(frame, vision, confirmed=not pending)
+                        name = self.recorder.maybe_auto(frame, vision, confirmed=not pending,
+                                                        mode=cfg.get("save_mode", "street"))
                         if name:
                             self._stat(saved=self.recorder.count, last_saved=name)
+                        self._stat(save_skip=self.recorder.last_skip)
                     self._stat_inc("analyses")
                     self._stat(last_analysis_ms=raw["analysis_ms"])
                     times.append(time.perf_counter())
@@ -431,8 +470,8 @@ class LiveEngine:
                     n_opp=max(1, vision.get("opponents") or 1),
                     position=cfg["hero_position"], table_size=int(cfg["table_size"]),
                     iters=int(cfg["mc_iterations"]), **kw)
-        #review = cfg["capture"].get("mode") == "image"
-        review = True  # pour le moment, on calcule toujours la decision en direct
+        review = cfg["capture"].get("mode") == "image"
+        
         live_decision = bool(cfg.get("live_decision", False))
         if not review and not live_decision:
             gto = self.solver._empty(spot, vision.get("street_key", "unknown"),

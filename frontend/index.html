@@ -174,9 +174,16 @@
           </div>
         </div>
         <div style="display:flex;flex-direction:column;gap:10px">
-          <label class="switch" title="Une image PNG + sa lecture JSON à chaque nouvelle main ou street, dans captures/">
-            <input type="checkbox" id="tg-autosave"><span class="slider"></span><span class="switch-label">Enregistrer à chaque main / street</span>
-          </label>
+          <div class="inline" style="align-items:center">
+            <label class="switch" title="Images bien calibrées (PNG + lecture JSON) enregistrées dans captures/ pendant le jeu">
+              <input type="checkbox" id="tg-autosave"><span class="slider"></span><span class="switch-label">Enregistrer les captures</span>
+            </label>
+            <select id="sel-savemode" title="Quand enregistrer une image">
+              <option value="street">à chaque street</option>
+              <option value="action">à chaque action</option>
+            </select>
+          </div>
+          <div class="muted small" id="save-info">Seules les images bien lues sont gardées (fenêtre ≥ 900 px, feutre et cartes lus).</div>
           <label class="switch">
             <input type="checkbox" id="tg-4color"><span class="slider"></span><span class="switch-label">Jeu 4 couleurs</span>
           </label>

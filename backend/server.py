@@ -53,6 +53,7 @@ class ConfigPatch(BaseModel):
     hero_position: Optional[str] = None
     auto_position: Optional[bool] = None
     save_captures: Optional[bool] = None
+    save_mode: Optional[Literal["street", "action"]] = None
     save_dir: Optional[str] = None
     scenario: Optional[Literal["auto", "RFI", "vs_open", "vs_3bet"]] = None
     opener: Optional[str] = None
