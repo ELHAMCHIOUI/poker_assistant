@@ -321,5 +321,1785 @@
       null,
       null
     ]
+  },
+  "session_20261113-034429_001_preflop_TsJc.png": {
+    "board": [],
+    "hero": [
+      "Ts",
+      "Jc"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 1 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_002_flop_TsJc.png": {
+    "board": [
+      "8c",
+      "9s",
+      "Jh"
+    ],
+    "hero": [
+      "Ts",
+      "Jc"
+    ],
+    "pot": 0.3,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 1 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_003_turn_TsJc.png": {
+    "board": [
+      "8c",
+      "9s",
+      "Jh",
+      "6c"
+    ],
+    "hero": [
+      "Ts",
+      "Jc"
+    ],
+    "pot": 0.68,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 1 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_004_preflop_7hQd.png": {
+    "board": [],
+    "hero": [
+      "7h",
+      "Qd"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 2 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_005_flop_7hQd.png": {
+    "board": [
+      "3s",
+      "8d",
+      "7s"
+    ],
+    "hero": [
+      "7h",
+      "Qd"
+    ],
+    "pot": 0.24,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 2 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_006_turn_7hQd.png": {
+    "board": [
+      "3s",
+      "8d",
+      "7s",
+      "Jc"
+    ],
+    "hero": [
+      "7h",
+      "Qd"
+    ],
+    "pot": 0.34,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 2 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_007_river_7hQd.png": {
+    "board": [
+      "3s",
+      "8d",
+      "7s",
+      "Jc",
+      "5d"
+    ],
+    "hero": [
+      "7h",
+      "Qd"
+    ],
+    "pot": 0.34,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 2 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_012_preflop_5s8s.png": {
+    "board": [],
+    "hero": [
+      "5s",
+      "8s"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 4 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_013_flop_5s8s.png": {
+    "board": [
+      "5c",
+      "5d",
+      "Qc"
+    ],
+    "hero": [
+      "5s",
+      "8s"
+    ],
+    "pot": 0.2,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 4 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_014_turn_5s8s.png": {
+    "board": [
+      "5c",
+      "5d",
+      "Qc",
+      "Jc"
+    ],
+    "hero": [
+      "5s",
+      "8s"
+    ],
+    "pot": 0.35,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 4 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_015_preflop_6c5d.png": {
+    "board": [],
+    "hero": [
+      "6c",
+      "5d"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-034429, main 5 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_016_flop_6c5d.png": {
+    "board": [
+      "5s",
+      "2s",
+      "4h"
+    ],
+    "hero": [
+      "6c",
+      "5d"
+    ],
+    "pot": 0.2,
+    "note": "session 20261113-034429, main 5 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_017_turn_6c5d.png": {
+    "board": [
+      "5s",
+      "2s",
+      "4h",
+      "7s"
+    ],
+    "hero": [
+      "6c",
+      "5d"
+    ],
+    "pot": 0.2,
+    "note": "session 20261113-034429, main 5 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_018_river_6c5d.png": {
+    "board": [
+      "5s",
+      "2s",
+      "4h",
+      "7s",
+      "Js"
+    ],
+    "hero": [
+      "6c",
+      "5d"
+    ],
+    "pot": 0.3,
+    "note": "session 20261113-034429, main 5 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_019_preflop_2h5h.png": {
+    "board": [],
+    "hero": [
+      "2h",
+      "5h"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-034429, main 6 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_024_preflop_5d6d.png": {
+    "board": [],
+    "hero": [
+      "5d",
+      "6d"
+    ],
+    "pot": 0.49,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 8 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_025_preflop_5h4d.png": {
+    "board": [],
+    "hero": [
+      "5h",
+      "4d"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 9 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_026_preflop_Qs5h.png": {
+    "board": [],
+    "hero": [
+      "Qs",
+      "5h"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-034429, main 10 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_027_flop_Qs5h.png": {
+    "board": [
+      "Td",
+      "Th",
+      "9c"
+    ],
+    "hero": [
+      "Qs",
+      "5h"
+    ],
+    "pot": 0.15,
+    "note": "session 20261113-034429, main 10 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_028_turn_Qs5h.png": {
+    "board": [
+      "Td",
+      "Th",
+      "9c",
+      "6c"
+    ],
+    "hero": [
+      "Qs",
+      "5h"
+    ],
+    "pot": 0.15,
+    "note": "session 20261113-034429, main 10 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_033_preflop_3dTc.png": {
+    "board": [],
+    "hero": [
+      "3d",
+      "Tc"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 12 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_034_flop_3dTc.png": {
+    "board": [
+      "Jd",
+      "4d",
+      "Kc"
+    ],
+    "hero": [
+      "3d",
+      "Tc"
+    ],
+    "pot": 0.15,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 12 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_035_turn_3dTc.png": {
+    "board": [
+      "Jd",
+      "4d",
+      "Kc",
+      "6h"
+    ],
+    "hero": [
+      "3d",
+      "Tc"
+    ],
+    "pot": 0.15,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 12 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_036_river_3dTc.png": {
+    "board": [
+      "Jd",
+      "4d",
+      "Kc",
+      "6h",
+      "7d"
+    ],
+    "hero": [
+      "3d",
+      "Tc"
+    ],
+    "pot": 0.15,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 12 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_037_preflop_Tc7c.png": {
+    "board": [],
+    "hero": [
+      "Tc",
+      "7c"
+    ],
+    "pot": 0.12,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 13 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_038_flop_Tc7c.png": {
+    "board": [
+      "3h",
+      "8d",
+      "7s"
+    ],
+    "hero": [
+      "Tc",
+      "7c"
+    ],
+    "pot": 0.3,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 13 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_039_turn_Tc7c.png": {
+    "board": [
+      "3h",
+      "8d",
+      "7s",
+      "7d"
+    ],
+    "hero": [
+      "Tc",
+      "7c"
+    ],
+    "pot": 0.45,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 13 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_040_river_Tc7c.png": {
+    "board": [
+      "3h",
+      "8d",
+      "7s",
+      "7d",
+      "2d"
+    ],
+    "hero": [
+      "Tc",
+      "7c"
+    ],
+    "pot": 1.35,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 13 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_041_preflop_5cQh.png": {
+    "board": [],
+    "hero": [
+      "5c",
+      "Qh"
+    ],
+    "pot": 0.12,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 14 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_043_preflop_8dAc.png": {
+    "board": [],
+    "hero": [
+      "8d",
+      "Ac"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-034429, main 16 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_044_flop_8dAc.png": {
+    "board": [
+      "6d",
+      "6c",
+      "7h"
+    ],
+    "hero": [
+      "8d",
+      "Ac"
+    ],
+    "pot": 0.41,
+    "note": "session 20261113-034429, main 16 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_045_preflop_8cAs.png": {
+    "board": [],
+    "hero": [
+      "8c",
+      "As"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 17 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_046_flop_8cAs.png": {
+    "board": [
+      "5c",
+      "Ah",
+      "3s"
+    ],
+    "hero": [
+      "8c",
+      "As"
+    ],
+    "pot": 0.22,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 17 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_047_turn_8cAs.png": {
+    "board": [
+      "5c",
+      "Ah",
+      "3s",
+      "7c"
+    ],
+    "hero": [
+      "8c",
+      "As"
+    ],
+    "pot": 1.1,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 17 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_048_river_8cAs.png": {
+    "board": [
+      "5c",
+      "Ah",
+      "3s",
+      "7c",
+      "2c"
+    ],
+    "hero": [
+      "8c",
+      "As"
+    ],
+    "pot": 1.1,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 17 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_049_preflop_QhJc.png": {
+    "board": [],
+    "hero": [
+      "Qh",
+      "Jc"
+    ],
+    "pot": 0.29,
+    "note": "session 20261113-034429, main 18 : cartes et pot verifies sur image"
+  },
+  "session_20261113-034429_051_preflop_3d3h.png": {
+    "board": [],
+    "hero": [
+      "3d",
+      "3h"
+    ],
+    "pot": 0.37,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 20 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_052_flop_3d3h.png": {
+    "board": [
+      "Kc",
+      "Js",
+      "2d"
+    ],
+    "hero": [
+      "3d",
+      "3h"
+    ],
+    "pot": 0.6,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 20 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_053_turn_3d3h.png": {
+    "board": [
+      "Kc",
+      "Js",
+      "2d",
+      "Jc"
+    ],
+    "hero": [
+      "3d",
+      "3h"
+    ],
+    "pot": 0.6,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 20 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_054_preflop_As4c.png": {
+    "board": [],
+    "hero": [
+      "As",
+      "4c"
+    ],
+    "pot": 0.19,
+    "hero_position": "SB",
+    "note": "session 20261113-034429, main 21 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_055_preflop_7dKh.png": {
+    "board": [],
+    "hero": [
+      "7d",
+      "Kh"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 22 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_056_flop_7dKh.png": {
+    "board": [
+      "Js",
+      "2d",
+      "Kc"
+    ],
+    "hero": [
+      "7d",
+      "Kh"
+    ],
+    "pot": 0.45,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 22 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_057_turn_7dKh.png": {
+    "board": [
+      "Js",
+      "2d",
+      "Kc",
+      "4d"
+    ],
+    "hero": [
+      "7d",
+      "Kh"
+    ],
+    "pot": 0.45,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 22 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_058_river_7dKh.png": {
+    "board": [
+      "Js",
+      "2d",
+      "Kc",
+      "4d",
+      "Qc"
+    ],
+    "hero": [
+      "7d",
+      "Kh"
+    ],
+    "pot": 0.94,
+    "hero_position": "BTN",
+    "note": "session 20261113-034429, main 22 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_060_preflop_7h9s.png": {
+    "board": [],
+    "hero": [
+      "7h",
+      "9s"
+    ],
+    "pot": 0.12,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 24 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-034429_061_river_7h9s.png": {
+    "board": [
+      "Jh",
+      "Qd",
+      "4c",
+      "Kh",
+      "8s"
+    ],
+    "hero": [
+      "7h",
+      "9s"
+    ],
+    "pot": 0.62,
+    "hero_position": "BB",
+    "note": "session 20261113-034429, main 24 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_001_preflop_2cQd.png": {
+    "board": [],
+    "hero": [
+      "2c",
+      "Qd"
+    ],
+    "pot": 0.12,
+    "note": "session 20261113-042108, main 25 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_002_preflop_6d4c.png": {
+    "board": [],
+    "hero": [
+      "6d",
+      "4c"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 26 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_004_preflop_5h5s.png": {
+    "board": [],
+    "hero": [
+      "5h",
+      "5s"
+    ],
+    "pot": 0.07,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 28 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_005_flop_5h5s.png": {
+    "board": [
+      "5d",
+      "6h",
+      "2d"
+    ],
+    "hero": [
+      "5h",
+      "5s"
+    ],
+    "pot": 1.05,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 28 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_006_turn_5h5s.png": {
+    "board": [
+      "5d",
+      "6h",
+      "2d",
+      "9d"
+    ],
+    "hero": [
+      "5h",
+      "5s"
+    ],
+    "pot": 3.09,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 28 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_007_river_5h5s.png": {
+    "board": [
+      "5d",
+      "6h",
+      "2d",
+      "9d",
+      "Js"
+    ],
+    "hero": [
+      "5h",
+      "5s"
+    ],
+    "pot": 4.97,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 28 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_008_preflop_9hKs.png": {
+    "board": [],
+    "hero": [
+      "9h",
+      "Ks"
+    ],
+    "pot": 0.37,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 29 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_009_preflop_Ah5d.png": {
+    "board": [],
+    "hero": [
+      "Ah",
+      "5d"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 30 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_010_flop_Ah5d.png": {
+    "board": [
+      "Kd",
+      "8d",
+      "Ts"
+    ],
+    "hero": [
+      "Ah",
+      "5d"
+    ],
+    "pot": 0.31,
+    "note": "session 20261113-042108, main 30 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_011_turn_Ah5d.png": {
+    "board": [
+      "Kd",
+      "8d",
+      "Ts",
+      "6d"
+    ],
+    "hero": [
+      "Ah",
+      "5d"
+    ],
+    "pot": 0.31,
+    "note": "session 20261113-042108, main 30 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_015_preflop_3d4s.png": {
+    "board": [],
+    "hero": [
+      "3d",
+      "4s"
+    ],
+    "pot": 0.07,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 32 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_016_preflop_6d9d.png": {
+    "board": [],
+    "hero": [
+      "6d",
+      "9d"
+    ],
+    "pot": 0.09,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 33 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_017_flop_6d9d.png": {
+    "board": [
+      "Ah",
+      "Kd",
+      "8h"
+    ],
+    "hero": [
+      "6d",
+      "9d"
+    ],
+    "pot": 0.38,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 33 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_018_turn_6d9d.png": {
+    "board": [
+      "Ah",
+      "Kd",
+      "8h",
+      "5c"
+    ],
+    "hero": [
+      "6d",
+      "9d"
+    ],
+    "pot": 0.38,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 33 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_019_preflop_Td6s.png": {
+    "board": [],
+    "hero": [
+      "Td",
+      "6s"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 34 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_021_preflop_5h7h.png": {
+    "board": [],
+    "hero": [
+      "5h",
+      "7h"
+    ],
+    "pot": 0.07,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 36 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_022_flop_5h7h.png": {
+    "board": [
+      "7c",
+      "Kh",
+      "Qd"
+    ],
+    "hero": [
+      "5h",
+      "7h"
+    ],
+    "pot": 0.1,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 36 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_023_turn_5h7h.png": {
+    "board": [
+      "7c",
+      "Kh",
+      "Qd",
+      "Ad"
+    ],
+    "hero": [
+      "5h",
+      "7h"
+    ],
+    "pot": 0.1,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 36 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_024_river_5h7h.png": {
+    "board": [
+      "7c",
+      "Kh",
+      "Qd",
+      "Ad",
+      "Th"
+    ],
+    "hero": [
+      "5h",
+      "7h"
+    ],
+    "pot": 0.1,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 36 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_025_preflop_2s4s.png": {
+    "board": [],
+    "hero": [
+      "2s",
+      "4s"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 37 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_026_preflop_Jh4d.png": {
+    "board": [],
+    "hero": [
+      "Jh",
+      "4d"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 38 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_028_preflop_KsAc.png": {
+    "board": [],
+    "hero": [
+      "Ks",
+      "Ac"
+    ],
+    "pot": 0.17,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 40 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_029_flop_KsAc.png": {
+    "board": [
+      "7h",
+      "Th",
+      "5s"
+    ],
+    "hero": [
+      "Ks",
+      "Ac"
+    ],
+    "pot": 0.47,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 40 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_030_turn_KsAc.png": {
+    "board": [
+      "7h",
+      "Th",
+      "5s",
+      "Tc"
+    ],
+    "hero": [
+      "Ks",
+      "Ac"
+    ],
+    "pot": 0.47,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 40 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_031_river_KsAc.png": {
+    "board": [
+      "7h",
+      "Th",
+      "5s",
+      "Tc",
+      "Jd"
+    ],
+    "hero": [
+      "Ks",
+      "Ac"
+    ],
+    "pot": 0.79,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 40 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_032_preflop_5h9h.png": {
+    "board": [],
+    "hero": [
+      "5h",
+      "9h"
+    ],
+    "pot": 0.07,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 41 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_033_flop_5h9h.png": {
+    "board": [
+      "Js",
+      "7c",
+      "9c"
+    ],
+    "hero": [
+      "5h",
+      "9h"
+    ],
+    "pot": 0.1,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 41 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_034_turn_5h9h.png": {
+    "board": [
+      "Js",
+      "7c",
+      "9c",
+      "Kc"
+    ],
+    "hero": [
+      "5h",
+      "9h"
+    ],
+    "pot": 0.1,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 41 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_035_preflop_Tc4c.png": {
+    "board": [],
+    "hero": [
+      "Tc",
+      "4c"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 42 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_040_preflop_5cJd.png": {
+    "board": [],
+    "hero": [
+      "5c",
+      "Jd"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 44 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_041_preflop_5s9s.png": {
+    "board": [],
+    "hero": [
+      "5s",
+      "9s"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 45 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_042_preflop_2h4h.png": {
+    "board": [],
+    "hero": [
+      "2h",
+      "4h"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 46 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_044_preflop_4h5s.png": {
+    "board": [],
+    "hero": [
+      "4h",
+      "5s"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 48 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_045_preflop_5d5c.png": {
+    "board": [],
+    "hero": [
+      "5d",
+      "5c"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 49 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_046_preflop_Js2c.png": {
+    "board": [],
+    "hero": [
+      "Js",
+      "2c"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 50 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_048_preflop_4d4c.png": {
+    "board": [],
+    "hero": [
+      "4d",
+      "4c"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 52 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_049_flop_4d4c.png": {
+    "board": [
+      "Kc",
+      "3s",
+      "Jc"
+    ],
+    "hero": [
+      "4d",
+      "4c"
+    ],
+    "pot": 0.17,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 52 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_050_turn_4d4c.png": {
+    "board": [
+      "Kc",
+      "3s",
+      "Jc",
+      "As"
+    ],
+    "hero": [
+      "4d",
+      "4c"
+    ],
+    "pot": 0.17,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 52 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_051_preflop_8cKc.png": {
+    "board": [],
+    "hero": [
+      "8c",
+      "Kc"
+    ],
+    "pot": 0.07,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 53 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_052_flop_8cKc.png": {
+    "board": [
+      "2h",
+      "3d",
+      "5h"
+    ],
+    "hero": [
+      "8c",
+      "Kc"
+    ],
+    "pot": 0.3,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 53 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_053_turn_8cKc.png": {
+    "board": [
+      "2h",
+      "3d",
+      "5h",
+      "6c"
+    ],
+    "hero": [
+      "8c",
+      "Kc"
+    ],
+    "pot": 0.3,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 53 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_054_preflop_2hKs.png": {
+    "board": [],
+    "hero": [
+      "2h",
+      "Ks"
+    ],
+    "pot": 0.17,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 54 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_056_preflop_2sKs.png": {
+    "board": [],
+    "hero": [
+      "2s",
+      "Ks"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 56 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_057_flop_2sKs.png": {
+    "board": [
+      "Kc",
+      "Jc",
+      "7s"
+    ],
+    "hero": [
+      "2s",
+      "Ks"
+    ],
+    "pot": 0.22,
+    "note": "session 20261113-042108, main 56 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_058_turn_2sKs.png": {
+    "board": [
+      "Kc",
+      "Jc",
+      "7s",
+      "4d"
+    ],
+    "hero": [
+      "2s",
+      "Ks"
+    ],
+    "pot": 0.22,
+    "note": "session 20261113-042108, main 56 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_059_river_2sKs.png": {
+    "board": [
+      "Kc",
+      "Jc",
+      "7s",
+      "4d",
+      "3c"
+    ],
+    "hero": [
+      "2s",
+      "Ks"
+    ],
+    "pot": 0.22,
+    "note": "session 20261113-042108, main 56 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_060_preflop_QhTs.png": {
+    "board": [],
+    "hero": [
+      "Qh",
+      "Ts"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 57 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_061_flop_QhTs.png": {
+    "board": [
+      "5c",
+      "7d",
+      "8d"
+    ],
+    "hero": [
+      "Qh",
+      "Ts"
+    ],
+    "pot": 0.2,
+    "note": "session 20261113-042108, main 57 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_062_turn_QhTs.png": {
+    "board": [
+      "5c",
+      "7d",
+      "8d",
+      "Ac"
+    ],
+    "hero": [
+      "Qh",
+      "Ts"
+    ],
+    "pot": 0.2,
+    "note": "session 20261113-042108, main 57 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_063_preflop_TcAc.png": {
+    "board": [],
+    "hero": [
+      "Tc",
+      "Ac"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 58 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_064_flop_TcAc.png": {
+    "board": [
+      "Td",
+      "3h",
+      "6d"
+    ],
+    "hero": [
+      "Tc",
+      "Ac"
+    ],
+    "pot": 0.22,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 58 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_065_turn_TcAc.png": {
+    "board": [
+      "Td",
+      "3h",
+      "6d",
+      "3d"
+    ],
+    "hero": [
+      "Tc",
+      "Ac"
+    ],
+    "pot": 0.22,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 58 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_066_river_TcAc.png": {
+    "board": [
+      "Td",
+      "3h",
+      "6d",
+      "3d",
+      "Th"
+    ],
+    "hero": [
+      "Tc",
+      "Ac"
+    ],
+    "pot": 0.37,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 58 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_068_preflop_Td6d.png": {
+    "board": [],
+    "hero": [
+      "Td",
+      "6d"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 60 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_069_flop_Td6d.png": {
+    "board": [
+      "Kc",
+      "8d",
+      "6s"
+    ],
+    "hero": [
+      "Td",
+      "6d"
+    ],
+    "pot": 0.35,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 60 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_070_turn_Td6d.png": {
+    "board": [
+      "Kc",
+      "8d",
+      "6s",
+      "3s"
+    ],
+    "hero": [
+      "Td",
+      "6d"
+    ],
+    "pot": 0.35,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 60 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_071_river_Td6d.png": {
+    "board": [
+      "Kc",
+      "8d",
+      "6s",
+      "3s",
+      "9h"
+    ],
+    "hero": [
+      "Td",
+      "6d"
+    ],
+    "pot": 0.35,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 60 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_072_preflop_4cKc.png": {
+    "board": [],
+    "hero": [
+      "4c",
+      "Kc"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 61 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_073_flop_4cKc.png": {
+    "board": [
+      "As",
+      "3h",
+      "Ac"
+    ],
+    "hero": [
+      "4c",
+      "Kc"
+    ],
+    "pot": 0.17,
+    "note": "session 20261113-042108, main 61 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_074_turn_4cKc.png": {
+    "board": [
+      "As",
+      "3h",
+      "Ac",
+      "7c"
+    ],
+    "hero": [
+      "4c",
+      "Kc"
+    ],
+    "pot": 0.17,
+    "note": "session 20261113-042108, main 61 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_075_river_4cKc.png": {
+    "board": [
+      "As",
+      "3h",
+      "Ac",
+      "7c",
+      "3c"
+    ],
+    "hero": [
+      "4c",
+      "Kc"
+    ],
+    "pot": 0.17,
+    "note": "session 20261113-042108, main 61 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_076_preflop_8dJd.png": {
+    "board": [],
+    "hero": [
+      "8d",
+      "Jd"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 62 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_077_flop_8dJd.png": {
+    "board": [
+      "4d",
+      "6d",
+      "Kc"
+    ],
+    "hero": [
+      "8d",
+      "Jd"
+    ],
+    "pot": 0.32,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 62 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_078_turn_8dJd.png": {
+    "board": [
+      "4d",
+      "6d",
+      "Kc",
+      "Ts"
+    ],
+    "hero": [
+      "8d",
+      "Jd"
+    ],
+    "pot": 0.62,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 62 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_080_preflop_Js3h.png": {
+    "board": [],
+    "hero": [
+      "Js",
+      "3h"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 64 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_081_preflop_7c5d.png": {
+    "board": [],
+    "hero": [
+      "7c",
+      "5d"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 65 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_082_preflop_As8d.png": {
+    "board": [],
+    "hero": [
+      "As",
+      "8d"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 66 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_083_flop_As8d.png": {
+    "board": [
+      "2h",
+      "Ah",
+      "Kh"
+    ],
+    "hero": [
+      "As",
+      "8d"
+    ],
+    "pot": 0.47,
+    "note": "session 20261113-042108, main 66 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_087_preflop_AdAc.png": {
+    "board": [],
+    "hero": [
+      "Ad",
+      "Ac"
+    ],
+    "pot": 0.07,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 68 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_088_flop_AdAc.png": {
+    "board": [
+      "9s",
+      "7s",
+      "8d"
+    ],
+    "hero": [
+      "Ad",
+      "Ac"
+    ],
+    "pot": 0.55,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 68 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_089_turn_AdAc.png": {
+    "board": [
+      "9s",
+      "7s",
+      "8d",
+      "Jd"
+    ],
+    "hero": [
+      "Ad",
+      "Ac"
+    ],
+    "pot": 0.55,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 68 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_090_river_AdAc.png": {
+    "board": [
+      "9s",
+      "7s",
+      "8d",
+      "Jd",
+      "Jc"
+    ],
+    "hero": [
+      "Ad",
+      "Ac"
+    ],
+    "pot": 1.25,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 68 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_091_preflop_Tc6h.png": {
+    "board": [],
+    "hero": [
+      "Tc",
+      "6h"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 69 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_092_preflop_Qc7h.png": {
+    "board": [],
+    "hero": [
+      "Qc",
+      "7h"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 70 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_095_preflop_8d7h.png": {
+    "board": [],
+    "hero": [
+      "8d",
+      "7h"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 72 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_096_preflop_2c8c.png": {
+    "board": [],
+    "hero": [
+      "2c",
+      "8c"
+    ],
+    "pot": 0.07,
+    "hero_position": "SB",
+    "note": "session 20261113-042108, main 73 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_097_preflop_2sTd.png": {
+    "board": [],
+    "hero": [
+      "2s",
+      "Td"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 74 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_100_preflop_4cJs.png": {
+    "board": [],
+    "hero": [
+      "4c",
+      "Js"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 76 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_101_preflop_3s9h.png": {
+    "board": [],
+    "hero": [
+      "3s",
+      "9h"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 77 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_102_preflop_As3c.png": {
+    "board": [],
+    "hero": [
+      "As",
+      "3c"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 78 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_103_flop_As3c.png": {
+    "board": [
+      "2c",
+      "Jh",
+      "6d"
+    ],
+    "hero": [
+      "As",
+      "3c"
+    ],
+    "pot": 0.5,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 78 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_108_preflop_9hKs.png": {
+    "board": [],
+    "hero": [
+      "9h",
+      "Ks"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 80 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_109_preflop_3sQc.png": {
+    "board": [],
+    "hero": [
+      "3s",
+      "Qc"
+    ],
+    "pot": 0.07,
+    "note": "session 20261113-042108, main 81 : cartes et pot verifies sur image"
+  },
+  "session_20261113-042108_110_preflop_6s3s.png": {
+    "board": [],
+    "hero": [
+      "6s",
+      "3s"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 82 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_111_flop_6s3s.png": {
+    "board": [
+      "5c",
+      "Js",
+      "9h"
+    ],
+    "hero": [
+      "6s",
+      "3s"
+    ],
+    "pot": 0.24,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 82 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_112_turn_6s3s.png": {
+    "board": [
+      "5c",
+      "Js",
+      "9h",
+      "Td"
+    ],
+    "hero": [
+      "6s",
+      "3s"
+    ],
+    "pot": 0.24,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 82 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_117_preflop_9c2d.png": {
+    "board": [],
+    "hero": [
+      "9c",
+      "2d"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 84 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_118_preflop_2s8s.png": {
+    "board": [],
+    "hero": [
+      "2s",
+      "8s"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 85 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_119_flop_2s8s.png": {
+    "board": [
+      "3d",
+      "Td",
+      "9d"
+    ],
+    "hero": [
+      "2s",
+      "8s"
+    ],
+    "pot": 0.1,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 85 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_120_turn_2s8s.png": {
+    "board": [
+      "3d",
+      "Td",
+      "9d",
+      "7h"
+    ],
+    "hero": [
+      "2s",
+      "8s"
+    ],
+    "pot": 0.1,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 85 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_121_river_2s8s.png": {
+    "board": [
+      "3d",
+      "Td",
+      "9d",
+      "7h",
+      "7c"
+    ],
+    "hero": [
+      "2s",
+      "8s"
+    ],
+    "pot": 0.1,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 85 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_122_preflop_5s3s.png": {
+    "board": [],
+    "hero": [
+      "5s",
+      "3s"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 86 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_123_flop_5s3s.png": {
+    "board": [
+      "9s",
+      "9c",
+      "Th"
+    ],
+    "hero": [
+      "5s",
+      "3s"
+    ],
+    "pot": 0.3,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 86 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_124_turn_5s3s.png": {
+    "board": [
+      "9s",
+      "9c",
+      "Th",
+      "Ad"
+    ],
+    "hero": [
+      "5s",
+      "3s"
+    ],
+    "pot": 0.3,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 86 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_125_river_5s3s.png": {
+    "board": [
+      "9s",
+      "9c",
+      "Th",
+      "Ad",
+      "6s"
+    ],
+    "hero": [
+      "5s",
+      "3s"
+    ],
+    "pot": 0.3,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 86 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_130_preflop_6sKc.png": {
+    "board": [],
+    "hero": [
+      "6s",
+      "Kc"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 88 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_131_flop_6sKc.png": {
+    "board": [
+      "9h",
+      "4d",
+      "9c"
+    ],
+    "hero": [
+      "6s",
+      "Kc"
+    ],
+    "pot": 0.24,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 88 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_132_preflop_Th2c.png": {
+    "board": [],
+    "hero": [
+      "Th",
+      "2c"
+    ],
+    "pot": 0.07,
+    "hero_position": "BTN",
+    "note": "session 20261113-042108, main 89 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
+  },
+  "session_20261113-042108_133_preflop_6hQc.png": {
+    "board": [],
+    "hero": [
+      "6h",
+      "Qc"
+    ],
+    "pot": 0.07,
+    "hero_position": "BB",
+    "note": "session 20261113-042108, main 90 : cartes et pot verifies sur image, position verifiee (blindes / bouton)"
   }
 }

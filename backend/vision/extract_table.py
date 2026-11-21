@@ -746,8 +746,20 @@ def rank_glyph(patch):
     n, _, stats, _ = cv2.connectedComponentsWithStats(ink, 8)
     if n < 2:
         return None
-    biggest = stats[1:, 4].max()
-    keep = [i for i in range(1, n) if stats[i, 4] > 0.15 * biggest]
+    big = 1 + int(np.argmax(stats[1:, 4]))
+    biggest = stats[big, 4]
+    top, bottom = stats[big, 1], stats[big, 1] + stats[big, 3]
+
+    def same_line(i):
+        # Le haut du symbole d'enseigne (les deux lobes d'un coeur) se trouve
+        # juste sous le rang : sans ce filtre il entrait dans le glyphe, et le
+        # classifieur avait appris "lobes dessous = 2" (5 de coeur lu 2 de
+        # coeur). On ne garde que l'encre sur la ligne du rang ; le "1" et le
+        # "0" d'un 10, cote a cote, restent ensemble.
+        y, h = stats[i, 1], stats[i, 3]
+        return min(y + h, bottom) - max(y, top) >= 0.5 * h
+
+    keep = [i for i in range(1, n) if stats[i, 4] > 0.15 * biggest and same_line(i)]
     if not keep:
         return None
     x0 = min(stats[i, 0] for i in keep)

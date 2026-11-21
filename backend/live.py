@@ -72,7 +72,7 @@ DEFAULT_CONFIG = {
     "big_blind": 0.10,          # valeur d'une BB en euros (pot lu en EUR / BB = pot en BB)
     "stack_bb": 100.0,
     "mc_iterations": 6000,
-    "live_decision": False,        # autorise le calcul de la decision en direct
+    "live_decision": True,        # autorise le calcul de la decision en direct
     "auto_tracking": True,      # scenario, ouvreur, mise a payer et tapis lus sur la table
     "auto_bb": True,            # valeur de la BB lue sur les blindes posees
 }
@@ -470,8 +470,8 @@ class LiveEngine:
                     n_opp=max(1, vision.get("opponents") or 1),
                     position=cfg["hero_position"], table_size=int(cfg["table_size"]),
                     iters=int(cfg["mc_iterations"]), **kw)
-        review = cfg["capture"].get("mode") == "image"
-        
+        #review = cfg["capture"].get("mode") == "image"
+        review = True  
         live_decision = bool(cfg.get("live_decision", False))
         if not review and not live_decision:
             gto = self.solver._empty(spot, vision.get("street_key", "unknown"),
