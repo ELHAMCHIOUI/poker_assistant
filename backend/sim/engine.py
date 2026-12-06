@@ -68,9 +68,22 @@ def play_hand(agents, hands, board, button, stack=100.0, log=None):
     preflop_raises = []                           # (joueur, montant)
     history = []                                  # (street, joueur, action, taille)
 
+    events = []                                   # (street, joueur, action, montant total)
+
     def say(*a):
         if log is not None:
             log.append(" ".join(str(x) for x in a))
+
+    def done(gain, shown):
+        """Fin de main : chaque agent qui le souhaite recoit ce qu'il a pu voir."""
+        for p, ag in enumerate(agents):
+            hook = getattr(ag, "end_hand", None)
+            if hook is not None:
+                hook({"position": "BTN" if p == button else "BB",
+                      "events": [(st, "moi" if q == p else "lui", a, amt) for st, q, a, amt in events],
+                      "opp_cards": list(hands[1 - p]) if shown else None,
+                      "board": list(board) if shown else None})
+        return gain
 
     for s, street in enumerate(STREETS):
         nb = [0, 3, 4, 5][s]
@@ -111,7 +124,8 @@ def play_hand(agents, hands, board, button, stack=100.0, log=None):
                 kind = "call"                     # se coucher gratuitement n'a pas de sens : check
             if kind == "fold":
                 say(street, actor, "fold")
-                return put[1] if actor == 1 else -put[0]
+                events.append((street, actor, "fold", bets[actor]))
+                return done(put[1] if actor == 1 else -put[0], False)
             if kind == "call":
                 pay = min(to_call, stacks[actor])
                 pot_before = put[0] + put[1]
@@ -120,6 +134,7 @@ def play_hand(agents, hands, board, button, stack=100.0, log=None):
                 bets[actor] += pay
                 name = "call" if to_call > 0 else "check"
                 say(street, actor, name, pay)
+                events.append((street, actor, name, bets[actor]))
                 if street != "preflop":
                     size = to_call / max(pot_before - to_call, 1e-6) if to_call > 0 else None
                     history.append((street, actor, name, size))
@@ -143,6 +158,7 @@ def play_hand(agents, hands, board, button, stack=100.0, log=None):
             put[actor] += pay
             bets[actor] = to
             say(street, actor, "raise", to)
+            events.append((street, actor, "raise", to))
             if street == "preflop":
                 preflop_raises.append((actor, to))
             else:
@@ -153,7 +169,7 @@ def play_hand(agents, hands, board, button, stack=100.0, log=None):
     r = showdown(hands[0], hands[1], board)
     say("showdown", r)
     pot = put[0] + put[1]
-    return pot / 2 - put[0] + r * pot / 2
+    return done(pot / 2 - put[0] + r * pot / 2, True)
 
 
 def duplicate_match(agent_a, agent_b, seeds, stack=100.0):

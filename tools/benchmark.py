@@ -58,7 +58,9 @@ def run(hero, opponents, deals, workers, seed, cfr=False):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--hero", nargs="+", default=["actuel", "origine"], choices=list(A.AGENTS))
+    ap.add_argument("--hero", nargs="+", default=["actuel", "origine"],
+                    choices=list(A.AGENTS) + ["adapte"],
+                    help="adapte : moteur actuel + lecture des adversaires (simulateur seulement)")
     ap.add_argument("--opponents", nargs="+", default=OPPONENTS, choices=list(A.AGENTS))
     ap.add_argument("--deals", type=int, default=1000, help="donnes par adversaire (x 2 mains)")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 2))

@@ -337,6 +337,9 @@ AGENTS = {
 
 
 def make(name, seed=0, **kw):
+    if name == "adapte":                            # import tardif : adaptive importe ce module
+        from .adaptive import AdaptiveAgent
+        return AdaptiveAgent(seed=seed, **kw)
     cls = AGENTS[name]
     if cls in (CallingStation, TightAggressive):
         return cls()

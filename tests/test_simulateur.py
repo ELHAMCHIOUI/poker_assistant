@@ -201,3 +201,42 @@ def test_profils_jouent_des_mains_legales(name):
     for opp in (A.RandomAgent(3), A.make(name, seed=4)):
         g = G.duplicate_match(A.make(name, seed=1), opp, range(30))
         assert len(g) == 30 and all(abs(x) <= 100 for x in g)
+
+
+# ---------------------------------------------------------------- lecture des adversaires
+from backend.sim.adaptive import OpponentReader  # noqa: E402
+
+
+def test_fin_de_main_transmise_aux_agents():
+    class Obs(Script):
+        def end_hand(self, info):
+            self.info = info
+    a, b = Obs(("raise", 2.5)), Obs(("call",))
+    G.play_hand([a, b], HANDS, BOARD, button=0)
+    assert a.info["position"] == "BTN" and b.info["position"] == "BB"
+    assert a.info["events"][0] == ("preflop", "moi", "raise", 2.5)
+    assert b.info["events"][0] == ("preflop", "lui", "raise", 2.5)
+    assert a.info["opp_cards"] == HANDS[1]                 # abattage : cartes visibles
+    c, d = Obs(("fold",)), Obs()
+    G.play_hand([c, d], HANDS, BOARD, button=0)
+    assert d.info["opp_cards"] is None                     # main finie sans abattage
+
+
+def test_lecteur_inconnu_au_debut():
+    assert OpponentReader().profile() == ("inconnu", 0.0)
+
+
+@pytest.mark.parametrize("opp, profil", [("rock", "rock"), ("tag", "tag"), ("station-large", "station"),
+                                         ("calling-station", "station"), ("maniac", "maniac"),
+                                         ("shover", "shover")])
+def test_lecteur_reconnait_les_profils(opp, profil):
+    ag = A.make("adapte", seed=1)
+    G.duplicate_match(ag, A.make(opp, seed=2), range(40))
+    assert ag.reader.profile()[0] == profil
+
+
+def test_adapte_paie_le_shover_plus_large():
+    """Le moteur fixe se couche presque toujours face au shover ; l'adapte paie sa range reelle."""
+    fixe = G.summary(G.duplicate_match(A.make("actuel", seed=1), A.make("shover", seed=2), range(60)))
+    adapte = G.summary(G.duplicate_match(A.make("adapte", seed=1), A.make("shover", seed=2), range(60)))
+    assert adapte["bb100"] > fixe["bb100"] + 50
