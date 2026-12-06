@@ -1,0 +1,391 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M7470PM2XW0DKE66S6QGTKPG
+Date & Time: 2026-11-11 02:29:28 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €1.10
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: teneightD (€5.00) [BB]
+Seat 2: spules (€3.71)
+Seat 3: Emma Skull (€4.60)
+Seat 4: PeakyGrlnder (€5.12)
+Seat 5: ABOUDEY (€2.25) [BTN Hero]
+Seat 6: ChyF0uMi (€4.85) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Ks As]
+*** PRE-FLOP ***
+02:29:28 - ChyF0uMi: Posts SB €0.02
+02:29:28 - teneightD: Posts BB €0.05
+02:29:40 - spules: Folds
+02:29:46 - Emma Skull: Calls €0.05
+02:29:51 - PeakyGrlnder: Raises to €0.15
+02:29:54 - ABOUDEY: Raises to €0.25
+02:29:55 - ChyF0uMi: Folds
+02:29:56 - teneightD: Folds
+02:29:59 - Emma Skull: Calls €0.20
+02:30:02 - PeakyGrlnder: Calls €0.10
+*** FLOP *** [5h 5c 3s]
+02:30:06 - Emma Skull: Checks
+02:30:08 - PeakyGrlnder: Checks
+02:30:10 - ABOUDEY: Checks
+*** TURN *** [5h 5c 3s 8h]
+02:30:15 - Emma Skull: Checks
+02:30:16 - PeakyGrlnder: Checks
+02:30:18 - ABOUDEY: Checks
+*** RIVER *** [5h 5c 3s 8h 6d]
+02:30:26 - Emma Skull: Checks
+02:30:28 - PeakyGrlnder: Checks
+02:30:35 - ABOUDEY: Bets €0.28
+02:30:38 - Emma Skull: Folds
+02:30:40 - PeakyGrlnder: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of €1.06
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746ZZZHVEDYT3CCZ5K0EHGB
+Date & Time: 2026-11-11 02:29:05 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €0.19
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: teneightD (€5.00)
+Seat 2: spules (€3.71)
+Seat 3: Emma Skull (€4.60)
+Seat 4: PeakyGrlnder (€5.05) [BTN]
+Seat 5: ABOUDEY (€2.27) [SB Hero]
+Seat 6: ChyF0uMi (€4.90) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [3d 8c]
+*** PRE-FLOP ***
+02:29:05 - ABOUDEY: Posts SB €0.02
+02:29:05 - ChyF0uMi: Posts BB €0.05
+02:29:09 - teneightD: Folds
+02:29:17 - spules: Folds
+02:29:19 - Emma Skull: Folds
+02:29:22 - PeakyGrlnder: Raises to €0.12
+02:29:25 - ABOUDEY: Folds
+02:29:25 - ChyF0uMi: Folds
+*** SUMMARY ***
+PeakyGrlnder wins main pot of €0.19
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746XMYPXD5AFF8NV90G0ASQ
+Date & Time: 2026-11-11 02:27:48 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €0.68
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: teneightD (€5.00)
+Seat 2: spules (€3.73)
+Seat 3: Emma Skull (€4.37) [BTN]
+Seat 4: PeakyGrlnder (€5.07) [SB]
+Seat 5: ABOUDEY (€2.37) [BB Hero]
+Seat 6: ChyF0uMi (€5.00)
+*** HOLE CARDS ***
+ABOUDEY: [Qs Js]
+*** PRE-FLOP ***
+02:27:48 - spules: Posts SB €0.02
+02:27:48 - PeakyGrlnder: Posts SB €0.02
+02:27:48 - ABOUDEY: Posts BB €0.05
+02:27:51 - ChyF0uMi: Calls €0.05
+02:27:54 - teneightD: Folds
+02:28:01 - spules: Folds
+02:28:02 - Emma Skull: Calls €0.05
+02:28:04 - PeakyGrlnder: Folds
+02:28:13 - ABOUDEY: Raises to €0.10
+02:28:21 - ChyF0uMi: Calls €0.05
+02:28:23 - Emma Skull: Calls €0.05
+*** FLOP *** [5h 4s 8c]
+02:28:28 - ABOUDEY: Checks
+02:28:32 - ChyF0uMi: Checks
+02:28:35 - Emma Skull: Checks
+*** TURN *** [5h 4s 8c As]
+02:28:40 - ABOUDEY: Checks
+02:28:41 - ChyF0uMi: Checks
+02:28:43 - Emma Skull: Checks
+*** RIVER *** [5h 4s 8c As 9d]
+02:28:47 - ABOUDEY: Checks
+02:28:57 - ChyF0uMi: Checks
+02:28:59 - Emma Skull: Bets €0.34
+02:29:02 - ABOUDEY: Folds
+02:29:02 - ChyF0uMi: Folds
+*** SUMMARY ***
+Emma Skull wins main pot of €0.67
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746X6MG855GH2CA16WRX4PK
+Date & Time: 2026-11-11 02:27:34 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €0.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: teneightD (€5.00) [BTN]
+Seat 3: Emma Skull (€4.39) [SB]
+Seat 4: PeakyGrlnder (€5.05) [BB]
+Seat 5: ABOUDEY (€2.37) [Hero]
+Seat 6: ChyF0uMi (€5.00)
+*** HOLE CARDS ***
+ABOUDEY: [7c 2h]
+*** PRE-FLOP ***
+02:27:34 - Emma Skull: Posts SB €0.02
+02:27:34 - PeakyGrlnder: Posts BB €0.05
+02:27:37 - ABOUDEY: Folds
+02:27:37 - ChyF0uMi: Folds
+02:27:43 - teneightD: Folds
+02:27:45 - Emma Skull: Folds
+*** SUMMARY ***
+PeakyGrlnder wins main pot of €0.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746VTPJYV24VMQN1QBVQAGF
+Date & Time: 2026-11-11 02:26:49 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €0.37
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: teneightD (€5.00) [SB]
+Seat 2: spules (€3.88) [BB]
+Seat 3: Emma Skull (€4.23)
+Seat 4: PeakyGrlnder (€5.05)
+Seat 5: ABOUDEY (€2.37) [Hero]
+Seat 6: ChyF0uMi (€5.00) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [7d 3s]
+*** PRE-FLOP ***
+02:26:49 - teneightD: Posts SB €0.02
+02:26:49 - spules: Posts BB €0.05
+02:26:53 - Emma Skull: Calls €0.05
+02:26:57 - PeakyGrlnder: Folds
+02:26:57 - ABOUDEY: Folds
+02:26:57 - ChyF0uMi: Folds
+02:26:57 - teneightD: Folds
+02:27:02 - spules: Raises to €0.15
+02:27:04 - Emma Skull: Calls €0.10
+*** FLOP *** [Kd 5c Qh]
+02:27:21 - spules: Sits in
+02:27:26 - spules: Sits out
+02:27:26 - spules: Checks
+02:27:29 - Emma Skull: Bets €0.05
+02:27:30 - spules: Folds
+*** SUMMARY ***
+Emma Skull wins main pot of €0.36
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746SHREM7E318WTSX2XCM5G
+Date & Time: 2026-11-11 02:25:34 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €0.45
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: teneightD (€5.02) [BB]
+Seat 2: spules (€3.88)
+Seat 3: Emma Skull (€4.23)
+Seat 4: PeakyGrlnder (€5.05)
+Seat 5: ABOUDEY (€2.14) [BTN Hero]
+Seat 6: ChyF0uMi (€4.41) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Kc Js]
+ChyF0uMi: [Jd Ts]
+*** PRE-FLOP ***
+02:25:34 - ChyF0uMi: Posts SB €0.02
+02:25:34 - teneightD: Posts BB €0.05
+02:25:42 - spules: Sits in
+02:25:49 - spules: Folds
+02:25:51 - Emma Skull: Folds
+02:25:55 - PeakyGrlnder: Folds
+02:25:55 - ABOUDEY: Calls €0.05
+02:26:04 - ChyF0uMi: Calls €0.03
+02:26:05 - teneightD: Checks
+*** FLOP *** [4c 2s Ks]
+02:26:08 - ChyF0uMi: Checks
+02:26:11 - teneightD: Checks
+02:26:17 - ABOUDEY: Checks
+*** TURN *** [4c 2s Ks 7s]
+02:26:23 - ChyF0uMi: Checks
+02:26:27 - teneightD: Checks
+02:26:29 - ABOUDEY: Checks
+*** RIVER *** [4c 2s Ks 7s 7d]
+02:26:36 - ChyF0uMi: Bets €0.15
+02:26:41 - spules: Sits in
+02:26:41 - teneightD: Folds
+02:26:43 - ABOUDEY: Calls €0.15
+*** SHOWDOWN ***
+ChyF0uMi shows [Jd Ts] (Pair) [7s 7d Ks Jd Ts]
+ABOUDEY shows [Kc Js] (Two Pair) [Ks Kc 7s 7d Js]
+*** SUMMARY ***
+ABOUDEY wins main pot of €0.43
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746QEP72RDXBYGEGD0R3EFZ
+Date & Time: 2026-11-11 02:24:25 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €1.18
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: teneightD (€5.02)
+Seat 2: spules (€3.88)
+Seat 3: Emma Skull (€4.23)
+Seat 4: PeakyGrlnder (€5.05) [BTN]
+Seat 5: ABOUDEY (€1.61) [SB Hero]
+Seat 6: ChyF0uMi (€5.00) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [Ac 2d]
+ChyF0uMi: [Td 9c]
+*** PRE-FLOP ***
+02:24:25 - ABOUDEY: Posts SB €0.02
+02:24:25 - ChyF0uMi: Posts BB €0.05
+02:24:27 - teneightD: Folds
+02:24:47 - spules: Sits out
+02:24:47 - spules: Folds
+02:24:49 - spules: Sits in
+02:24:51 - Emma Skull: Folds
+02:24:51 - PeakyGrlnder: Folds
+02:24:53 - ABOUDEY: Calls €0.03
+02:24:54 - ChyF0uMi: Checks
+*** FLOP *** [2c Ad 8c]
+02:24:59 - ABOUDEY: Checks
+02:25:03 - ChyF0uMi: Bets €0.08
+02:25:05 - ABOUDEY: Raises to €0.16
+02:25:08 - ChyF0uMi: Calls €0.08
+*** TURN *** [2c Ad 8c Jh]
+02:25:13 - ABOUDEY: Bets €0.05
+02:25:18 - ChyF0uMi: Calls €0.05
+*** RIVER *** [2c Ad 8c Jh 4d]
+02:25:21 - ABOUDEY: Checks
+02:25:26 - ChyF0uMi: Bets €0.33
+02:25:28 - ABOUDEY: Calls €0.33
+*** SHOWDOWN ***
+ABOUDEY shows [Ac 2d] (Two Pair) [Ad Ac 2d 2c Jh]
+ChyF0uMi shows [Td 9c] (High Card) [Ad Jh Td 9c 8c]
+*** SUMMARY ***
+ABOUDEY wins main pot of €1.12
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746PXN0FZTHF8WGJ8CB5F4J
+Date & Time: 2026-11-11 02:24:08 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €0.22
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: teneightD (€5.02)
+Seat 3: Emma Skull (€4.16) [BTN]
+Seat 4: PeakyGrlnder (€5.07) [SB]
+Seat 5: ABOUDEY (€1.66) [BB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [Kc 2s]
+*** PRE-FLOP ***
+02:24:08 - PeakyGrlnder: Posts SB €0.02
+02:24:08 - ABOUDEY: Posts BB €0.05
+02:24:10 - teneightD: Folds
+02:24:13 - Emma Skull: Raises to €0.15
+02:24:19 - PeakyGrlnder: Folds
+02:24:22 - ABOUDEY: Folds
+*** SUMMARY ***
+Emma Skull wins main pot of €0.22
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M742R9Y6WMXX244JQA04HX7J
+Hand ID: 01M746NEXY4HSBEG5G9NNASY85
+Date & Time: 2026-11-11 02:23:20 (UTC)
+Table ID: 01M742R9Y612RH2A80DC89KXPE
+Blinds: €0.02/€0.05
+Total Pot: €0.37
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: teneightD (€5.02) [BTN]
+Seat 2: spules (€3.90) [SB]
+Seat 3: Emma Skull (€4.31) [BB]
+Seat 4: PeakyGrlnder (€5.07)
+Seat 5: ABOUDEY (€1.50) [Hero]
+*** HOLE CARDS ***
+ABOUDEY: [5h Ah]
+*** PRE-FLOP ***
+02:23:20 - spules: Posts SB €0.02
+02:23:20 - Emma Skull: Posts BB €0.05
+02:23:20 - ABOUDEY: Posts BB €0.05
+02:23:21 - PeakyGrlnder: Folds
+02:23:23 - ABOUDEY: Raises to €0.10
+02:23:27 - teneightD: Folds
+02:23:31 - spules: Folds
+02:23:33 - Emma Skull: Calls €0.05
+*** FLOP *** [6s 7d 4c]
+02:23:38 - Emma Skull: Checks
+02:23:41 - ABOUDEY: Checks
+*** TURN *** [6s 7d 4c Th]
+02:23:46 - Emma Skull: Checks
+02:23:53 - ABOUDEY: Bets €0.05
+02:23:56 - Emma Skull: Calls €0.05
+*** RIVER *** [6s 7d 4c Th 5s]
+02:24:00 - Emma Skull: Checks
+02:24:03 - ABOUDEY: Bets €0.05
+02:24:04 - Emma Skull: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of €0.36

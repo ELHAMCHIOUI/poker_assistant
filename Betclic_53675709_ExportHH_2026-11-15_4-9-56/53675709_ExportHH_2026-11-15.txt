@@ -1,0 +1,2466 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJF4YCG8ZFBXA6PEPNYB0A
+Date & Time: 2026-11-15 03:02:00 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €3.12
+Rake: €0.16
+*** PLAYERS ***
+Seat 1: seB60160 (€4.63)
+Seat 2: doubleve (€1.13) [BTN]
+Seat 3: Jeando (€5.63) [SB]
+Seat 4: WeWeLaZone (€6.20) [BB]
+Seat 5: ABOUDEY (€0.84) [Hero]
+Seat 6: spules (€5.07)
+*** HOLE CARDS ***
+doubleve: [Kc 9c]
+WeWeLaZone: [Qd Tc]
+ABOUDEY: [Td 9d]
+*** PRE-FLOP ***
+03:02:00 - Jeando: Posts SB €0.02
+03:02:00 - WeWeLaZone: Posts BB €0.05
+03:02:11 - ABOUDEY: Raises to €0.15
+03:02:14 - spules: Sits in
+03:02:22 - spules: Folds
+03:02:22 - seB60160: Folds
+03:02:24 - doubleve: Raises to €0.45
+03:02:26 - spules: Sits in
+03:02:28 - Jeando: Folds
+03:02:30 - WeWeLaZone: Calls €0.40
+03:02:35 - spules: Sits in
+03:02:40 - ABOUDEY: Raises to €0.75
+03:02:43 - doubleve: Calls €0.30
+03:03:01 - WeWeLaZone: Calls €0.30
+*** FLOP *** [Kh 6d 4d]
+03:03:15 - WeWeLaZone: Bets €0.40
+03:03:17 - ABOUDEY: Calls €0.09 and is all-in
+03:03:18 - doubleve: Calls €0.38 and is all-in
+*** TURN *** [Kh 6d 4d 9s]
+*** RIVER *** [Kh 6d 4d 9s 6h]
+*** SHOWDOWN ***
+WeWeLaZone shows [Qd Tc] (Pair) [6h 6d Kh Qd Tc]
+doubleve shows [Kc 9c] (Two Pair) [Kh Kc 9s 9c 6d]
+ABOUDEY shows [Td 9d] (Two Pair) [9s 9d 6h 6d Kh]
+*** SUMMARY ***
+doubleve wins main pot of €2.41
+doubleve wins 1st side pot of €0.55
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJE6MCTC1NY90M82E9YB07
+Date & Time: 2026-11-15 03:01:29 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.38
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: seB60160 (€4.51) [BTN]
+Seat 2: doubleve (€1.15) [SB]
+Seat 3: Jeando (€5.68) [BB]
+Seat 4: WeWeLaZone (€6.20)
+Seat 5: ABOUDEY (€0.89) [Hero]
+*** HOLE CARDS ***
+ABOUDEY: [7s Kd]
+*** PRE-FLOP ***
+03:01:29 - doubleve: Posts SB €0.02
+03:01:29 - Jeando: Posts BB €0.05
+03:01:33 - WeWeLaZone: Folds
+03:01:42 - ABOUDEY: Calls €0.05
+03:01:48 - seB60160: Raises to €0.26
+03:01:51 - doubleve: Folds
+03:01:57 - Jeando: Folds
+03:01:57 - ABOUDEY: Folds
+*** SUMMARY ***
+seB60160 wins main pot of €0.38
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJCW44Z8MAPB9GGGWXZ0MQ
+Date & Time: 2026-11-15 03:00:46 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.94
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: seB60160 (€4.13) [SB]
+Seat 2: doubleve (€1.57) [BB]
+Seat 3: Jeando (€5.68)
+Seat 4: WeWeLaZone (€6.20)
+Seat 5: ABOUDEY (€0.89) [Hero]
+Seat 6: spules (€5.07) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [5s 3d]
+*** PRE-FLOP ***
+03:00:46 - seB60160: Posts SB €0.02
+03:00:46 - doubleve: Posts BB €0.05
+03:00:49 - Jeando: Folds
+03:00:52 - WeWeLaZone: Folds
+03:00:52 - ABOUDEY: Folds
+03:00:59 - spules: Folds
+03:01:00 - seB60160: Calls €0.03
+03:01:03 - doubleve: Raises to €0.15
+03:01:05 - seB60160: Calls €0.10
+*** FLOP *** [8d 3h Qh]
+03:01:12 - seB60160: Bets €0.22
+03:01:13 - doubleve: Calls €0.22
+*** TURN *** [8d 3h Qh 9h]
+03:01:16 - seB60160: Bets €0.05
+03:01:18 - doubleve: Calls €0.05
+*** RIVER *** [8d 3h Qh 9h Ks]
+03:01:23 - seB60160: Bets €0.10
+03:01:26 - doubleve: Folds
+*** SUMMARY ***
+seB60160 wins main pot of €0.90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJBKZC1W19P28DXBCEP99Q
+Date & Time: 2026-11-15 03:00:05 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €10.93
+Rake: €0.60
+*** PLAYERS ***
+Seat 1: seB60160 (€1.45) [BB]
+Seat 2: doubleve (€6.30)
+Seat 3: Jeando (€5.68)
+Seat 4: WeWeLaZone (€4.73)
+Seat 5: ABOUDEY (€0.89) [BTN Hero]
+Seat 6: spules (€5.09) [SB]
+*** HOLE CARDS ***
+seB60160: [Qh 7s]
+doubleve: [As 8s]
+WeWeLaZone: [Ac Ks]
+ABOUDEY: [7c Tc]
+*** PRE-FLOP ***
+03:00:05 - spules: Posts SB €0.02
+03:00:05 - seB60160: Posts BB €0.05
+03:00:09 - doubleve: Raises to €0.17
+03:00:09 - Jeando: Folds
+03:00:12 - WeWeLaZone: Raises to €0.58
+03:00:16 - ABOUDEY: Folds
+03:00:21 - spules: Folds
+03:00:24 - seB60160: Calls €0.53
+03:00:24 - doubleve: Calls €0.41
+*** FLOP *** [5h Qs Js]
+03:00:27 - seB60160: Checks
+03:00:29 - doubleve: Checks
+03:00:31 - WeWeLaZone: Bets €4.15 and is all-in
+03:00:34 - seB60160: Calls €0.87 and is all-in
+03:00:35 - doubleve: Calls €4.15
+*** TURN *** [5h Qs Js 2h]
+*** RIVER *** [5h Qs Js 2h 4c]
+*** SHOWDOWN ***
+doubleve shows [As 8s] (High Card) [As Qs Js 8s 5h]
+WeWeLaZone shows [Ac Ks] (High Card) [Ac Ks Qs Js 5h]
+seB60160 shows [Qh 7s] (Pair) [Qs Qh Js 7s 5h]
+*** SUMMARY ***
+seB60160 wins main pot of €4.13
+WeWeLaZone wins 1st side pot of €6.20
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJAA3MEDSX1RWD7TVEKSP5
+Date & Time: 2026-11-15 02:59:22 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €2.09
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: seB60160 (€1.50)
+Seat 2: doubleve (€5.48)
+Seat 3: Jeando (€5.68)
+Seat 4: WeWeLaZone (€5.12) [BTN]
+Seat 5: ABOUDEY (€1.28) [SB Hero]
+Seat 6: spules (€5.14) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [Ac 4d]
+*** PRE-FLOP ***
+02:59:22 - ABOUDEY: Posts SB €0.02
+02:59:22 - seB60160: Posts BB €0.05
+02:59:22 - spules: Posts BB €0.05
+02:59:25 - seB60160: Checks
+02:59:27 - doubleve: Raises to €0.22
+02:59:30 - Jeando: Folds
+02:59:30 - WeWeLaZone: Calls €0.22
+02:59:33 - ABOUDEY: Raises to €0.39
+02:59:40 - spules: Folds
+02:59:43 - seB60160: Folds
+02:59:43 - doubleve: Calls €0.17
+02:59:44 - WeWeLaZone: Calls €0.17
+*** FLOP *** [8s Jc 9h]
+02:59:50 - ABOUDEY: Checks
+02:59:54 - doubleve: Bets €0.82
+02:59:58 - WeWeLaZone: Folds
+03:00:01 - ABOUDEY: Folds
+*** SUMMARY ***
+doubleve wins main pot of €2.03
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJ90M1474D9HJWA5DZTR78
+Date & Time: 2026-11-15 02:58:39 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.36
+Rake: €0.01
+*** PLAYERS ***
+Seat 2: doubleve (€5.37)
+Seat 3: Jeando (€5.68) [BTN]
+Seat 4: WeWeLaZone (€5.14) [SB]
+Seat 5: ABOUDEY (€1.38) [BB Hero]
+Seat 6: spules (€5.14)
+*** HOLE CARDS ***
+ABOUDEY: [4c 3s]
+*** PRE-FLOP ***
+02:58:39 - WeWeLaZone: Posts SB €0.02
+02:58:39 - ABOUDEY: Posts BB €0.05
+02:58:46 - spules: Sits in
+02:58:48 - spules: Folds
+02:58:49 - doubleve: Calls €0.05
+02:58:49 - Jeando: Folds
+02:58:49 - WeWeLaZone: Folds
+02:58:54 - ABOUDEY: Checks
+*** FLOP *** [Qc 5d 6d]
+02:58:57 - spules: Sits in
+02:59:01 - ABOUDEY: Checks
+02:59:06 - doubleve: Bets €0.05
+02:59:07 - ABOUDEY: Calls €0.05
+*** TURN *** [Qc 5d 6d As]
+02:59:11 - ABOUDEY: Checks
+02:59:14 - doubleve: Bets €0.14
+02:59:19 - ABOUDEY: Folds
+*** SUMMARY ***
+doubleve wins main pot of €0.35
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJ6WW0K4B8FJDB72PTAQ7K
+Date & Time: 2026-11-15 02:57:30 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.94
+Rake: €0.06
+*** PLAYERS ***
+Seat 2: doubleve (€4.83) [BTN]
+Seat 3: Jeando (€5.70) [SB]
+Seat 4: WeWeLaZone (€5.72) [BB]
+Seat 5: ABOUDEY (€1.38) [Hero]
+*** HOLE CARDS ***
+ABOUDEY: [6c 8c]
+*** PRE-FLOP ***
+02:57:30 - Jeando: Posts SB €0.02
+02:57:30 - WeWeLaZone: Posts BB €0.05
+02:57:35 - ABOUDEY: Folds
+02:57:38 - doubleve: Raises to €0.12
+02:57:38 - Jeando: Folds
+02:57:56 - WeWeLaZone: Raises to €0.25
+02:57:58 - doubleve: Calls €0.13
+*** FLOP *** [3d Kc 2d]
+02:58:03 - WeWeLaZone: Bets €0.33
+02:58:04 - doubleve: Calls €0.33
+*** TURN *** [3d Kc 2d 2h]
+02:58:18 - WeWeLaZone: Checks
+02:58:20 - doubleve: Bets €0.76
+02:58:36 - WeWeLaZone: Folds
+*** SUMMARY ***
+doubleve wins main pot of €1.88
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJ4WZ5SVC9ZE1DK9EX6RTT
+Date & Time: 2026-11-15 02:56:25 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.32
+Rake: €0.07
+*** PLAYERS ***
+Seat 2: doubleve (€4.23) [BB]
+Seat 3: Jeando (€5.70)
+Seat 4: WeWeLaZone (€5.72)
+Seat 5: ABOUDEY (€2.03) [BTN Hero]
+Seat 6: spules (€5.16) [SB]
+*** HOLE CARDS ***
+doubleve: [Js 6s]
+ABOUDEY: [Ad 6h]
+*** PRE-FLOP ***
+02:56:25 - spules: Posts SB €0.02
+02:56:25 - doubleve: Posts BB €0.05
+02:56:33 - Jeando: Folds
+02:56:33 - WeWeLaZone: Folds
+02:56:41 - ABOUDEY: Calls €0.05
+02:56:46 - spules: Folds
+02:56:48 - doubleve: Raises to €0.12
+02:56:49 - spules: Sits in
+02:56:52 - ABOUDEY: Calls €0.07
+*** FLOP *** [8d Jd Kc]
+02:56:55 - doubleve: Checks
+02:57:06 - ABOUDEY: Bets €0.26
+02:57:09 - doubleve: Calls €0.26
+*** TURN *** [8d Jd Kc 4c]
+02:57:11 - doubleve: Checks
+02:57:18 - ABOUDEY: Bets €0.27
+02:57:20 - doubleve: Calls €0.27
+*** RIVER *** [8d Jd Kc 4c 2h]
+02:57:23 - doubleve: Checks
+02:57:24 - ABOUDEY: Checks
+*** SHOWDOWN ***
+doubleve shows [Js 6s] (Pair) [Js Jd Kc 8d 6s]
+ABOUDEY shows [Ad 6h] (High Card) [Ad Kc Jd 8d 6h]
+*** SUMMARY ***
+doubleve wins main pot of €1.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJ3BA8PCF4B14CTGG7B4M2
+Date & Time: 2026-11-15 02:55:34 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €3.68
+Rake: €0.10
+*** PLAYERS ***
+Seat 2: doubleve (€5.00)
+Seat 3: Jeando (€5.70)
+Seat 4: WeWeLaZone (€4.75) [BTN]
+Seat 5: ABOUDEY (€2.28) [SB Hero]
+Seat 6: spules (€5.21) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [7d As]
+*** PRE-FLOP ***
+02:55:34 - ABOUDEY: Posts SB €0.02
+02:55:34 - doubleve: Posts BB €0.05
+02:55:34 - spules: Posts BB €0.05
+02:55:37 - doubleve: Raises to €0.12
+02:55:38 - Jeando: Folds
+02:55:41 - WeWeLaZone: Raises to €0.25
+02:55:47 - ABOUDEY: Calls €0.23
+02:55:50 - spules: Folds
+02:55:50 - doubleve: Calls €0.13
+*** FLOP *** [4s 3s 8h]
+02:55:55 - ABOUDEY: Checks
+02:55:56 - doubleve: Checks
+02:55:56 - spules: Sits in
+02:56:00 - spules: Sits in
+02:56:03 - WeWeLaZone: Bets €0.52
+02:56:11 - ABOUDEY: Folds
+02:56:11 - doubleve: Calls €0.52
+*** TURN *** [4s 3s 8h 6c]
+02:56:17 - doubleve: Checks
+02:56:19 - WeWeLaZone: Bets €1.84
+02:56:21 - doubleve: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €3.58
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJ1EH0TYTDQ5S07MC1VX4C
+Date & Time: 2026-11-15 02:54:31 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.57
+Rake: €0.01
+*** PLAYERS ***
+Seat 2: jenna alva l (€10.21)
+Seat 3: Jeando (€5.85) [BTN]
+Seat 4: WeWeLaZone (€4.56) [SB]
+Seat 5: ABOUDEY (€2.33) [BB Hero]
+Seat 6: spules (€5.21)
+*** HOLE CARDS ***
+ABOUDEY: [5d 7h]
+*** PRE-FLOP ***
+02:54:31 - WeWeLaZone: Posts SB €0.02
+02:54:31 - ABOUDEY: Posts BB €0.05
+02:54:44 - spules: Folds
+02:54:47 - jenna alva l: Folds
+02:54:49 - jenna alva l: Sits out
+02:54:51 - Jeando: Calls €0.05
+02:54:55 - WeWeLaZone: Raises to €0.15
+02:55:02 - ABOUDEY: Folds
+02:55:06 - Jeando: Calls €0.10
+*** FLOP *** [Td Qd 2h]
+02:55:17 - WeWeLaZone: Bets €0.22
+02:55:30 - Jeando: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €0.56
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EJ00VN7JBYTSDM008VQAEN
+Date & Time: 2026-11-15 02:53:45 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.51
+Rake: €0.01
+*** PLAYERS ***
+Seat 2: jenna alva l (€10.03) [BTN]
+Seat 3: Jeando (€5.87) [SB]
+Seat 4: WeWeLaZone (€4.61) [BB]
+Seat 5: ABOUDEY (€2.33) [Hero]
+Seat 6: spules (€5.33)
+*** HOLE CARDS ***
+ABOUDEY: [Jc 4s]
+*** PRE-FLOP ***
+02:53:45 - Jeando: Posts SB €0.02
+02:53:45 - WeWeLaZone: Posts BB €0.05
+02:53:50 - ABOUDEY: Folds
+02:53:53 - spules: Raises to €0.12
+02:53:56 - jenna alva l: Calls €0.12
+02:53:59 - Jeando: Folds
+02:54:06 - WeWeLaZone: Folds
+*** FLOP *** [2h 2s 2d]
+02:54:16 - spules: Checks
+02:54:18 - jenna alva l: Checks
+*** TURN *** [2h 2s 2d Ad]
+02:54:24 - spules: Checks
+02:54:26 - jenna alva l: Bets €0.20
+02:54:28 - spules: Folds
+*** SUMMARY ***
+jenna alva l wins main pot of €0.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHYEAYE7NS9PF037PZ8E58
+Date & Time: 2026-11-15 02:52:53 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €9.26
+Rake: €0.50
+*** PLAYERS ***
+Seat 1: doubleve (€4.58) [BTN]
+Seat 2: jenna alva l (€5.85) [SB]
+Seat 3: Jeando (€5.92) [BB]
+Seat 4: WeWeLaZone (€4.66)
+Seat 5: ABOUDEY (€2.33) [Hero]
+*** HOLE CARDS ***
+doubleve: [6d 7c]
+jenna alva l: [Ad Ac]
+ABOUDEY: [8s 4c]
+*** PRE-FLOP ***
+02:52:53 - jenna alva l: Posts SB €0.02
+02:52:53 - Jeando: Posts BB €0.05
+02:53:11 - WeWeLaZone: Calls €0.05
+02:53:11 - ABOUDEY: Folds
+02:53:13 - doubleve: Calls €0.05
+02:53:15 - jenna alva l: Raises to €0.25
+02:53:22 - Jeando: Folds
+02:53:22 - WeWeLaZone: Folds
+02:53:26 - doubleve: Calls €0.20
+*** FLOP *** [7h 9h Th]
+02:53:29 - jenna alva l: Checks
+02:53:32 - doubleve: Bets €0.21
+02:53:33 - jenna alva l: Raises to €5.60 and is all-in
+02:53:35 - doubleve: Calls €4.12 and is all-in
+*** TURN *** [7h 9h Th 3d]
+*** RIVER *** [7h 9h Th 3d Kc]
+*** SHOWDOWN ***
+jenna alva l shows [Ad Ac] (Pair) [Ad Ac Kc Th 9h]
+doubleve shows [6d 7c] (Pair) [7h 7c Kc Th 9h]
+*** SUMMARY ***
+jenna alva l wins main pot of €8.76
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHW8Z9M3RAD8WZX9Y41AE2
+Date & Time: 2026-11-15 02:51:42 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €4.71
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: doubleve (€4.88) [SB]
+Seat 2: jenna alva l (€5.90) [BB]
+Seat 3: Jeando (€5.92)
+Seat 4: WeWeLaZone (€4.06)
+Seat 5: ABOUDEY (€2.63) [Hero]
+Seat 6: spules (€5.33) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [Ac 9d]
+*** PRE-FLOP ***
+02:51:42 - doubleve: Posts SB €0.02
+02:51:42 - jenna alva l: Posts BB €0.05
+02:51:45 - spules: Sits in
+02:52:01 - Jeando: Folds
+02:52:04 - WeWeLaZone: Raises to €0.12
+02:52:10 - ABOUDEY: Raises to €0.30
+02:52:20 - spules: Folds
+02:52:20 - doubleve: Calls €0.28
+02:52:20 - jenna alva l: Folds
+02:52:31 - WeWeLaZone: Calls €0.18
+*** FLOP *** [Qh 5s Qs]
+02:52:35 - doubleve: Checks
+02:52:44 - WeWeLaZone: Bets €3.76 and is all-in
+02:52:48 - ABOUDEY: Folds
+02:52:50 - doubleve: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €4.66
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHTFWEVTGEFGRA9H11V1K7
+Date & Time: 2026-11-15 02:50:43 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.76
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: doubleve (€5.00) [BB]
+Seat 2: jenna alva l (€5.90)
+Seat 3: Jeando (€5.68)
+Seat 4: WeWeLaZone (€4.06)
+Seat 5: ABOUDEY (€2.75) [BTN Hero]
+Seat 6: spules (€5.35) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Qs 7d]
+*** PRE-FLOP ***
+02:50:43 - spules: Posts SB €0.02
+02:50:43 - doubleve: Posts BB €0.05
+02:50:46 - jenna alva l: Folds
+02:50:56 - Jeando: Calls €0.05
+02:50:56 - WeWeLaZone: Folds
+02:51:01 - ABOUDEY: Raises to €0.12
+02:51:02 - spules: Folds
+02:51:04 - doubleve: Calls €0.07
+02:51:08 - Jeando: Calls €0.07
+*** FLOP *** [8h 8d 6s]
+02:51:12 - doubleve: Checks
+02:51:14 - Jeando: Checks
+02:51:19 - ABOUDEY: Checks
+*** TURN *** [8h 8d 6s 9d]
+02:51:27 - doubleve: Checks
+02:51:32 - Jeando: Bets €0.38
+02:51:35 - ABOUDEY: Folds
+02:51:39 - doubleve: Folds
+*** SUMMARY ***
+Jeando wins main pot of €0.74
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHS14AJJ9GSJMSQJ9WC7DS
+Date & Time: 2026-11-15 02:49:56 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.53
+Rake: €0.08
+*** PLAYERS ***
+Seat 2: jenna alva l (€5.18)
+Seat 3: Jeando (€5.68)
+Seat 4: WeWeLaZone (€4.79) [BTN]
+Seat 5: ABOUDEY (€2.77) [SB Hero]
+Seat 6: spules (€5.40) [BB]
+*** HOLE CARDS ***
+jenna alva l: [3c 3d]
+WeWeLaZone: [2h 2d]
+ABOUDEY: [6s 2s]
+*** PRE-FLOP ***
+02:49:56 - ABOUDEY: Posts SB €0.02
+02:49:56 - spules: Posts BB €0.05
+02:49:58 - jenna alva l: Calls €0.05
+02:50:01 - Jeando: Folds
+02:50:03 - WeWeLaZone: Raises to €0.12
+02:50:04 - ABOUDEY: Folds
+02:50:06 - spules: Folds
+02:50:09 - jenna alva l: Calls €0.07
+*** FLOP *** [Kc 7h 6h]
+02:50:12 - jenna alva l: Checks
+02:50:14 - WeWeLaZone: Bets €0.10
+02:50:17 - jenna alva l: Calls €0.10
+*** TURN *** [Kc 7h 6h 3h]
+02:50:19 - jenna alva l: Checks
+02:50:22 - WeWeLaZone: Checks
+*** RIVER *** [Kc 7h 6h 3h 8d]
+02:50:25 - jenna alva l: Bets €0.51
+02:50:38 - WeWeLaZone: Calls €0.51
+*** SHOWDOWN ***
+jenna alva l shows [3c 3d] (Three of a Kind) [3h 3d 3c Kc 8d]
+WeWeLaZone shows [2h 2d] (Pair) [2h 2d Kc 8d 7h]
+*** SUMMARY ***
+jenna alva l wins main pot of €1.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHQTWXKSVYVXKAAFPP5S5A
+Date & Time: 2026-11-15 02:49:16 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.19
+Rake: €0.00
+*** PLAYERS ***
+Seat 2: jenna alva l (€5.11)
+Seat 3: Jeando (€5.68) [BTN]
+Seat 4: WeWeLaZone (€4.81) [SB]
+Seat 5: ABOUDEY (€2.82) [BB Hero]
+Seat 6: spules (€5.40)
+*** HOLE CARDS ***
+ABOUDEY: [5s 6h]
+*** PRE-FLOP ***
+02:49:16 - WeWeLaZone: Posts SB €0.02
+02:49:16 - ABOUDEY: Posts BB €0.05
+02:49:20 - spules: Folds
+02:49:25 - jenna alva l: Raises to €0.12
+02:49:45 - Jeando: Sits out
+02:49:45 - Jeando: Folds
+02:49:45 - WeWeLaZone: Folds
+02:49:47 - Jeando: Sits in
+02:49:52 - ABOUDEY: Folds
+*** SUMMARY ***
+jenna alva l wins main pot of €0.19
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHPGZ61V88MW45YNYRACZB
+Date & Time: 2026-11-15 02:48:34 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.72
+Rake: €0.01
+*** PLAYERS ***
+Seat 2: jenna alva l (€4.93) [BTN]
+Seat 3: Jeando (€5.70) [SB]
+Seat 4: WeWeLaZone (€4.98) [BB]
+Seat 5: ABOUDEY (€2.82) [Hero]
+Seat 6: spules (€5.40)
+*** HOLE CARDS ***
+ABOUDEY: [Kc 5s]
+*** PRE-FLOP ***
+02:48:34 - Jeando: Posts SB €0.02
+02:48:34 - WeWeLaZone: Posts BB €0.05
+02:48:42 - ABOUDEY: Folds
+02:48:44 - spules: Folds
+02:48:46 - jenna alva l: Raises to €0.17
+02:48:49 - Jeando: Folds
+02:48:50 - WeWeLaZone: Calls €0.12
+*** FLOP *** [Jc 8s 9c]
+02:48:56 - WeWeLaZone: Checks
+02:48:57 - jenna alva l: Bets €0.36
+02:49:13 - WeWeLaZone: Folds
+*** SUMMARY ***
+jenna alva l wins main pot of €0.71
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHJJQH65WRZ2NARAD59KYN
+Date & Time: 2026-11-15 02:46:24 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €4.14
+Rake: €0.22
+*** PLAYERS ***
+Seat 1: incoincoinco (€4.32) [BTN]
+Seat 2: jenna alva l (€4.95) [SB]
+Seat 3: Jeando (€5.75) [BB]
+Seat 4: WeWeLaZone (€6.08)
+Seat 5: ABOUDEY (€0.97) [Hero]
+Seat 6: spules (€6.30)
+*** HOLE CARDS ***
+ABOUDEY: [Tc Td]
+spules: [As 9s]
+*** PRE-FLOP ***
+02:46:24 - jenna alva l: Posts SB €0.02
+02:46:24 - Jeando: Posts BB €0.05
+02:46:30 - WeWeLaZone: Raises to €0.25
+02:46:35 - ABOUDEY: Calls €0.25
+02:46:40 - spules: Sits in
+02:46:55 - spules: Raises to €0.75
+02:46:55 - incoincoinco: Folds
+02:46:55 - jenna alva l: Folds
+02:46:55 - Jeando: Folds
+02:46:58 - WeWeLaZone: Calls €0.50
+02:47:01 - spules: Sits in
+02:47:05 - ABOUDEY: Calls €0.50
+*** FLOP *** [Ks 5s 5d]
+02:47:06 - incoincoinco: Sits out
+02:47:26 - WeWeLaZone: Bets €0.35
+02:47:29 - ABOUDEY: Calls €0.22 and is all-in
+02:47:36 - spules: Raises to €1.25
+02:47:38 - spules: Sits in
+02:48:23 - WeWeLaZone: Folds
+*** TURN *** [Ks 5s 5d Qh]
+*** RIVER *** [Ks 5s 5d Qh Kd]
+*** SHOWDOWN ***
+spules shows [As 9s] (Two Pair) [Ks Kd 5s 5d As]
+ABOUDEY shows [Tc Td] (Two Pair) [Ks Kd Td Tc Qh]
+*** SUMMARY ***
+ABOUDEY wins main pot of €2.82
+spules wins 1st side pot of €1.10
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHFT3ZV7G8ZS78Z61K7NNN
+Date & Time: 2026-11-15 02:44:54 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €3.67
+Rake: €0.09
+*** PLAYERS ***
+Seat 1: incoincoinco (€5.13) [SB]
+Seat 2: jenna alva l (€5.00) [BB]
+Seat 3: Jeando (€5.75)
+Seat 4: WeWeLaZone (€5.31)
+Seat 5: ABOUDEY (€0.97) [Hero]
+Seat 6: spules (€6.30) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [Th 5h]
+*** PRE-FLOP ***
+02:44:54 - incoincoinco: Posts SB €0.02
+02:44:54 - jenna alva l: Posts BB €0.05
+02:45:03 - Jeando: Folds
+02:45:10 - WeWeLaZone: Raises to €0.12
+02:45:14 - ABOUDEY: Folds
+02:45:17 - spules: Folds
+02:45:20 - incoincoinco: Calls €0.10
+02:45:20 - jenna alva l: Folds
+*** FLOP *** [Td Ks Qc]
+02:45:28 - incoincoinco: Checks
+02:45:40 - WeWeLaZone: Bets €0.29
+02:45:43 - incoincoinco: Calls €0.29
+*** TURN *** [Td Ks Qc 2h]
+02:45:47 - incoincoinco: Checks
+02:45:55 - spules: Sits in
+02:45:57 - WeWeLaZone: Bets €0.40
+02:46:00 - incoincoinco: Calls €0.40
+*** RIVER *** [Td Ks Qc 2h 7c]
+02:46:04 - incoincoinco: Checks
+02:46:18 - WeWeLaZone: Bets €2.00
+02:46:21 - incoincoinco: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €3.58
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHEE920C7GDEWDPSTRT2X1
+Date & Time: 2026-11-15 02:44:09 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.26
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: incoincoinco (€5.00) [BB]
+Seat 3: Jeando (€5.75)
+Seat 4: WeWeLaZone (€5.43)
+Seat 5: ABOUDEY (€0.97) [BTN Hero]
+Seat 6: spules (€6.32) [SB]
+*** HOLE CARDS ***
+incoincoinco: [7h Th]
+WeWeLaZone: [Ac 4h]
+ABOUDEY: [6c 2h]
+*** PRE-FLOP ***
+02:44:09 - spules: Posts SB €0.02
+02:44:09 - incoincoinco: Posts BB €0.05
+02:44:11 - Jeando: Folds
+02:44:18 - WeWeLaZone: Raises to €0.12
+02:44:18 - ABOUDEY: Folds
+02:44:21 - spules: Folds
+02:44:21 - incoincoinco: Calls €0.07
+*** FLOP *** [Tc 3h Kh]
+02:44:26 - incoincoinco: Checks
+02:44:37 - WeWeLaZone: Checks
+*** TURN *** [Tc 3h Kh 4d]
+02:44:41 - incoincoinco: Checks
+02:44:43 - WeWeLaZone: Checks
+*** RIVER *** [Tc 3h Kh 4d 5c]
+02:44:46 - incoincoinco: Checks
+02:44:48 - WeWeLaZone: Checks
+*** SHOWDOWN ***
+incoincoinco shows [7h Th] (Pair) [Th Tc Kh 7h 5c]
+WeWeLaZone shows [Ac 4h] (Pair) [4h 4d Ac Kh Tc]
+*** SUMMARY ***
+incoincoinco wins main pot of €0.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHC1FEZ1R7JP39QHVNM387
+Date & Time: 2026-11-15 02:42:50 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.86
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€5.13)
+Seat 3: Jeando (€6.18)
+Seat 4: WeWeLaZone (€4.98) [BTN]
+Seat 5: ABOUDEY (€0.99) [SB Hero]
+Seat 6: spules (€6.37) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [Jh 3d]
+*** PRE-FLOP ***
+02:42:50 - ABOUDEY: Posts SB €0.02
+02:42:50 - spules: Posts BB €0.05
+02:42:53 - Chacaloss49: Folds
+02:42:57 - Chacaloss49: Sits out
+02:43:00 - Jeando: Calls €0.05
+02:43:05 - WeWeLaZone: Raises to €0.12
+02:43:05 - ABOUDEY: Folds
+02:43:08 - spules: Folds
+02:43:14 - Jeando: Calls €0.07
+*** FLOP *** [Ts 4d 5h]
+02:43:26 - Jeando: Bets €0.31
+02:43:38 - WeWeLaZone: Calls €0.31
+*** TURN *** [Ts 4d 5h 9s]
+02:43:51 - Jeando: Checks
+02:43:59 - WeWeLaZone: Bets €0.93
+02:44:05 - Jeando: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €1.81
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EHAFYQFHV69T10DC8NEXPN
+Date & Time: 2026-11-15 02:41:59 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.54
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€5.28)
+Seat 3: Jeando (€6.23) [BTN]
+Seat 4: WeWeLaZone (€4.75) [SB]
+Seat 5: ABOUDEY (€1.04) [BB Hero]
+Seat 6: spules (€6.37)
+*** HOLE CARDS ***
+ABOUDEY: [2h 5h]
+*** PRE-FLOP ***
+02:41:59 - WeWeLaZone: Posts SB €0.02
+02:41:59 - ABOUDEY: Posts BB €0.05
+02:42:04 - spules: Folds
+02:42:05 - Chacaloss49: Calls €0.05
+02:42:11 - Jeando: Calls €0.05
+02:42:18 - WeWeLaZone: Raises to €0.15
+02:42:24 - ABOUDEY: Folds
+02:42:24 - Chacaloss49: Calls €0.10
+02:42:36 - Jeando: Folds
+*** FLOP *** [Ad Kc 6c]
+02:42:46 - WeWeLaZone: Bets €0.14
+02:42:47 - Chacaloss49: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €0.52
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EH71M5KD0GEKGC7K6N10JF
+Date & Time: 2026-11-15 02:40:06 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €2.96
+Rake: €0.08
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€4.37) [BTN]
+Seat 2: SpadesTimide (€6.62) [SB]
+Seat 3: Jeando (€6.48) [BB]
+Seat 4: WeWeLaZone (€5.24)
+Seat 5: ABOUDEY (€1.04) [Hero]
+Seat 6: spules (€6.37)
+*** HOLE CARDS ***
+ABOUDEY: [2c 6d]
+*** PRE-FLOP ***
+02:40:06 - SpadesTimide: Posts SB €0.02
+02:40:06 - Jeando: Posts BB €0.05
+02:40:12 - WeWeLaZone: Raises to €0.25
+02:40:15 - ABOUDEY: Folds
+02:40:29 - spules: Folds
+02:40:29 - Chacaloss49: Calls €0.25
+02:40:36 - SpadesTimide: Calls €0.23
+02:40:54 - Jeando: Calls €0.20
+*** FLOP *** [Js 6s 3h]
+02:40:59 - SpadesTimide: Checks
+02:41:01 - Jeando: Checks
+02:41:04 - spules: Sits in
+02:41:14 - WeWeLaZone: Bets €0.24
+02:41:15 - Chacaloss49: Calls €0.24
+02:41:22 - SpadesTimide: Folds
+02:41:25 - Jeando: Folds
+*** TURN *** [Js 6s 3h 8s]
+02:41:28 - SpadesTimide: Sits out
+02:41:34 - WeWeLaZone: Checks
+02:41:35 - Chacaloss49: Bets €1.48
+02:41:36 - spules: Sits in
+02:41:38 - spules: Sits in
+02:41:51 - spules: Sits in
+02:41:56 - WeWeLaZone: Folds
+*** SUMMARY ***
+Chacaloss49 wins main pot of €2.88
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EH658NQ3HCKZQDQFN2ZRDJ
+Date & Time: 2026-11-15 02:39:37 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.42
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€4.39) [SB]
+Seat 2: SpadesTimide (€6.67) [BB]
+Seat 3: Jeando (€6.48)
+Seat 4: WeWeLaZone (€5.17)
+Seat 5: ABOUDEY (€1.04) [Hero]
+Seat 6: spules (€6.37) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [Jc 6d]
+*** PRE-FLOP ***
+02:39:37 - Chacaloss49: Posts SB €0.02
+02:39:37 - SpadesTimide: Posts BB €0.05
+02:39:41 - Jeando: Folds
+02:39:52 - WeWeLaZone: Raises to €0.35
+02:39:55 - spules: Sits in
+02:39:56 - ABOUDEY: Folds
+02:39:58 - spules: Folds
+02:39:58 - Chacaloss49: Folds
+02:40:03 - SpadesTimide: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €0.42
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EH4080RPKEE4Z0BBESG7XK
+Date & Time: 2026-11-15 02:38:27 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €2.02
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€4.68) [BB]
+Seat 2: SpadesTimide (€6.96)
+Seat 3: Jeando (€6.48)
+Seat 4: WeWeLaZone (€4.50)
+Seat 5: ABOUDEY (€1.16) [BTN Hero]
+Seat 6: spules (€6.39) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Qh 9d]
+*** PRE-FLOP ***
+02:38:27 - spules: Posts SB €0.02
+02:38:27 - Chacaloss49: Posts BB €0.05
+02:38:44 - SpadesTimide: Calls €0.05
+02:38:44 - Jeando: Folds
+02:38:49 - WeWeLaZone: Raises to €0.12
+02:38:59 - ABOUDEY: Calls €0.12
+02:39:04 - spules: Folds
+02:39:05 - Chacaloss49: Calls €0.07
+02:39:08 - SpadesTimide: Calls €0.07
+*** FLOP *** [Ad 8s 5s]
+02:39:11 - Chacaloss49: Checks
+02:39:14 - SpadesTimide: Checks
+02:39:15 - spules: Sits in
+02:39:17 - WeWeLaZone: Bets €0.17
+02:39:25 - ABOUDEY: Folds
+02:39:25 - Chacaloss49: Calls €0.17
+02:39:26 - SpadesTimide: Calls €0.17
+*** TURN *** [Ad 8s 5s Ks]
+02:39:29 - Chacaloss49: Checks
+02:39:30 - SpadesTimide: Checks
+02:39:32 - WeWeLaZone: Bets €1.01
+02:39:33 - Chacaloss49: Folds
+02:39:34 - SpadesTimide: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €1.97
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EH25JB22TCVQ1YWAH6X4B0
+Date & Time: 2026-11-15 02:37:26 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.10
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€4.68)
+Seat 2: SpadesTimide (€6.96)
+Seat 3: Jeando (€6.48)
+Seat 4: WeWeLaZone (€4.50) [BTN]
+Seat 5: ABOUDEY (€1.21) [SB Hero]
+Seat 6: spules (€6.34) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [As 5d]
+spules: [3s 6d]
+*** PRE-FLOP ***
+02:37:26 - ABOUDEY: Posts SB €0.02
+02:37:26 - spules: Posts BB €0.05
+02:37:29 - Chacaloss49: Folds
+02:37:37 - SpadesTimide: Folds
+02:37:41 - Jeando: Folds
+02:37:41 - WeWeLaZone: Folds
+02:37:41 - ABOUDEY: Calls €0.03
+02:37:49 - spules: Checks
+*** FLOP *** [Th Kd 4c]
+02:37:54 - ABOUDEY: Checks
+02:37:58 - spules: Checks
+*** TURN *** [Th Kd 4c 9s]
+02:38:02 - ABOUDEY: Checks
+02:38:05 - spules: Checks
+*** RIVER *** [Th Kd 4c 9s 3c]
+02:38:09 - ABOUDEY: Checks
+02:38:21 - spules: Checks
+*** SHOWDOWN ***
+ABOUDEY shows [As 5d] (High Card) [As Kd Th 9s 5d]
+spules shows [3s 6d] (Pair) [3s 3c Kd Th 9s]
+*** SUMMARY ***
+spules wins main pot of €0.10
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EH0XZ5TE7S1NASCXRAHH0Q
+Date & Time: 2026-11-15 02:36:46 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.57
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€4.83)
+Seat 2: SpadesTimide (€6.96)
+Seat 3: Jeando (€6.48) [BTN]
+Seat 4: WeWeLaZone (€4.31) [SB]
+Seat 5: ABOUDEY (€1.26) [BB Hero]
+Seat 6: spules (€6.34)
+*** HOLE CARDS ***
+ABOUDEY: [4c 3s]
+*** PRE-FLOP ***
+02:36:46 - WeWeLaZone: Posts SB €0.02
+02:36:46 - ABOUDEY: Posts BB €0.05
+02:36:53 - spules: Sits in
+02:36:57 - spules: Sits in
+02:37:01 - spules: Folds
+02:37:01 - Chacaloss49: Calls €0.05
+02:37:01 - SpadesTimide: Folds
+02:37:01 - Jeando: Folds
+02:37:03 - WeWeLaZone: Raises to €0.15
+02:37:14 - ABOUDEY: Folds
+02:37:16 - Chacaloss49: Calls €0.10
+*** FLOP *** [9d 3c Jd]
+02:37:22 - WeWeLaZone: Bets €0.22
+02:37:23 - Chacaloss49: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €0.56
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGXW19AJ0JW1V7FXVT10XX
+Date & Time: 2026-11-15 02:35:06 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.76
+Rake: €0.07
+*** PLAYERS ***
+Seat 1: Chacaloss49 (€5.00)
+Seat 2: SpadesTimide (€7.48) [BTN]
+Seat 3: Jeando (€6.53) [SB]
+Seat 4: WeWeLaZone (€3.59) [BB]
+Seat 5: ABOUDEY (€1.31) [Hero]
+Seat 6: spules (€6.34)
+*** HOLE CARDS ***
+ABOUDEY: [4c 9c]
+*** PRE-FLOP ***
+02:35:06 - Chacaloss49: Posts SB €0.02
+02:35:06 - Jeando: Posts SB €0.02
+02:35:06 - WeWeLaZone: Posts BB €0.05
+02:35:06 - Chacaloss49: Posts BB €0.05
+02:35:16 - ABOUDEY: Calls €0.05
+02:35:25 - spules: Folds
+02:35:26 - Chacaloss49: Checks
+02:35:26 - SpadesTimide: Calls €0.05
+02:35:39 - Jeando: Calls €0.03
+02:35:42 - WeWeLaZone: Raises to €0.15
+02:35:50 - ABOUDEY: Folds
+02:35:50 - Chacaloss49: Calls €0.10
+02:36:06 - SpadesTimide: Calls €0.10
+02:36:11 - Jeando: Folds
+*** FLOP *** [7h 6h 9s]
+02:36:21 - WeWeLaZone: Bets €0.37
+02:36:21 - Chacaloss49: Folds
+02:36:28 - SpadesTimide: Calls €0.37
+*** TURN *** [7h 6h 9s 3c]
+02:36:33 - WeWeLaZone: Bets €0.45
+02:36:43 - SpadesTimide: Folds
+*** SUMMARY ***
+WeWeLaZone wins main pot of €1.69
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGTFG2S0XD2E7DZNG4PXJP
+Date & Time: 2026-11-15 02:33:15 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €2.02
+Rake: €0.11
+*** PLAYERS ***
+Seat 2: SpadesTimide (€8.44) [SB]
+Seat 3: Jeando (€5.58) [BB]
+Seat 4: WeWeLaZone (€3.69)
+Seat 5: ABOUDEY (€1.31) [Hero]
+Seat 6: spules (€6.34) [BTN]
+*** HOLE CARDS ***
+SpadesTimide: [9s Jc]
+Jeando: [9c 9h]
+ABOUDEY: [2c Kc]
+*** PRE-FLOP ***
+02:33:15 - SpadesTimide: Posts SB €0.02
+02:33:15 - Jeando: Posts BB €0.05
+02:33:32 - WeWeLaZone: Calls €0.05
+02:33:39 - ABOUDEY: Folds
+02:33:40 - spules: Folds
+02:33:42 - SpadesTimide: Calls €0.03
+02:33:49 - Jeando: Raises to €0.10
+02:34:08 - WeWeLaZone: Calls €0.05
+02:34:17 - SpadesTimide: Calls €0.05
+*** FLOP *** [5s 8d Tc]
+02:34:21 - SpadesTimide: Checks
+02:34:28 - Jeando: Bets €0.30
+02:34:34 - WeWeLaZone: Folds
+02:34:36 - SpadesTimide: Calls €0.30
+*** TURN *** [5s 8d Tc 3c]
+02:34:39 - SpadesTimide: Checks
+02:34:47 - Jeando: Checks
+*** RIVER *** [5s 8d Tc 3c Kd]
+02:34:55 - SpadesTimide: Bets €0.56
+02:35:00 - Jeando: Calls €0.56
+*** SHOWDOWN ***
+SpadesTimide shows [9s Jc] (High Card) [Kd Jc Tc 9s 8d]
+Jeando shows [9c 9h] (Pair) [9h 9c Kd Tc 8d]
+*** SUMMARY ***
+Jeando wins main pot of €1.91
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGRQQG22801Q53F0QXWFSZ
+Date & Time: 2026-11-15 02:32:17 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.68
+Rake: €0.00
+*** PLAYERS ***
+Seat 2: SpadesTimide (€8.49) [BB]
+Seat 3: Jeando (€5.58)
+Seat 4: WeWeLaZone (€3.74)
+Seat 5: ABOUDEY (€1.43) [BTN Hero]
+Seat 6: spules (€6.12) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Kd 8s]
+*** PRE-FLOP ***
+02:32:17 - spules: Posts SB €0.02
+02:32:17 - SpadesTimide: Posts BB €0.05
+02:32:26 - Jeando: Folds
+02:32:43 - WeWeLaZone: Calls €0.05
+02:32:55 - ABOUDEY: Raises to €0.12
+02:32:58 - spules: Raises to €0.46
+02:33:05 - spules: Sits in
+02:33:08 - SpadesTimide: Folds
+02:33:11 - WeWeLaZone: Folds
+02:33:11 - ABOUDEY: Folds
+*** SUMMARY ***
+spules wins main pot of €0.68
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGPVDWKHVR4VYF2NRWZG1V
+Date & Time: 2026-11-15 02:31:16 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €3.07
+Rake: €0.16
+*** PLAYERS ***
+Seat 1: UnPseudo98 (€1.50)
+Seat 2: SpadesTimide (€8.49)
+Seat 3: Jeando (€5.58)
+Seat 4: WeWeLaZone (€2.33) [BTN]
+Seat 5: ABOUDEY (€1.45) [SB Hero]
+Seat 6: spules (€6.17) [BB]
+*** HOLE CARDS ***
+UnPseudo98: [9h Qd]
+WeWeLaZone: [Qh Ts]
+ABOUDEY: [Jh 5d]
+*** PRE-FLOP ***
+02:31:16 - ABOUDEY: Posts SB €0.02
+02:31:16 - spules: Posts BB €0.05
+02:31:25 - UnPseudo98: Raises to €0.22
+02:31:30 - SpadesTimide: Folds
+02:31:30 - Jeando: Folds
+02:31:41 - WeWeLaZone: Calls €0.22
+02:31:41 - ABOUDEY: Folds
+02:31:42 - spules: Folds
+*** FLOP *** [Js Kc 8h]
+02:31:49 - UnPseudo98: Bets €0.33
+02:31:55 - WeWeLaZone: Calls €0.33
+*** TURN *** [Js Kc 8h 4s]
+02:32:05 - UnPseudo98: Bets €0.95 and is all-in
+02:32:09 - WeWeLaZone: Calls €0.95
+*** RIVER *** [Js Kc 8h 4s Ks]
+*** SHOWDOWN ***
+UnPseudo98 shows [9h Qd] (Pair) [Ks Kc Qd Js 9h]
+WeWeLaZone shows [Qh Ts] (Pair) [Ks Kc Qh Js Ts]
+*** SUMMARY ***
+WeWeLaZone wins main pot of €2.91
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGM912JBN41K0TDQ39MT4G
+Date & Time: 2026-11-15 02:29:51 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.61
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: UnPseudo98 (€1.50)
+Seat 2: SpadesTimide (€8.72)
+Seat 3: Jeando (€5.30) [BTN]
+Seat 4: WeWeLaZone (€2.35) [SB]
+Seat 5: ABOUDEY (€1.50) [BB Hero]
+Seat 6: spules (€6.17)
+*** HOLE CARDS ***
+ABOUDEY: [Ts 6d]
+*** PRE-FLOP ***
+02:29:51 - WeWeLaZone: Posts SB €0.02
+02:29:51 - ABOUDEY: Posts BB €0.05
+02:30:04 - UnPseudo98: Sits in
+02:30:04 - spules: Folds
+02:30:04 - UnPseudo98: Folds
+02:30:25 - SpadesTimide: Calls €0.05
+02:30:30 - Jeando: Raises to €0.10
+02:30:30 - WeWeLaZone: Folds
+02:30:35 - ABOUDEY: Folds
+02:30:35 - SpadesTimide: Calls €0.05
+*** FLOP *** [Jh 2c 6s]
+02:30:40 - SpadesTimide: Bets €0.05
+02:30:43 - Jeando: Calls €0.05
+*** TURN *** [Jh 2c 6s Ah]
+02:30:49 - SpadesTimide: Checks
+02:30:51 - Jeando: Checks
+*** RIVER *** [Jh 2c 6s Ah 5c]
+02:31:00 - SpadesTimide: Bets €0.08
+02:31:05 - Jeando: Raises to €0.16
+02:31:12 - SpadesTimide: Folds
+*** SUMMARY ***
+Jeando wins main pot of €0.59
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGHYT0EYTEPFEMS9MKCZK3
+Date & Time: 2026-11-15 02:28:35 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.64
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: UnPseudo98 (€1.50)
+Seat 2: SpadesTimide (€8.56) [BTN]
+Seat 3: Jeando (€5.32) [SB]
+Seat 4: WeWeLaZone (€2.50) [BB]
+Seat 5: ABOUDEY (€1.50) [Hero]
+Seat 6: spules (€6.17)
+*** HOLE CARDS ***
+ABOUDEY: [Ah 8s]
+*** PRE-FLOP ***
+02:28:35 - Jeando: Posts SB €0.02
+02:28:35 - WeWeLaZone: Posts BB €0.05
+02:28:44 - ABOUDEY: Folds
+02:28:49 - spules: Folds
+02:28:51 - UnPseudo98: Folds
+02:28:54 - SpadesTimide: Calls €0.05
+02:28:54 - Jeando: Folds
+02:29:11 - WeWeLaZone: Raises to €0.15
+02:29:18 - SpadesTimide: Calls €0.10
+*** FLOP *** [3c 8c Ks]
+02:29:21 - WeWeLaZone: Checks
+02:29:22 - SpadesTimide: Checks
+*** TURN *** [3c 8c Ks 2s]
+02:29:25 - WeWeLaZone: Checks
+02:29:28 - SpadesTimide: Bets €0.32
+02:29:48 - WeWeLaZone: Folds
+*** SUMMARY ***
+SpadesTimide wins main pot of €0.63
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGGKYH4K11KCPDEJQPKXEF
+Date & Time: 2026-11-15 02:27:51 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.50
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: UnPseudo98 (€1.38) [BTN]
+Seat 2: SpadesTimide (€8.58) [SB]
+Seat 3: Jeando (€5.37) [BB]
+Seat 5: ABOUDEY (€1.55) [Hero]
+Seat 6: spules (€6.17)
+*** HOLE CARDS ***
+ABOUDEY: [Kh 3c]
+*** PRE-FLOP ***
+02:27:51 - SpadesTimide: Posts SB €0.02
+02:27:51 - Jeando: Posts BB €0.05
+02:28:08 - ABOUDEY: Calls €0.05
+02:28:16 - spules: Folds
+02:28:23 - UnPseudo98: Raises to €1.38 and is all-in
+02:28:26 - SpadesTimide: Folds
+02:28:32 - Jeando: Folds
+02:28:32 - ABOUDEY: Folds
+*** SUMMARY ***
+UnPseudo98 wins main pot of €1.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGEWW4J22JPNJQ55AG39SB
+Date & Time: 2026-11-15 02:26:55 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €7.41
+Rake: €0.40
+*** PLAYERS ***
+Seat 1: UnPseudo98 (€1.40) [SB]
+Seat 2: SpadesTimide (€5.24) [BB]
+Seat 3: Jeando (€5.42)
+Seat 4: Jéteins (€3.67)
+Seat 5: ABOUDEY (€1.55) [Hero]
+Seat 6: spules (€6.17) [BTN]
+*** HOLE CARDS ***
+SpadesTimide: [As Ts]
+Jéteins: [5s 5c]
+ABOUDEY: [9c 2h]
+*** PRE-FLOP ***
+02:26:55 - UnPseudo98: Posts SB €0.02
+02:26:55 - SpadesTimide: Posts BB €0.05
+02:27:04 - Jeando: Calls €0.05
+02:27:14 - Jéteins: Raises to €0.70
+02:27:14 - ABOUDEY: Folds
+02:27:18 - spules: Folds
+02:27:21 - spules: Sits in
+02:27:26 - UnPseudo98: Folds
+02:27:27 - SpadesTimide: Calls €0.65
+02:27:30 - Jeando: Folds
+*** FLOP *** [8s 3c 3s]
+02:27:34 - SpadesTimide: Checks
+02:27:35 - Jéteins: Bets €2.97 and is all-in
+02:27:42 - SpadesTimide: Calls €2.97
+*** TURN *** [8s 3c 3s Ks]
+*** RIVER *** [8s 3c 3s Ks 2s]
+*** SHOWDOWN ***
+SpadesTimide shows [As Ts] (Flush) [As Ks Ts 8s 3s]
+Jéteins shows [5s 5c] (Flush) [Ks 8s 5s 3s 2s]
+*** SUMMARY ***
+SpadesTimide wins main pot of €7.01
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGCXEY3T3G9R1BQ4JER2BJ
+Date & Time: 2026-11-15 02:25:50 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.65
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: UnPseudo98 (€1.45) [BB]
+Seat 2: SpadesTimide (€5.29)
+Seat 3: Jeando (€5.42)
+Seat 4: Jéteins (€3.79)
+Seat 5: ABOUDEY (€1.32) [BTN Hero]
+Seat 6: spules (€6.19) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Ah 6c]
+*** PRE-FLOP ***
+02:25:50 - spules: Posts SB €0.02
+02:25:50 - UnPseudo98: Posts BB €0.05
+02:26:02 - SpadesTimide: Calls €0.05
+02:26:02 - Jeando: Folds
+02:26:07 - Jéteins: Calls €0.05
+02:26:11 - ABOUDEY: Raises to €0.12
+02:26:22 - spules: Folds
+02:26:26 - UnPseudo98: Folds
+02:26:31 - SpadesTimide: Folds
+02:26:31 - Jéteins: Calls €0.07
+*** FLOP *** [9c Js 2h]
+02:26:36 - Jéteins: Checks
+02:26:49 - ABOUDEY: Bets €0.29
+02:26:52 - Jéteins: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of €0.64
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EGA7PJMRF4HMB6K6N4NV2F
+Date & Time: 2026-11-15 02:24:22 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €2.50
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: UnPseudo98 (€1.50)
+Seat 2: SpadesTimide (€5.29)
+Seat 3: Jeando (€4.73)
+Seat 4: Jéteins (€3.94) [BTN]
+Seat 5: ABOUDEY (€1.82) [SB Hero]
+Seat 6: spules (€6.24) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [Jd Ac]
+*** PRE-FLOP ***
+02:24:22 - ABOUDEY: Posts SB €0.02
+02:24:22 - UnPseudo98: Posts BB €0.05
+02:24:22 - spules: Posts BB €0.05
+02:24:37 - UnPseudo98: Checks
+02:24:37 - SpadesTimide: Folds
+02:24:39 - Jeando: Calls €0.05
+02:24:40 - Jéteins: Calls €0.05
+02:24:45 - ABOUDEY: Raises to €0.15
+02:24:51 - spules: Folds
+02:25:02 - UnPseudo98: Folds
+02:25:04 - Jeando: Calls €0.10
+02:25:04 - Jéteins: Calls €0.10
+*** FLOP *** [Kd Ad Kc]
+02:25:10 - ABOUDEY: Checks
+02:25:15 - spules: Sits in
+02:25:20 - Jeando: Bets €0.35
+02:25:23 - Jéteins: Folds
+02:25:25 - ABOUDEY: Calls €0.35
+*** TURN *** [Kd Ad Kc 7c]
+02:25:29 - ABOUDEY: Checks
+02:25:42 - Jeando: Bets €1.25
+02:25:47 - ABOUDEY: Folds
+*** SUMMARY ***
+Jeando wins main pot of €2.44
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EG8AQBARKESYYENK25NFNC
+Date & Time: 2026-11-15 02:23:20 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €3.96
+Rake: €0.02
+*** PLAYERS ***
+Seat 2: SpadesTimide (€5.34)
+Seat 3: Jeando (€4.73) [BTN]
+Seat 4: Jéteins (€3.52) [SB]
+Seat 5: ABOUDEY (€2.21) [BB Hero]
+Seat 6: spules (€6.24)
+*** HOLE CARDS ***
+ABOUDEY: [9d 7h]
+*** PRE-FLOP ***
+02:23:20 - Jéteins: Posts SB €0.02
+02:23:20 - ABOUDEY: Posts BB €0.05
+02:23:23 - spules: Folds
+02:23:29 - SpadesTimide: Calls €0.05
+02:23:32 - Jeando: Folds
+02:23:37 - Jéteins: Raises to €0.22
+02:23:44 - ABOUDEY: Calls €0.17
+02:23:57 - SpadesTimide: Folds
+*** FLOP *** [Th Td 9c]
+02:24:00 - Jéteins: Checks
+02:24:05 - ABOUDEY: Bets €0.17
+02:24:08 - Jéteins: Raises to €3.30 and is all-in
+02:24:08 - spules: Sits in
+02:24:19 - ABOUDEY: Folds
+*** SUMMARY ***
+Jéteins wins main pot of €3.94
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EG6B6YPV6YJQBNSKS8S3VY
+Date & Time: 2026-11-15 02:22:15 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €4.73
+Rake: €0.00
+*** PLAYERS ***
+Seat 2: SpadesTimide (€5.39) [BTN]
+Seat 3: Jeando (€4.54) [SB]
+Seat 4: Jéteins (€3.66) [BB]
+Seat 5: ABOUDEY (€2.21) [Hero]
+Seat 6: spules (€6.24)
+*** HOLE CARDS ***
+ABOUDEY: [4s 2h]
+*** PRE-FLOP ***
+02:22:15 - Jeando: Posts SB €0.02
+02:22:15 - Jéteins: Posts BB €0.05
+02:22:25 - spules: Sits in
+02:22:25 - ABOUDEY: Folds
+02:22:29 - spules: Folds
+02:22:32 - SpadesTimide: Calls €0.05
+02:22:35 - Jeando: Calls €0.03
+02:22:36 - Jéteins: Checks
+*** FLOP *** [3s 4h As]
+02:22:44 - Jeando: Checks
+02:22:47 - Jéteins: Bets €0.09
+02:22:56 - SpadesTimide: Folds
+02:23:03 - Jeando: Raises to €4.49 and is all-in
+02:23:16 - Jéteins: Folds
+*** SUMMARY ***
+Jeando wins main pot of €4.73
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EG503YXR17N1RZR5WTD14G
+Date & Time: 2026-11-15 02:21:31 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.57
+Rake: €0.00
+*** PLAYERS ***
+Seat 2: SpadesTimide (€5.41) [SB]
+Seat 3: Jeando (€4.59) [BB]
+Seat 4: Jéteins (€3.59)
+Seat 5: ABOUDEY (€2.21) [Hero]
+Seat 6: spules (€6.24) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [7s Kc]
+*** PRE-FLOP ***
+02:21:31 - SpadesTimide: Posts SB €0.02
+02:21:31 - Jeando: Posts BB €0.05
+02:21:46 - Jéteins: Raises to €0.50
+02:21:49 - ABOUDEY: Folds
+02:21:49 - spules: Folds
+02:21:55 - spules: Sits in
+02:22:02 - SpadesTimide: Folds
+02:22:06 - spules: Reconnected
+02:22:11 - Jeando: Folds
+*** SUMMARY ***
+Jéteins wins main pot of €0.57
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EG31ZP9MWBGDZF7K3HQMF9
+Date & Time: 2026-11-15 02:20:27 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €2.33
+Rake: €0.12
+*** PLAYERS ***
+Seat 2: SpadesTimide (€5.46) [BB]
+Seat 3: Jeando (€4.59)
+Seat 4: Jéteins (€4.72)
+Seat 5: ABOUDEY (€1.13) [BTN Hero]
+Seat 6: spules (€6.26) [SB]
+*** HOLE CARDS ***
+Jéteins: [4c 6c]
+ABOUDEY: [Ac Ad]
+*** PRE-FLOP ***
+02:20:27 - spules: Posts SB €0.02
+02:20:27 - SpadesTimide: Posts BB €0.05
+02:20:37 - Jeando: Folds
+02:20:38 - Jéteins: Calls €0.05
+02:20:47 - ABOUDEY: Raises to €0.22
+02:20:51 - spules: Folds
+02:21:04 - SpadesTimide: Folds
+02:21:04 - Jéteins: Calls €0.17
+*** FLOP *** [3c 3s Jc]
+02:21:07 - Jéteins: Checks
+02:21:14 - ABOUDEY: Checks
+*** TURN *** [3c 3s Jc 9h]
+02:21:20 - Jéteins: Bets €4.50 and is all-in
+02:21:22 - ABOUDEY: Calls €0.91 and is all-in
+*** RIVER *** [3c 3s Jc 9h Js]
+*** SHOWDOWN ***
+Jéteins shows [4c 6c] (Two Pair) [Js Jc 3s 3c 9h]
+ABOUDEY shows [Ac Ad] (Two Pair) [Ad Ac Js Jc 9h]
+*** SUMMARY ***
+ABOUDEY wins main pot of €2.21
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EG0YSWV94DBFT84P3GG34W
+Date & Time: 2026-11-15 02:19:18 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.84
+Rake: €0.05
+*** PLAYERS ***
+Seat 2: SpadesTimide (€4.90)
+Seat 3: Jeando (€4.59)
+Seat 4: Jéteins (€5.03) [BTN]
+Seat 5: ABOUDEY (€1.28) [SB Hero]
+Seat 6: spules (€6.41) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [Td 8d]
+*** PRE-FLOP ***
+02:19:18 - ABOUDEY: Posts SB €0.02
+02:19:18 - spules: Posts BB €0.05
+02:19:21 - SpadesTimide: Calls €0.05
+02:19:21 - Jeando: Folds
+02:19:23 - Jéteins: Calls €0.05
+02:19:31 - ABOUDEY: Raises to €0.15
+02:19:37 - spules: Calls €0.10
+02:19:39 - SpadesTimide: Calls €0.10
+02:19:39 - Jéteins: Calls €0.10
+*** FLOP *** [7d 2c Kh]
+02:19:47 - ABOUDEY: Checks
+02:19:49 - spules: Checks
+02:19:58 - SpadesTimide: Bets €0.16
+02:20:00 - Jéteins: Calls €0.16
+02:20:05 - ABOUDEY: Folds
+02:20:09 - spules: Folds
+*** TURN *** [7d 2c Kh 4d]
+02:20:12 - SpadesTimide: Bets €0.92
+02:20:24 - Jéteins: Folds
+*** SUMMARY ***
+SpadesTimide wins main pot of €1.79
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EFXYG31VXJ67GDTTZ35VK6
+Date & Time: 2026-11-15 02:17:40 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.65
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: the_snAAke (€5.00)
+Seat 2: SpadesTimide (€4.95)
+Seat 3: Jeando (€4.64) [BTN]
+Seat 4: Jéteins (€4.88) [SB]
+Seat 5: ABOUDEY (€1.33) [BB Hero]
+Seat 6: spules (€6.41)
+*** HOLE CARDS ***
+ABOUDEY: [Qs 3d]
+*** PRE-FLOP ***
+02:17:40 - Jéteins: Posts SB €0.02
+02:17:40 - ABOUDEY: Posts BB €0.05
+02:17:43 - spules: Folds
+02:18:33 - the_snAAke: Sits out
+02:18:33 - the_snAAke: Folds
+02:18:38 - SpadesTimide: Calls €0.05
+02:18:49 - Jeando: Calls €0.05
+02:18:58 - Jéteins: Raises to €0.50
+02:19:05 - ABOUDEY: Folds
+02:19:13 - SpadesTimide: Folds
+02:19:15 - Jeando: Folds
+*** SUMMARY ***
+Jéteins wins main pot of €0.65
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EFWHXVSMNS1M1HY5R5QV9G
+Date & Time: 2026-11-15 02:16:54 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.62
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: the_snAAke (€5.00)
+Seat 2: SpadesTimide (€4.71) [BTN]
+Seat 3: Jeando (€4.66) [SB]
+Seat 4: Jéteins (€5.00) [BB]
+Seat 5: ABOUDEY (€1.45) [Hero]
+Seat 6: spules (€6.41)
+*** HOLE CARDS ***
+ABOUDEY: [5s 6s]
+*** PRE-FLOP ***
+02:16:54 - Jeando: Posts SB €0.02
+02:16:54 - Jéteins: Posts BB €0.05
+02:17:03 - ABOUDEY: Raises to €0.12
+02:17:08 - spules: Folds
+02:17:08 - the_snAAke: Folds
+02:17:09 - SpadesTimide: Calls €0.12
+02:17:09 - Jeando: Folds
+02:17:09 - Jéteins: Calls €0.07
+*** FLOP *** [Ah Qd 7d]
+02:17:13 - Jéteins: Checks
+02:17:15 - ABOUDEY: Checks
+02:17:21 - SpadesTimide: Checks
+*** TURN *** [Ah Qd 7d 7h]
+02:17:24 - Jéteins: Checks
+02:17:25 - ABOUDEY: Checks
+02:17:27 - SpadesTimide: Bets €0.24
+02:17:36 - Jéteins: Folds
+02:17:36 - ABOUDEY: Folds
+*** SUMMARY ***
+SpadesTimide wins main pot of €0.60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EFTRDD3MJZDBVN437H3SEG
+Date & Time: 2026-11-15 02:15:55 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €1.74
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: the_snAAke (€5.00) [BTN]
+Seat 2: SpadesTimide (€4.73) [SB]
+Seat 3: Jeando (€4.71) [BB]
+Seat 4: Jéteins (€4.57)
+Seat 5: ABOUDEY (€1.45) [Hero]
+Seat 6: spules (€6.41)
+*** HOLE CARDS ***
+ABOUDEY: [7h 9h]
+*** PRE-FLOP ***
+02:15:55 - SpadesTimide: Posts SB €0.02
+02:15:55 - Jeando: Posts BB €0.05
+02:16:02 - Jéteins: Raises to €0.40
+02:16:05 - ABOUDEY: Folds
+02:16:24 - spules: Folds
+02:16:25 - the_snAAke: Calls €0.40
+02:16:32 - SpadesTimide: Folds
+02:16:32 - Jeando: Folds
+*** FLOP *** [7s 6c Ac]
+02:16:36 - Jéteins: Checks
+02:16:42 - the_snAAke: Checks
+*** TURN *** [7s 6c Ac Kh]
+02:16:45 - Jéteins: Checks
+02:16:46 - the_snAAke: Checks
+*** RIVER *** [7s 6c Ac Kh 4c]
+02:16:49 - Jéteins: Bets €0.87
+02:16:51 - the_snAAke: Folds
+*** SUMMARY ***
+Jéteins wins main pot of €1.70
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E02TZYPC6YKWQZR11DYHYV
+Hand ID: 01M7EFRSZ1ANZG35A1C6F2JEKW
+Date & Time: 2026-11-15 02:14:51 (UTC)
+Table ID: 01M7E02TZYBRP7Y6PAH0TYGD8C
+Blinds: €0.02/€0.05
+Total Pot: €0.42
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: the_snAAke (€5.00) [SB]
+Seat 2: SpadesTimide (€4.78) [BB]
+Seat 3: Jeando (€4.71)
+Seat 4: Jéteins (€4.45)
+Seat 5: ABOUDEY (€1.50) [Hero]
+Seat 6: spules (€6.41) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [8c Th]
+*** PRE-FLOP ***
+02:14:51 - the_snAAke: Posts SB €0.02
+02:14:51 - SpadesTimide: Posts BB €0.05
+02:14:51 - ABOUDEY: Posts BB €0.05
+02:15:41 - Jeando: Sits out
+02:15:41 - Jeando: Folds
+02:15:44 - spules: Sits in
+02:15:44 - Jeando: Sits in
+02:15:46 - Jéteins: Raises to €0.30
+02:15:50 - ABOUDEY: Folds
+02:15:50 - spules: Folds
+02:15:52 - the_snAAke: Folds
+02:15:52 - SpadesTimide: Folds
+*** SUMMARY ***
+Jéteins wins main pot of €0.42
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E3R9DSRPD0B3FBMVXB01GK
+Hand ID: 01M7ED10FM82EESD4W9C219RX3
+Date & Time: 2026-11-15 01:26:54 (UTC)
+Table ID: 01M7E3R9DS1S3S414PTQ72VDX1
+Blinds: €0.02/€0.05
+Total Pot: €19.67
+Rake: €1.00
+*** PLAYERS ***
+Seat 1: LoiRaquette (€6.30)
+Seat 2: ABOUDEY (€1.18) [Hero]
+Seat 3: mehdi2609 (€14.55) [BTN]
+Seat 4: djeko (€5.72) [SB]
+Seat 5: spules (€6.94) [BB]
+Seat 6: pjp26 (€6.31)
+*** HOLE CARDS ***
+LoiRaquette: [2s Ts]
+ABOUDEY: [Qd Jc]
+djeko: [Ks 7h]
+spules: [Ac Qs]
+*** PRE-FLOP ***
+01:26:54 - djeko: Posts SB €0.02
+01:26:54 - spules: Posts BB €0.05
+01:26:56 - pjp26: Calls €0.05
+01:27:08 - LoiRaquette: Calls €0.05
+01:27:21 - ABOUDEY: Raises to €0.12
+01:27:23 - mehdi2609: Calls €0.12
+01:27:27 - djeko: Calls €0.10
+01:27:42 - spules: Raises to €6.94 and is all-in
+01:27:45 - pjp26: Folds
+01:27:50 - LoiRaquette: Calls €6.25 and is all-in
+01:27:59 - ABOUDEY: Calls €1.06 and is all-in
+01:27:59 - mehdi2609: Folds
+01:28:11 - spules: Sits in
+01:28:20 - djeko: Calls €5.60 and is all-in
+*** FLOP *** [3h 6d 9h]
+*** TURN *** [3h 6d 9h 3s]
+*** RIVER *** [3h 6d 9h 3s 4d]
+*** SHOWDOWN ***
+spules shows [Ac Qs] (Pair) [3s 3h Ac Qs 9h]
+LoiRaquette shows [2s Ts] (Pair) [3s 3h Ts 9h 6d]
+djeko shows [Ks 7h] (Pair) [3s 3h Ks 9h 7h]
+ABOUDEY shows [Qd Jc] (Pair) [3s 3h Qd Jc 9h]
+*** SUMMARY ***
+spules wins main pot of €4.63
+spules wins 1st side pot of €12.88
+spules wins 2nd side pot of €1.16
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E3R9DSRPD0B3FBMVXB01GK
+Hand ID: 01M7ECY3K2K06HHBKXB2V3XPQV
+Date & Time: 2026-11-15 01:25:19 (UTC)
+Table ID: 01M7E3R9DS1S3S414PTQ72VDX1
+Blinds: €0.02/€0.05
+Total Pot: €2.04
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: LoiRaquette (€6.35)
+Seat 2: ABOUDEY (€1.18) [BTN Hero]
+Seat 3: mehdi2609 (€14.60) [SB]
+Seat 4: djeko (€6.18) [BB]
+Seat 5: spules (€6.94)
+Seat 6: pjp26 (€5.80)
+*** HOLE CARDS ***
+ABOUDEY: [2d 5d]
+*** PRE-FLOP ***
+01:25:19 - mehdi2609: Posts SB €0.02
+01:25:19 - djeko: Posts BB €0.05
+01:25:33 - spules: Folds
+01:25:34 - pjp26: Calls €0.05
+01:25:37 - LoiRaquette: Calls €0.05
+01:25:37 - ABOUDEY: Folds
+01:25:37 - mehdi2609: Calls €0.03
+01:25:37 - djeko: Checks
+*** FLOP *** [Ad 8c 6s]
+01:25:44 - mehdi2609: Checks
+01:25:48 - djeko: Bets €0.07
+01:25:51 - pjp26: Calls €0.07
+01:26:20 - LoiRaquette: Folds
+01:26:20 - mehdi2609: Folds
+*** TURN *** [Ad 8c 6s 9c]
+01:26:21 - spules: Sits in
+01:26:32 - djeko: Checks
+01:26:35 - pjp26: Bets €0.34
+01:26:36 - djeko: Calls €0.34
+*** RIVER *** [Ad 8c 6s 9c 9d]
+01:26:41 - djeko: Checks
+01:26:43 - pjp26: Bets €1.02
+01:26:51 - djeko: Folds
+*** SUMMARY ***
+pjp26 wins main pot of €1.99
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E3R9DSRPD0B3FBMVXB01GK
+Hand ID: 01M7ECVRXQJK0EKWF348TC5FNH
+Date & Time: 2026-11-15 01:24:03 (UTC)
+Table ID: 01M7E3R9DS1S3S414PTQ72VDX1
+Blinds: €0.02/€0.05
+Total Pot: €5.83
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: LoiRaquette (€6.35) [BTN]
+Seat 2: ABOUDEY (€1.33) [SB Hero]
+Seat 3: mehdi2609 (€14.75) [BB]
+Seat 4: djeko (€6.33)
+Seat 5: spules (€6.94)
+Seat 6: pjp26 (€5.38)
+*** HOLE CARDS ***
+ABOUDEY: [Th Ah]
+*** PRE-FLOP ***
+01:24:03 - ABOUDEY: Posts SB €0.02
+01:24:03 - mehdi2609: Posts BB €0.05
+01:24:05 - djeko: Calls €0.05
+01:24:16 - spules: Folds
+01:24:16 - pjp26: Calls €0.05
+01:24:19 - LoiRaquette: Folds
+01:24:29 - ABOUDEY: Raises to €0.15
+01:24:34 - mehdi2609: Calls €0.10
+01:24:36 - djeko: Calls €0.10
+01:24:37 - pjp26: Calls €0.10
+*** FLOP *** [8d 3s Ks]
+01:24:42 - ABOUDEY: Disconnected
+01:24:45 - ABOUDEY: Reconnected
+01:24:51 - ABOUDEY: Checks
+01:24:51 - mehdi2609: Checks
+01:24:51 - djeko: Checks
+01:25:06 - pjp26: Bets €5.23 and is all-in
+01:25:13 - ABOUDEY: Folds
+01:25:13 - mehdi2609: Folds
+01:25:16 - djeko: Folds
+*** SUMMARY ***
+pjp26 wins main pot of €5.80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E3R9DSRPD0B3FBMVXB01GK
+Hand ID: 01M7ECR6X4PKFDWBDAE8X9EEJA
+Date & Time: 2026-11-15 01:22:06 (UTC)
+Table ID: 01M7E3R9DS1S3S414PTQ72VDX1
+Blinds: €0.02/€0.05
+Total Pot: €3.41
+Rake: €0.18
+*** PLAYERS ***
+Seat 1: LoiRaquette (€4.70) [SB]
+Seat 2: ABOUDEY (€1.43) [BB Hero]
+Seat 3: mehdi2609 (€14.75)
+Seat 4: djeko (€7.91)
+Seat 5: spules (€6.94)
+Seat 6: pjp26 (€5.53) [BTN]
+*** HOLE CARDS ***
+LoiRaquette: [3c 5s]
+ABOUDEY: [8h 5h]
+djeko: [Qd 9s]
+*** PRE-FLOP ***
+01:22:06 - LoiRaquette: Posts SB €0.02
+01:22:06 - ABOUDEY: Posts BB €0.05
+01:22:15 - mehdi2609: Folds
+01:22:20 - djeko: Calls €0.05
+01:22:22 - spules: Folds
+01:22:23 - pjp26: Calls €0.05
+01:22:52 - LoiRaquette: Calls €0.03
+01:22:55 - ABOUDEY: Checks
+*** FLOP *** [3h Js 5d]
+01:23:05 - LoiRaquette: Checks
+01:23:06 - ABOUDEY: Checks
+01:23:12 - djeko: Checks
+01:23:13 - pjp26: Bets €0.05
+01:23:18 - LoiRaquette: Calls €0.05
+01:23:21 - ABOUDEY: Calls €0.05
+01:23:23 - spules: Sits in
+01:23:23 - djeko: Calls €0.05
+*** TURN *** [3h Js 5d Td]
+01:23:28 - LoiRaquette: Bets €0.05
+01:23:33 - ABOUDEY: Folds
+01:23:33 - djeko: Calls €0.05
+01:23:34 - pjp26: Calls €0.05
+*** RIVER *** [3h Js 5d Td 2d]
+01:23:44 - LoiRaquette: Bets €0.55
+01:23:51 - djeko: Raises to €1.43
+01:23:52 - pjp26: Folds
+01:23:57 - LoiRaquette: Calls €0.88
+*** SHOWDOWN ***
+LoiRaquette shows [3c 5s] (Two Pair) [5s 5d 3h 3c Js]
+djeko shows [Qd 9s] (High Card) [Qd Js Td 9s 5d]
+*** SUMMARY ***
+LoiRaquette wins main pot of €3.23
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E3R9DSRPD0B3FBMVXB01GK
+Hand ID: 01M7ECNTHYERXTWCJDMMVWZ98G
+Date & Time: 2026-11-15 01:20:48 (UTC)
+Table ID: 01M7E3R9DS1S3S414PTQ72VDX1
+Blinds: €0.02/€0.05
+Total Pot: €3.50
+Rake: €0.19
+*** PLAYERS ***
+Seat 1: LoiRaquette (€5.00) [BB]
+Seat 2: ABOUDEY (€1.43) [Hero]
+Seat 3: mehdi2609 (€12.88)
+Seat 4: djeko (€9.35)
+Seat 5: spules (€7.24) [BTN]
+Seat 6: pjp26 (€5.55) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [5s 7h]
+mehdi2609: [Ks Qc]
+djeko: [Ah 3d]
+*** PRE-FLOP ***
+01:20:48 - pjp26: Posts SB €0.02
+01:20:48 - LoiRaquette: Posts BB €0.05
+01:20:52 - ABOUDEY: Folds
+01:20:56 - mehdi2609: Raises to €0.10
+01:21:01 - djeko: Raises to €0.30
+01:21:14 - spules: Calls €0.30
+01:21:16 - pjp26: Folds
+01:21:19 - LoiRaquette: Calls €0.25
+01:21:21 - mehdi2609: Calls €0.20
+*** FLOP *** [Tc 2h Qd]
+01:21:26 - LoiRaquette: Checks
+01:21:30 - mehdi2609: Bets €0.42
+01:21:35 - djeko: Calls €0.42
+01:21:40 - spules: Folds
+01:21:44 - LoiRaquette: Folds
+*** TURN *** [Tc 2h Qd 2s]
+01:21:47 - mehdi2609: Checks
+01:21:52 - djeko: Bets €0.72
+01:21:54 - mehdi2609: Calls €0.72
+*** RIVER *** [Tc 2h Qd 2s Jc]
+01:21:58 - mehdi2609: Checks
+01:22:00 - djeko: Checks
+*** SHOWDOWN ***
+mehdi2609 shows [Ks Qc] (Two Pair) [Qd Qc 2s 2h Ks]
+djeko shows [Ah 3d] (Pair) [2s 2h Ah Qd Jc]
+*** SUMMARY ***
+mehdi2609 wins main pot of €3.31
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E3R9DSRPD0B3FBMVXB01GK
+Hand ID: 01M7ECMXQENX4TKHVQM0HJDJ67
+Date & Time: 2026-11-15 01:20:18 (UTC)
+Table ID: 01M7E3R9DS1S3S414PTQ72VDX1
+Blinds: €0.02/€0.05
+Total Pot: €0.42
+Rake: €0.01
+*** PLAYERS ***
+Seat 2: ABOUDEY (€1.43) [Hero]
+Seat 3: mehdi2609 (€12.88)
+Seat 4: djeko (€9.22) [BTN]
+Seat 5: spules (€7.26) [SB]
+Seat 6: pjp26 (€5.67) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [3h 2h]
+*** PRE-FLOP ***
+01:20:18 - spules: Posts SB €0.02
+01:20:18 - pjp26: Posts BB €0.05
+01:20:26 - ABOUDEY: Folds
+01:20:26 - mehdi2609: Folds
+01:20:30 - djeko: Raises to €0.12
+01:20:33 - spules: Folds
+01:20:36 - pjp26: Calls €0.07
+*** FLOP *** [Td Ks 5d]
+01:20:39 - pjp26: Checks
+01:20:43 - djeko: Bets €0.16
+01:20:44 - pjp26: Folds
+*** SUMMARY ***
+djeko wins main pot of €0.41
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7E3R9DSRPD0B3FBMVXB01GK
+Hand ID: 01M7ECHZD4RXM2YWK0YG690XBN
+Date & Time: 2026-11-15 01:18:42 (UTC)
+Table ID: 01M7E3R9DS1S3S414PTQ72VDX1
+Blinds: €0.02/€0.05
+Total Pot: €2.37
+Rake: €0.13
+*** PLAYERS ***
+Seat 2: ABOUDEY (€1.50) [Hero]
+Seat 3: mehdi2609 (€12.88) [BTN]
+Seat 4: djeko (€10.37) [SB]
+Seat 5: spules (€6.17) [BB]
+Seat 6: pjp26 (€5.67)
+*** HOLE CARDS ***
+ABOUDEY: [6d 8h]
+djeko: [Td 2d]
+spules: [9d 7h]
+*** PRE-FLOP ***
+01:18:42 - ABOUDEY: Posts SB €0.02
+01:18:42 - djeko: Posts SB €0.02
+01:18:42 - spules: Posts BB €0.05
+01:18:42 - ABOUDEY: Posts BB €0.05
+01:18:44 - pjp26: Folds
+01:18:57 - ABOUDEY: Checks
+01:18:57 - mehdi2609: Folds
+01:18:59 - djeko: Calls €0.03
+01:19:00 - spules: Sits in
+01:19:01 - spules: Checks
+*** FLOP *** [3h 2c 7c]
+01:19:14 - djeko: Checks
+01:19:24 - spules: Bets €0.08
+01:19:25 - spules: Sits in
+01:19:33 - ABOUDEY: Folds
+01:19:36 - spules: Sits in
+01:19:47 - djeko: Calls €0.08
+*** TURN *** [3h 2c 7c Qh]
+01:19:50 - djeko: Bets €0.05
+01:19:55 - spules: Raises to €0.31
+01:19:58 - djeko: Calls €0.26
+*** RIVER *** [3h 2c 7c Qh 7d]
+01:20:01 - djeko: Bets €0.05
+01:20:10 - spules: Raises to €0.71
+01:20:12 - djeko: Calls €0.66
+*** SHOWDOWN ***
+djeko shows [Td 2d] (Two Pair) [7d 7c 2d 2c Qh]
+spules shows [9d 7h] (Three of a Kind) [7h 7d 7c Qh 9d]
+*** SUMMARY ***
+spules wins main pot of €2.24
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7DRD90JK23XM9A1EK8PWA7A
+Hand ID: 01M7E8NEPEHFER8CXMVCN4XYJG
+Date & Time: 2026-11-15 00:10:41 (UTC)
+Table ID: 01M7DRD90JTAZ1C8125F1NR06B
+Blinds: €0.02/€0.05
+Total Pot: €2.93
+Rake: €0.16
+*** PLAYERS ***
+Seat 1: Jumping JaK (€4.44)
+Seat 2: ABOUDEY (€1.43) [Hero]
+Seat 3: LaCindy92 (€8.83)
+Seat 4: ted0705 (€3.28) [BTN]
+Seat 5: dill225 (€4.78) [SB]
+Seat 6: spules (€5.15) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [As Qs]
+LaCindy92: [Ah Kc]
+*** PRE-FLOP ***
+00:10:41 - dill225: Posts SB €0.02
+00:10:41 - spules: Posts BB €0.05
+00:10:44 - Jumping JaK: Folds
+00:10:55 - ABOUDEY: Raises to €0.15
+00:10:57 - LaCindy92: Raises to €0.75
+00:10:57 - ted0705: Folds
+00:10:57 - dill225: Folds
+00:11:00 - spules: Folds
+00:11:01 - dill225: Sits out
+00:11:11 - ABOUDEY: Calls €0.60
+*** FLOP *** [Ks Qd 4h]
+00:11:15 - ABOUDEY: Checks
+00:11:18 - LaCindy92: Bets €0.78
+00:11:23 - ABOUDEY: Calls €0.68 and is all-in
+*** TURN *** [Ks Qd 4h Td]
+00:11:25 - spules: Sits in
+*** RIVER *** [Ks Qd 4h Td 3d]
+*** SHOWDOWN ***
+ABOUDEY shows [As Qs] (Pair) [Qs Qd As Ks Td]
+LaCindy92 shows [Ah Kc] (Pair) [Ks Kc Ah Qd Td]
+*** SUMMARY ***
+LaCindy92 wins main pot of €2.77
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7DRD90JK23XM9A1EK8PWA7A
+Hand ID: 01M7E8K4R787H964WFQ4DFNWVW
+Date & Time: 2026-11-15 00:09:26 (UTC)
+Table ID: 01M7DRD90JTAZ1C8125F1NR06B
+Blinds: €0.02/€0.05
+Total Pot: €0.56
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: Jumping JaK (€4.44)
+Seat 2: ABOUDEY (€1.50) [Hero]
+Seat 3: LaCindy92 (€8.83) [BTN]
+Seat 4: ted0705 (€3.05) [SB]
+Seat 5: dill225 (€4.90) [BB]
+Seat 6: spules (€5.20)
+*** HOLE CARDS ***
+ABOUDEY: [Jh 7s]
+*** PRE-FLOP ***
+00:09:26 - ABOUDEY: Posts SB €0.02
+00:09:26 - ted0705: Posts SB €0.02
+00:09:26 - dill225: Posts BB €0.05
+00:09:26 - ABOUDEY: Posts BB €0.05
+00:09:30 - spules: Sits in
+00:09:35 - spules: Calls €0.05
+00:09:35 - Jumping JaK: Folds
+00:09:41 - spules: Sits in
+00:09:47 - ABOUDEY: Checks
+00:09:48 - LaCindy92: Folds
+00:09:49 - ted0705: Calls €0.03
+00:09:49 - dill225: Checks
+*** FLOP *** [Ts 8s 6d]
+00:09:53 - LaCindy92: Sits in
+00:09:55 - ted0705: Checks
+00:09:55 - dill225: Checks
+00:10:07 - spules: Sits in
+00:10:09 - spules: Checks
+00:10:12 - ABOUDEY: Checks
+*** TURN *** [Ts 8s 6d 3h]
+00:10:22 - ted0705: Bets €0.07
+00:10:26 - dill225: Calls €0.07
+00:10:30 - spules: Folds
+00:10:30 - ABOUDEY: Folds
+*** RIVER *** [Ts 8s 6d 3h Tc]
+00:10:38 - ted0705: Bets €0.20
+00:10:38 - dill225: Folds
+*** SUMMARY ***
+ted0705 wins main pot of €0.55

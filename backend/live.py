@@ -470,8 +470,8 @@ class LiveEngine:
                     n_opp=max(1, vision.get("opponents") or 1),
                     position=cfg["hero_position"], table_size=int(cfg["table_size"]),
                     iters=int(cfg["mc_iterations"]), **kw)
-        #review = cfg["capture"].get("mode") == "image"
-        review = True  
+        review = cfg["capture"].get("mode") == "image"
+        
         live_decision = bool(cfg.get("live_decision", False))
         if not review and not live_decision:
             gto = self.solver._empty(spot, vision.get("street_key", "unknown"),

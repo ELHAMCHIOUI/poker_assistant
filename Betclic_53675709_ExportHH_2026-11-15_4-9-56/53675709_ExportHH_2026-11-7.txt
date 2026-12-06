@@ -1,0 +1,589 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V96RPBVTWR6AAEK39Y9B65
+Hand ID: 01M6VGKBMGJXVGN5XB0NMM2HJA
+Date & Time: 2026-11-07 17:23:47 (UTC)
+Table ID: 01M6V96RPBSABG9A120M4TVK8J
+Blinds: €0.02/€0.05
+Total Pot: €0.24
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: ABOUDEY (€1.21) [BTN Hero]
+Seat 2: Biggestfush (€5.61) [SB]
+Seat 3: danzoc (€2.55) [BB]
+Seat 4: Bibisky (€1.50)
+Seat 5: TigerClaw (€5.16)
+Seat 6: Mikmickk (€6.14)
+*** HOLE CARDS ***
+ABOUDEY: [5h 4s]
+*** PRE-FLOP ***
+17:23:47 - Biggestfush: Posts SB €0.02
+17:23:47 - danzoc: Posts BB €0.05
+17:23:47 - Bibisky: Posts BB €0.05
+17:23:49 - Bibisky: Checks
+17:24:08 - TigerClaw: Folds
+17:24:11 - Mikmickk: Folds
+17:24:11 - ABOUDEY: Folds
+17:24:11 - Biggestfush: Folds
+17:24:13 - danzoc: Checks
+*** FLOP *** [3h 5s Jh]
+17:24:15 - ABOUDEY: Sits out
+17:24:17 - danzoc: Checks
+17:24:20 - Bibisky: Bets €0.12
+17:24:23 - danzoc: Folds
+*** SUMMARY ***
+Bibisky wins main pot of €0.24
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V96RPBVTWR6AAEK39Y9B65
+Hand ID: 01M6VGHHAWQ68FKR6H5HA9PKE3
+Date & Time: 2026-11-07 17:22:47 (UTC)
+Table ID: 01M6V96RPBSABG9A120M4TVK8J
+Blinds: €0.02/€0.05
+Total Pot: €0.40
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: ABOUDEY (€1.33) [SB Hero]
+Seat 2: Biggestfush (€5.66) [BB]
+Seat 3: danzoc (€2.55)
+Seat 5: TigerClaw (€5.00)
+Seat 6: Mikmickk (€6.14) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [9d Jd]
+*** PRE-FLOP ***
+17:22:47 - ABOUDEY: Posts SB €0.02
+17:22:47 - Biggestfush: Posts BB €0.05
+17:22:56 - danzoc: Folds
+17:23:03 - TigerClaw: Raises to €0.12
+17:23:12 - Mikmickk: Folds
+17:23:15 - ABOUDEY: Calls €0.10
+17:23:17 - Biggestfush: Folds
+*** FLOP *** [Td 3s As]
+17:23:24 - ABOUDEY: Checks
+17:23:38 - TigerClaw: Bets €0.11
+17:23:44 - ABOUDEY: Folds
+*** SUMMARY ***
+TigerClaw wins main pot of €0.39
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V96RPBVTWR6AAEK39Y9B65
+Hand ID: 01M6VGEMETM11K2SM3SM452RQH
+Date & Time: 2026-11-07 17:21:12 (UTC)
+Table ID: 01M6V96RPBSABG9A120M4TVK8J
+Blinds: €0.02/€0.05
+Total Pot: €0.60
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: ABOUDEY (€1.50) [BB Hero]
+Seat 2: Biggestfush (€5.66)
+Seat 3: danzoc (€2.55)
+Seat 5: TigerClaw (€5.00) [BTN]
+Seat 6: Mikmickk (€5.98) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [7h Jc]
+*** PRE-FLOP ***
+17:21:12 - Mikmickk: Posts SB €0.02
+17:21:12 - ABOUDEY: Posts BB €0.05
+17:21:17 - Biggestfush: Folds
+17:21:23 - danzoc: Folds
+17:21:26 - TigerClaw: Folds
+17:21:29 - Mikmickk: Raises to €0.10
+17:21:37 - ABOUDEY: Calls €0.05
+*** FLOP *** [3c 7d 6s]
+17:21:55 - Mikmickk: Checks
+17:22:00 - ABOUDEY: Checks
+*** TURN *** [3c 7d 6s 3s]
+17:22:08 - Mikmickk: Bets €0.07
+17:22:21 - ABOUDEY: Calls €0.07
+*** RIVER *** [3c 7d 6s 3s Qh]
+17:22:31 - Mikmickk: Bets €0.26
+17:22:44 - ABOUDEY: Folds
+*** SUMMARY ***
+Mikmickk wins main pot of €0.59
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V6EZP6375ZBTFQWHF7ST9B
+Hand ID: 01M6VCR1ZBYHJRJ328Y54TVMSQ
+Date & Time: 2026-11-07 16:16:27 (UTC)
+Table ID: 01M6V6EZP6FTWP3ENGN8HWFZ8N
+Blinds: €0.02/€0.05
+Total Pot: €0.24
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: Spirit97 (€7.12) [SB]
+Seat 2: LaCindy92 (€5.00) [BB]
+Seat 4: Enker (€5.00)
+Seat 5: ABOUDEY (€1.50) [Hero]
+Seat 6: B1chem4flute (€6.45) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [3s 6d]
+*** PRE-FLOP ***
+16:16:27 - ABOUDEY: Posts SB €0.02
+16:16:27 - Spirit97: Posts SB €0.02
+16:16:27 - LaCindy92: Posts BB €0.05
+16:16:27 - ABOUDEY: Posts BB €0.05
+16:16:32 - Enker: Folds
+16:16:49 - ABOUDEY: Checks
+16:16:49 - B1chem4flute: Folds
+16:16:49 - Spirit97: Folds
+16:16:49 - Enker: Sits in
+16:16:52 - LaCindy92: Checks
+*** FLOP *** [4d As 5c]
+16:16:56 - LaCindy92: Bets €0.10
+16:17:02 - ABOUDEY: Folds
+*** SUMMARY ***
+LaCindy92 wins main pot of €0.24
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6TENJ15G42B78NKYM4XGHH6
+Hand ID: 01M6VBDQSNJ3R2ZJSPX9DRZWZQ
+Date & Time: 2026-11-07 15:53:20 (UTC)
+Table ID: 01M6TENJ15R13B4KNJSVSAAT9E
+Blinds: €0.02/€0.05
+Total Pot: €0.34
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: TheBakerBio (€5.12)
+Seat 2: ABOUDEY (€1.15) [BTN Hero]
+Seat 3: mergezkeb25 (€9.35) [SB]
+Seat 4: MaRiE-sTuArT (€5.00) [BB]
+Seat 5: ThomFoub (€11.56)
+Seat 6: scorpion1319 (€4.63)
+*** HOLE CARDS ***
+ABOUDEY: [8d 9s]
+*** PRE-FLOP ***
+15:53:20 - mergezkeb25: Posts SB €0.02
+15:53:20 - MaRiE-sTuArT: Posts BB €0.05
+15:53:22 - ThomFoub: Calls €0.05
+15:53:24 - scorpion1319: Calls €0.05
+15:53:24 - TheBakerBio: Folds
+15:53:30 - ABOUDEY: Folds
+15:53:33 - ABOUDEY: Sits out
+15:53:44 - mergezkeb25: Folds
+15:53:46 - MaRiE-sTuArT: Checks
+*** FLOP *** [5c 2h 2s]
+15:53:50 - MaRiE-sTuArT: Checks
+15:53:52 - ThomFoub: Checks
+15:53:59 - scorpion1319: Checks
+*** TURN *** [5c 2h 2s 7d]
+15:54:06 - MaRiE-sTuArT: Checks
+15:54:09 - ThomFoub: Checks
+15:54:11 - scorpion1319: Checks
+*** RIVER *** [5c 2h 2s 7d 3h]
+15:54:14 - MaRiE-sTuArT: Checks
+15:54:17 - ThomFoub: Bets €0.17
+15:54:37 - scorpion1319: Folds
+15:54:40 - MaRiE-sTuArT: Folds
+*** SUMMARY ***
+ThomFoub wins main pot of €0.34
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6TENJ15G42B78NKYM4XGHH6
+Hand ID: 01M6VBBB0TFH3EKDFDHF2PQSZJ
+Date & Time: 2026-11-07 15:52:01 (UTC)
+Table ID: 01M6TENJ15R13B4KNJSVSAAT9E
+Blinds: €0.02/€0.05
+Total Pot: €2.65
+Rake: €0.14
+*** PLAYERS ***
+Seat 1: TheBakerBio (€5.12) [BTN]
+Seat 2: ABOUDEY (€1.45) [SB Hero]
+Seat 3: mergezkeb25 (€7.99) [BB]
+Seat 4: MaRiE-sTuArT (€5.00)
+Seat 5: ThomFoub (€12.71)
+Seat 6: scorpion1319 (€4.68)
+*** HOLE CARDS ***
+ABOUDEY: [As Jh]
+mergezkeb25: [Qc Ad]
+ThomFoub: [6h Th]
+*** PRE-FLOP ***
+15:52:01 - ABOUDEY: Posts SB €0.02
+15:52:01 - mergezkeb25: Posts BB €0.05
+15:52:17 - MaRiE-sTuArT: Folds
+15:52:23 - ThomFoub: Calls €0.05
+15:52:26 - scorpion1319: Calls €0.05
+15:52:26 - TheBakerBio: Folds
+15:52:27 - ABOUDEY: Calls €0.03
+15:52:32 - mergezkeb25: Raises to €0.30
+15:52:34 - ThomFoub: Calls €0.25
+15:52:39 - scorpion1319: Folds
+15:52:39 - ABOUDEY: Calls €0.25
+*** FLOP *** [4c Js Qs]
+15:52:45 - ABOUDEY: Checks
+15:52:48 - mergezkeb25: Bets €0.85
+15:52:52 - ThomFoub: Calls €0.85
+15:52:58 - ABOUDEY: Folds
+*** TURN *** [4c Js Qs Kh]
+15:53:01 - mergezkeb25: Checks
+15:53:03 - ThomFoub: Checks
+*** RIVER *** [4c Js Qs Kh 5h]
+15:53:10 - mergezkeb25: Checks
+15:53:14 - ThomFoub: Checks
+*** SHOWDOWN ***
+mergezkeb25 shows [Qc Ad] (Pair) [Qs Qc Ad Kh Js]
+ThomFoub shows [6h Th] (High Card) [Kh Qs Js Th 6h]
+*** SUMMARY ***
+mergezkeb25 wins main pot of €2.51
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6TENJ15G42B78NKYM4XGHH6
+Hand ID: 01M6VB90YS1SHSA86VDBEMYSYY
+Date & Time: 2026-11-07 15:50:45 (UTC)
+Table ID: 01M6TENJ15R13B4KNJSVSAAT9E
+Blinds: €0.02/€0.05
+Total Pot: €0.24
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: TheBakerBio (€5.14) [SB]
+Seat 2: ABOUDEY (€1.50) [BB Hero]
+Seat 3: mergezkeb25 (€7.99)
+Seat 4: MaRiE-sTuArT (€5.00)
+Seat 5: ThomFoub (€12.64)
+Seat 6: scorpion1319 (€4.68) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [Jh 3h]
+*** PRE-FLOP ***
+15:50:45 - TheBakerBio: Posts SB €0.02
+15:50:45 - ABOUDEY: Posts BB €0.05
+15:50:48 - mergezkeb25: Folds
+15:50:50 - MaRiE-sTuArT: Folds
+15:50:54 - ThomFoub: Calls €0.05
+15:50:56 - TheBakerBio: Sits in
+15:50:56 - scorpion1319: Folds
+15:51:06 - TheBakerBio: Folds
+15:51:17 - ABOUDEY: Checks
+*** FLOP *** [5c 4s 6c]
+15:51:29 - ABOUDEY: Checks
+15:51:36 - ThomFoub: Checks
+*** TURN *** [5c 4s 6c Ac]
+15:51:47 - ABOUDEY: Checks
+15:51:49 - ThomFoub: Bets €0.12
+15:51:58 - ABOUDEY: Folds
+*** SUMMARY ***
+ThomFoub wins main pot of €0.24
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V6M1V81CFCYXHKY5N7VJ1P
+Hand ID: 01M6VAF1SVV6VGZGGHWEAQMJ3J
+Date & Time: 2026-11-07 15:36:34 (UTC)
+Table ID: 01M6V6M1V8VYJKNM11G8K9XTM1
+Blinds: €0.02/€0.05
+Total Pot: €0.12
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: haraf xdbox (€4.18) [BTN]
+Seat 2: blyet (€10.60) [SB]
+Seat 3: razor360 (€8.06) [BB]
+Seat 4: ABOUDEY (€3.05) [Hero]
+Seat 5: luthor30 (€5.00)
+Seat 6: RBallzz24 (€5.72)
+*** HOLE CARDS ***
+haraf xdbox: [3c 9c]
+razor360: [Kd 6c]
+ABOUDEY: [4h 7h]
+*** PRE-FLOP ***
+15:36:34 - blyet: Posts SB €0.02
+15:36:34 - razor360: Posts BB €0.05
+15:36:39 - blyet: Reconnected
+15:36:39 - ABOUDEY: Folds
+15:36:42 - ABOUDEY: Sits out
+15:36:49 - luthor30: Folds
+15:36:51 - RBallzz24: Folds
+15:36:52 - haraf xdbox: Calls €0.05
+15:36:52 - blyet: Folds
+15:36:55 - razor360: Checks
+*** FLOP *** [Js Qc 7d]
+15:37:00 - razor360: Checks
+15:37:02 - haraf xdbox: Checks
+*** TURN *** [Js Qc 7d 2s]
+15:37:05 - razor360: Checks
+15:37:07 - haraf xdbox: Checks
+*** RIVER *** [Js Qc 7d 2s 7s]
+15:37:10 - razor360: Checks
+15:37:11 - haraf xdbox: Checks
+*** SHOWDOWN ***
+razor360 shows [Kd 6c] (Pair) [7s 7d Kd Qc Js]
+haraf xdbox shows [3c 9c] (Pair) [7s 7d Qc Js 9c]
+*** SUMMARY ***
+razor360 wins main pot of €0.12
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V6M1V81CFCYXHKY5N7VJ1P
+Hand ID: 01M6VAC22ZSXB1ZYBP13T75QRV
+Date & Time: 2026-11-07 15:34:56 (UTC)
+Table ID: 01M6V6M1V8VYJKNM11G8K9XTM1
+Blinds: €0.02/€0.05
+Total Pot: €0.94
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: haraf xdbox (€4.38) [SB]
+Seat 2: blyet (€10.65) [BB]
+Seat 3: razor360 (€8.26)
+Seat 4: ABOUDEY (€3.10) [Hero]
+Seat 5: luthor30 (€5.00)
+Seat 6: RBallzz24 (€5.25) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [Td 9s]
+*** PRE-FLOP ***
+15:34:56 - haraf xdbox: Posts SB €0.02
+15:34:56 - blyet: Posts BB €0.05
+15:35:01 - razor360: Calls €0.05
+15:35:02 - ABOUDEY: Calls €0.05
+15:35:08 - luthor30: Folds
+15:35:13 - RBallzz24: Raises to €0.20
+15:35:14 - haraf xdbox: Calls €0.18
+15:35:19 - blyet: Folds
+15:35:21 - razor360: Calls €0.15
+15:35:43 - ABOUDEY: Folds
+*** FLOP *** [5h 8h 5d]
+15:35:48 - haraf xdbox: Checks
+15:35:49 - razor360: Checks
+15:36:01 - RBallzz24: Checks
+*** TURN *** [5h 8h 5d Qc]
+15:36:07 - haraf xdbox: Checks
+15:36:08 - razor360: Checks
+15:36:23 - RBallzz24: Bets €0.24
+15:36:29 - haraf xdbox: Folds
+15:36:31 - razor360: Folds
+*** SUMMARY ***
+RBallzz24 wins main pot of €0.91
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V6M1V81CFCYXHKY5N7VJ1P
+Hand ID: 01M6VAAQBEJ2YXS6ZQRJHBCXAB
+Date & Time: 2026-11-07 15:34:13 (UTC)
+Table ID: 01M6V6M1V8VYJKNM11G8K9XTM1
+Blinds: €0.02/€0.05
+Total Pot: €1.00
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: haraf xdbox (€4.43) [BB]
+Seat 2: blyet (€10.75)
+Seat 3: razor360 (€8.26)
+Seat 4: ABOUDEY (€3.20) [Hero]
+Seat 5: luthor30 (€5.00) [BTN]
+Seat 6: RBallzz24 (€5.00) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Tc Qh]
+*** PRE-FLOP ***
+15:34:13 - RBallzz24: Posts SB €0.02
+15:34:13 - haraf xdbox: Posts BB €0.05
+15:34:16 - blyet: Raises to €0.10
+15:34:21 - razor360: Folds
+15:34:26 - ABOUDEY: Calls €0.10
+15:34:36 - luthor30: Folds
+15:34:43 - RBallzz24: Raises to €0.75
+15:34:47 - haraf xdbox: Folds
+15:34:49 - blyet: Folds
+15:34:53 - ABOUDEY: Folds
+*** SUMMARY ***
+RBallzz24 wins main pot of €1.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V6M1V81CFCYXHKY5N7VJ1P
+Hand ID: 01M6VA7VMXXZAM4TMFXZX1XE4Y
+Date & Time: 2026-11-07 15:32:39 (UTC)
+Table ID: 01M6V6M1V8VYJKNM11G8K9XTM1
+Blinds: €0.02/€0.05
+Total Pot: €0.80
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: haraf xdbox (€3.92)
+Seat 2: blyet (€10.75)
+Seat 3: razor360 (€8.26)
+Seat 4: ABOUDEY (€3.45) [BTN Hero]
+Seat 5: luthor30 (€5.00) [SB]
+Seat 6: RBallzz24 (€5.00) [BB]
+*** HOLE CARDS ***
+haraf xdbox: [5h 5d]
+ABOUDEY: [9c Kd]
+luthor30: [3c 3h]
+*** PRE-FLOP ***
+15:32:39 - luthor30: Posts SB €0.02
+15:32:39 - RBallzz24: Posts BB €0.05
+15:32:42 - haraf xdbox: Calls €0.05
+15:32:42 - blyet: Folds
+15:32:47 - razor360: Folds
+15:32:51 - ABOUDEY: Calls €0.05
+15:32:56 - luthor30: Raises to €0.25
+15:32:58 - RBallzz24: Folds
+15:33:00 - haraf xdbox: Calls €0.20
+15:33:09 - ABOUDEY: Calls €0.20
+*** FLOP *** [6s Th Qs]
+15:33:13 - luthor30: Checks
+15:33:16 - haraf xdbox: Checks
+15:33:23 - ABOUDEY: Checks
+*** TURN *** [6s Th Qs 4h]
+15:33:38 - luthor30: Checks
+15:33:41 - haraf xdbox: Checks
+15:33:52 - ABOUDEY: Checks
+*** RIVER *** [6s Th Qs 4h 7s]
+15:34:01 - luthor30: Checks
+15:34:05 - haraf xdbox: Checks
+15:34:07 - ABOUDEY: Checks
+*** SHOWDOWN ***
+luthor30 shows [3c 3h] (Pair) [3h 3c Qs Th 7s]
+haraf xdbox shows [5h 5d] (Pair) [5h 5d Qs Th 7s]
+ABOUDEY shows [9c Kd] (High Card) [Kd Qs Th 9c 7s]
+*** SUMMARY ***
+haraf xdbox wins main pot of €0.76
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V6M1V81CFCYXHKY5N7VJ1P
+Hand ID: 01M6VA3Q6VXEM7FSAAVJJ9274R
+Date & Time: 2026-11-07 15:30:23 (UTC)
+Table ID: 01M6V6M1V8VYJKNM11G8K9XTM1
+Blinds: €0.02/€0.05
+Total Pot: €3.65
+Rake: €0.20
+*** PLAYERS ***
+Seat 1: haraf xdbox (€3.97)
+Seat 2: blyet (€11.10)
+Seat 3: razor360 (€9.71) [BTN]
+Seat 4: ABOUDEY (€1.45) [SB Hero]
+Seat 5: luthor30 (€5.00) [BB]
+Seat 6: RBallzz24 (€5.00)
+*** HOLE CARDS ***
+razor360: [Ts Qs]
+ABOUDEY: [Ah Qd]
+*** PRE-FLOP ***
+15:30:23 - ABOUDEY: Posts SB €0.02
+15:30:23 - luthor30: Posts BB €0.05
+15:30:26 - RBallzz24: Folds
+15:30:28 - haraf xdbox: Calls €0.05
+15:30:31 - blyet: Raises to €0.20
+15:30:36 - razor360: Raises to €0.35
+15:30:46 - ABOUDEY: Calls €0.33
+15:30:59 - luthor30: Calls €0.30
+15:31:04 - haraf xdbox: Folds
+15:31:07 - blyet: Calls €0.15
+*** FLOP *** [Ac 6c Ad]
+15:31:25 - ABOUDEY: Checks
+15:31:34 - luthor30: Checks
+15:31:34 - blyet: Checks
+15:31:38 - razor360: Checks
+*** TURN *** [Ac 6c Ad 5s]
+15:31:53 - ABOUDEY: Checks
+15:32:02 - luthor30: Checks
+15:32:04 - blyet: Checks
+15:32:11 - razor360: Bets €0.50
+15:32:14 - ABOUDEY: Calls €0.50
+15:32:15 - luthor30: Folds
+15:32:17 - blyet: Folds
+*** RIVER *** [Ac 6c Ad 5s Qh]
+15:32:29 - ABOUDEY: Bets €0.60 and is all-in
+15:32:32 - razor360: Calls €0.60
+*** SHOWDOWN ***
+ABOUDEY shows [Ah Qd] (Full House) [Ah Ad Ac Qh Qd]
+razor360 shows [Ts Qs] (Two Pair) [Ad Ac Qs Qh Ts]
+*** SUMMARY ***
+ABOUDEY wins main pot of €3.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M6V6M1V81CFCYXHKY5N7VJ1P
+Hand ID: 01M6VA2H0JKESQWKKMACMFFM16
+Date & Time: 2026-11-07 15:29:44 (UTC)
+Table ID: 01M6V6M1V8VYJKNM11G8K9XTM1
+Blinds: €0.02/€0.05
+Total Pot: €1.60
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: haraf xdbox (€4.02)
+Seat 2: blyet (€11.45) [BTN]
+Seat 3: razor360 (€9.30) [SB]
+Seat 4: ABOUDEY (€1.50) [BB Hero]
+Seat 5: luthor30 (€5.00)
+Seat 6: RBallzz24 (€5.00)
+*** HOLE CARDS ***
+ABOUDEY: [Kh 4s]
+*** PRE-FLOP ***
+15:29:44 - razor360: Posts SB €0.02
+15:29:44 - ABOUDEY: Posts BB €0.05
+15:29:53 - luthor30: Folds
+15:29:56 - RBallzz24: Folds
+15:29:58 - haraf xdbox: Calls €0.05
+15:30:00 - blyet: Raises to €0.20
+15:30:02 - razor360: Raises to €0.35
+15:30:06 - ABOUDEY: Folds
+15:30:06 - haraf xdbox: Folds
+15:30:08 - blyet: Calls €0.15
+*** FLOP *** [6c 3h 9h]
+15:30:17 - razor360: Bets €0.80
+15:30:20 - blyet: Folds
+*** SUMMARY ***
+razor360 wins main pot of €1.56

@@ -3,6 +3,13 @@
     RandomAgent      joue au hasard (fold / call / relance)
     CallingStation   paie tout, ne relance jamais
     TightAggressive  regles simples : ne joue que ses bonnes mains, et les mise
+    Profils types (ProfileAgent, regles par quelques parametres de style) :
+      Rock           top 8 % des mains, aucun bluff
+      TAG            ~20 % des mains, mise ses mains fortes, bluffe ~25 % du temps
+      LAG            un tiers des mains, relance beaucoup, bluffe ~45 % du temps
+      LooseStation   la moitie des mains, suit tout, ne relance presque jamais
+      Maniac         relance preflop 85 % du temps, mise systematiquement
+      Shover         tapis preflop a chaque main
     SolverAgent      le moteur actuel (backend.gto_engine.solver)
     LegacyAgent      le moteur d'origine, avant les phases 1 a 3 (legacy_solver)
 """
@@ -81,6 +88,146 @@ class TightAggressive:
         if strong:
             return ("raise", 0.66 * v.pot)
         return ("call",)
+
+
+# ---------------------------------------------------------------- profils de joueurs
+_RANKING = None
+
+
+def hand_percentile(hand):
+    """Rang preflop d'une main (0 = AA, 1 = la pire), pondere par le nombre de combos.
+
+    Classement par equite contre une main aleatoire, calcule une fois par processus.
+    """
+    global _RANKING
+    if _RANKING is None:
+        eqs = eq.class_equities([], 1, None, iters_per_class=2000, rng=np.random.default_rng(7))
+        order = sorted(eqs, key=lambda h: -eqs[h])
+        n_combos = {h: 6 if len(h) == 2 else 4 if h[2] == "s" else 12 for h in order}
+        _RANKING, seen = {}, 0
+        for h in order:
+            _RANKING[h] = (seen + n_combos[h] / 2) / 1326     # milieu de la tranche de la main
+            seen += n_combos[h]
+    return _RANKING[hand_class(*hand)]
+
+
+def _strength(v):
+    """Force postflop : 'forte' (top paire et mieux), 'paire', 'tirage' ou 'rien'."""
+    rank = eq.hand_rank(v.hero, v.board)
+    cat, own = rank["category"], rank["category"] >= 1 and not rank["board_plays"]
+    if own and cat >= 2:
+        return "forte"
+    if own and cat == 1:
+        hi = max(eq.card_to_int(c) // 4 for c in v.board)
+        pocket = v.hero[0][0] == v.hero[1][0]
+        if any(eq.card_to_int(c) // 4 >= hi for c in v.hero) or (
+                pocket and eq.card_to_int(v.hero[0]) // 4 > hi):
+            return "forte"
+        return "paire"
+    if rank["draws"] and v.street != "river":
+        return "tirage"
+    return "rien"
+
+
+class ProfileAgent:
+    """Adversaire type, regle par quelques parametres de style.
+
+    play     part des mains jouees preflop (les meilleures d'abord)
+    open     probabilite de relancer (plutot que suivre) quand personne n'a relance
+    reraise  part de sa range jouee qui relance face a une relance
+    value    probabilite de miser une main forte postflop
+    bluff    probabilite de miser sans main forte (tirage ou rien)
+    raise_v  probabilite de relancer une main forte face a une mise
+    station  suit toutes les mises postflop, ne relance jamais
+    shove    tapis preflop a chaque main
+    """
+    name = "profil"
+    PARAMS = dict(play=0.2, open=1.0, reraise=0.3, value=0.9, bluff=0.25, raise_v=0.5,
+                  station=False, shove=False, bet_size=0.66)
+
+    def __init__(self, seed=0):
+        self.rng = np.random.default_rng(seed)
+        self.p = dict(ProfileAgent.PARAMS, **self.PARAMS)
+
+    def _raise_to(self, v, to):
+        return ("raise", min(max(to, v.min_raise_to), v.max_raise_to))
+
+    def act(self, v):
+        p, roll = self.p, self.rng.random()
+        if v.street == "preflop":
+            return self._preflop(v, p, roll)
+        s = _strength(v)
+        if v.to_call <= 0:                                  # premier a parler ou checke
+            if (s == "forte" and roll < p["value"]) or (s != "forte" and roll < p["bluff"]):
+                return self._raise_to(v, v.my_bet + p["bet_size"] * v.pot)
+            return ("call",)
+        if p["station"]:
+            return ("call",)
+        price = v.to_call / (v.pot + v.to_call)
+        if s == "forte":
+            return self._raise_to(v, 3.0 * v.opp_bet) if roll < p["raise_v"] else ("call",)
+        if s != "paire" and roll < p["bluff"] * 0.3:         # relance-bluff, rare
+            return self._raise_to(v, 3.0 * v.opp_bet)
+        if s == "paire" and price <= (0.20 if p["play"] < 0.1 else 0.33):
+            return ("call",)
+        if s == "tirage" and price <= 0.30:
+            return ("call",)
+        return ("fold",)
+
+    def _preflop(self, v, p, roll):
+        if p["shove"]:
+            return ("raise", v.max_raise_to)
+        pct = hand_percentile(v.hero)
+        if pct > p["play"]:
+            return ("fold",) if v.to_call > 0 else ("call",)
+        if not v.preflop_raises:                            # personne n'a relance
+            if roll < p["open"]:
+                return self._raise_to(v, 2.5 if v.position == "BTN" else 3.5)
+            return ("call",)
+        if pct <= p["play"] * p["reraise"]:
+            return self._raise_to(v, 3.0 * v.opp_bet)
+        # Gros tapis a payer : seuls les meilleurs paient (sauf la calling station).
+        if v.to_call > 0.3 * (v.stack + v.my_bet) and not p["station"] and pct > 0.06:
+            return ("fold",)
+        return ("call",)
+
+
+class Rock(ProfileAgent):
+    """Ne joue que le top 8 % des mains, mise ses mains fortes, ne bluffe jamais."""
+    name = "rock"
+    PARAMS = dict(play=0.08, open=1.0, reraise=0.5, value=0.8, bluff=0.0, raise_v=0.4)
+
+
+class TAG(ProfileAgent):
+    """Serre-agressif : ~20 % des mains, mise ses mains fortes, bluffe ~25 % du temps."""
+    name = "TAG"
+    PARAMS = dict(play=0.20, open=1.0, reraise=0.3, value=0.9, bluff=0.25, raise_v=0.5)
+
+
+class LAG(ProfileAgent):
+    """Large-agressif : un tiers des mains, relance beaucoup, bluffe presque une fois sur deux."""
+    name = "LAG"
+    PARAMS = dict(play=0.33, open=1.0, reraise=0.35, value=0.95, bluff=0.45, raise_v=0.7)
+
+
+class LooseStation(ProfileAgent):
+    """Calling station : la moitie des mains, suit tout, ne relance presque jamais."""
+    name = "calling station large"
+    PARAMS = dict(play=0.50, open=0.1, reraise=0.0, value=0.3, bluff=0.0, raise_v=0.0,
+                  station=True)
+
+
+class Maniac(ProfileAgent):
+    """Relance preflop 85 % du temps et mise systematiquement postflop."""
+    name = "maniac"
+    PARAMS = dict(play=1.0, open=0.85, reraise=0.5, value=1.0, bluff=1.0, raise_v=0.9,
+                  bet_size=1.0)
+
+
+class Shover(ProfileAgent):
+    """Tapis preflop a chaque main."""
+    name = "shover"
+    PARAMS = dict(shove=True)
 
 
 class _EngineAgent:
@@ -180,6 +327,12 @@ AGENTS = {
     "serre-agressif": TightAggressive,
     "origine": LegacyAgent,
     "actuel": SolverAgent,
+    "rock": Rock,
+    "tag": TAG,
+    "lag": LAG,
+    "station-large": LooseStation,
+    "maniac": Maniac,
+    "shover": Shover,
 }
 
 

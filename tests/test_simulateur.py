@@ -133,3 +133,71 @@ def test_reproductible():
     g1 = G.duplicate_match(A.make("actuel", seed=1), A.make("aleatoire", seed=2), range(5))
     g2 = G.duplicate_match(A.make("actuel", seed=1), A.make("aleatoire", seed=2), range(5))
     assert g1 == g2
+
+
+# ---------------------------------------------------------------- profils types
+class Spy:
+    """Enregistre la premiere decision preflop d'un agent (sans changer son jeu)."""
+
+    def __init__(self, agent):
+        self.agent, self.first = agent, None
+
+    def act(self, v):
+        a = self.agent.act(v)
+        if self.first is None and v.street == "preflop":
+            self.first = (v.position, bool(v.preflop_raises), a[0], a[1] if len(a) > 1 else None,
+                          v.max_raise_to)
+        return a
+
+
+def _profil_preflop(name, n=600):
+    """Part des mains jouees (VPIP) et des relances quand personne n'a relance, au bouton."""
+    vpip = raised = 0
+    for seed in range(n):
+        h0, h1, board = G.deal(seed)
+        spy = Spy(A.make(name, seed=seed))
+        G.play_hand([spy, A.CallingStation()], [h0, h1], board, button=0)
+        pos, faced, act, to, max_to = spy.first
+        vpip += act != "fold"
+        raised += act == "raise"
+    return vpip / n, raised / n
+
+
+def test_classement_preflop_coherent():
+    assert A.hand_percentile(["Ah", "Ad"]) < 0.01
+    assert A.hand_percentile(["7c", "2d"]) > 0.95
+    assert A.hand_percentile(["Ks", "Qs"]) < A.hand_percentile(["Kd", "Qc"])
+
+
+@pytest.mark.parametrize("name, cible", [("rock", 0.08), ("tag", 0.20), ("lag", 0.33),
+                                         ("station-large", 0.50)])
+def test_profils_jouent_la_bonne_part_des_mains(name, cible):
+    vpip, _ = _profil_preflop(name)
+    assert vpip == pytest.approx(cible, abs=0.04)
+
+
+def test_maniac_relance_85_pour_cent():
+    vpip, raised = _profil_preflop("maniac")
+    assert vpip == 1.0
+    assert raised == pytest.approx(0.85, abs=0.05)
+
+
+def test_station_large_ne_relance_presque_jamais():
+    _, raised = _profil_preflop("station-large")
+    assert raised < 0.10
+
+
+def test_shover_fait_tapis_a_chaque_main():
+    for seed in range(20):
+        h0, h1, board = G.deal(seed)
+        spy = Spy(A.make("shover", seed=seed))
+        G.play_hand([spy, A.CallingStation()], [h0, h1], board, button=0)
+        assert spy.first[2] == "raise" and spy.first[3] == spy.first[4]
+
+
+@pytest.mark.parametrize("name", ["rock", "tag", "lag", "station-large", "maniac", "shover"])
+def test_profils_jouent_des_mains_legales(name):
+    """Contre l'aleatoire et contre eux-memes : somme nulle, gains bornes, aucune erreur."""
+    for opp in (A.RandomAgent(3), A.make(name, seed=4)):
+        g = G.duplicate_match(A.make(name, seed=1), opp, range(30))
+        assert len(g) == 30 and all(abs(x) <= 100 for x in g)

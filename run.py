@@ -32,7 +32,7 @@ def main():
     src.add_argument("--window", help="partie du titre de la fenetre a capturer")
     src.add_argument("--region", type=int, nargs=4, metavar=("LEFT", "TOP", "W", "H"))
     src.add_argument("--image", help="image fixe a analyser en boucle (tests / rejeu)")
-    ap.add_argument("--host", default="127.0.0.1")
+    ap.add_argument("--host", default="0.0.0.0")
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--fps", type=float, default=20, help="cadence du flux video")
     # Sans option, les valeurs retenues au dernier lancement (opengto_settings.json)

@@ -26,7 +26,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from backend.sim import agents as A  # noqa: E402
 from backend.sim import engine as G  # noqa: E402
 
-OPPONENTS = ["aleatoire", "calling-station", "serre-agressif", "origine"]
+OPPONENTS = ["aleatoire", "calling-station", "serre-agressif", "origine",
+             "rock", "tag", "lag", "station-large", "maniac", "shover"]
 
 
 def _chunk(args):

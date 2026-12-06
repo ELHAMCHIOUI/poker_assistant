@@ -1,0 +1,966 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735W8ZZ5SBRWR2407N3Y3WC
+Date & Time: 2026-11-10 16:50:20 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.30
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: spules (€7.20)
+Seat 2: Shalashaska1 (€5.64) [BTN]
+Seat 3: MaRiE-sTuArT (€5.00) [SB]
+Seat 4: ABOUDEY (€5.45) [BB Hero]
+Seat 5: Enker (€5.00)
+Seat 6: dj7 (€4.92)
+*** HOLE CARDS ***
+Shalashaska1: [3s 3d]
+ABOUDEY: [Jd 5d]
+*** PRE-FLOP ***
+16:50:20 - MaRiE-sTuArT: Posts SB €0.02
+16:50:20 - ABOUDEY: Posts BB €0.05
+16:50:28 - Enker: Folds
+16:50:31 - dj7: Folds
+16:50:34 - spules: Folds
+16:50:35 - Shalashaska1: Raises to €0.14
+16:50:43 - MaRiE-sTuArT: Folds
+16:50:45 - ABOUDEY: Calls €0.09
+*** FLOP *** [6h Ac 2d]
+16:50:51 - ABOUDEY: Checks
+16:50:51 - Shalashaska1: Checks
+*** TURN *** [6h Ac 2d Qh]
+16:50:54 - ABOUDEY: Checks
+16:50:54 - Shalashaska1: Disconnected
+16:51:05 - Shalashaska1: Reconnected
+16:51:10 - Shalashaska1: Checks
+*** RIVER *** [6h Ac 2d Qh 4s]
+16:51:13 - ABOUDEY: Checks
+16:51:18 - Shalashaska1: Checks
+*** SHOWDOWN ***
+ABOUDEY shows [Jd 5d] (High Card) [Ac Qh Jd 6h 5d]
+Shalashaska1 shows [3s 3d] (Pair) [3s 3d Ac Qh 6h]
+*** SUMMARY ***
+Shalashaska1 wins main pot of €0.29
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735TJKCY44RB8F8XZVPXD5G
+Date & Time: 2026-11-10 16:49:25 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.49
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: spules (€7.20) [BTN]
+Seat 2: Shalashaska1 (€5.66) [SB]
+Seat 3: MaRiE-sTuArT (€5.00) [BB]
+Seat 4: ABOUDEY (€5.29) [Hero]
+Seat 5: Enker (€5.07)
+Seat 6: dj7 (€4.92)
+*** HOLE CARDS ***
+ABOUDEY: [Qd 3h]
+*** PRE-FLOP ***
+16:49:25 - Shalashaska1: Posts SB €0.02
+16:49:25 - MaRiE-sTuArT: Posts BB €0.05
+16:49:29 - ABOUDEY: Raises to €0.10
+16:49:41 - Enker: Calls €0.10
+16:49:50 - dj7: Folds
+16:49:56 - spules: Folds
+16:49:56 - Shalashaska1: Folds
+16:49:57 - MaRiE-sTuArT: Folds
+*** FLOP *** [3d Qs 8c]
+16:50:01 - ABOUDEY: Checks
+16:50:06 - Enker: Checks
+*** TURN *** [3d Qs 8c 8d]
+16:50:14 - Shalashaska1: Reconnected
+16:50:15 - ABOUDEY: Bets €0.22
+16:50:17 - Enker: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of €0.48
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735R2J9E92SCAMGEWXM1A16
+Date & Time: 2026-11-10 16:48:03 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.22
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: spules (€7.22) [SB]
+Seat 2: Shalashaska1 (€5.71) [BB]
+Seat 3: MaRiE-sTuArT (€5.00)
+Seat 4: ABOUDEY (€5.29) [Hero]
+Seat 5: Enker (€5.00)
+Seat 6: dj7 (€4.92) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [2h Tc]
+*** PRE-FLOP ***
+16:48:03 - spules: Posts SB €0.02
+16:48:03 - Shalashaska1: Posts BB €0.05
+16:48:05 - MaRiE-sTuArT: Folds
+16:48:06 - ABOUDEY: Folds
+16:48:12 - Enker: Raises to €0.15
+16:49:02 - dj7: Sits out
+16:49:02 - dj7: Folds
+16:49:07 - dj7: Sits in
+16:49:21 - spules: Folds
+16:49:21 - Shalashaska1: Folds
+*** SUMMARY ***
+Enker wins main pot of €0.22
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735NMH0MM3STNADZ5TYZHGR
+Date & Time: 2026-11-10 16:46:43 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.52
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: spules (€7.03) [BB]
+Seat 2: Shalashaska1 (€5.71)
+Seat 3: MaRiE-sTuArT (€5.00)
+Seat 4: ABOUDEY (€5.44) [Hero]
+Seat 5: Enker (€5.00) [BTN]
+Seat 6: dj7 (€4.97) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [8h 6h]
+*** PRE-FLOP ***
+16:46:43 - dj7: Posts SB €0.02
+16:46:43 - spules: Posts BB €0.05
+16:46:45 - Shalashaska1: Folds
+16:46:56 - Enker: Sits in
+16:46:57 - MaRiE-sTuArT: Folds
+16:46:57 - ABOUDEY: Calls €0.05
+16:46:59 - Enker: Folds
+16:47:12 - dj7: Calls €0.03
+16:47:20 - spules: Raises to €0.15
+16:47:26 - ABOUDEY: Calls €0.10
+16:47:32 - Enker: Sits in
+16:47:36 - dj7: Folds
+*** FLOP *** [Ah 2s 4c]
+16:47:49 - spules: Bets €0.17
+16:47:59 - ABOUDEY: Folds
+*** SUMMARY ***
+spules wins main pot of €0.51
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735JFN5KJV36DBM0XAQVRGG
+Date & Time: 2026-11-10 16:44:59 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.74
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: spules (€7.03)
+Seat 2: Shalashaska1 (€5.44)
+Seat 3: MaRiE-sTuArT (€5.00)
+Seat 4: ABOUDEY (€5.44) [BTN Hero]
+Seat 5: Enker (€5.05) [SB]
+Seat 6: dj7 (€5.02) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [7d 4s]
+*** PRE-FLOP ***
+16:44:59 - Enker: Posts SB €0.02
+16:44:59 - dj7: Posts BB €0.05
+16:45:05 - Enker: Sits in
+16:45:06 - Enker: Sits in
+16:45:21 - spules: Sits out
+16:45:21 - spules: Folds
+16:45:22 - Shalashaska1: Raises to €0.14
+16:45:24 - MaRiE-sTuArT: Folds
+16:45:24 - ABOUDEY: Folds
+16:45:25 - Enker: Calls €0.12
+16:45:30 - spules: Sits in
+16:45:42 - dj7: Folds
+*** FLOP *** [Qh 9s 6c]
+16:45:46 - Enker: Checks
+16:45:48 - Shalashaska1: Bets €0.11
+16:45:50 - Enker: Calls €0.11
+*** TURN *** [Qh 9s 6c 9h]
+16:45:54 - Enker: Checks
+16:45:54 - Shalashaska1: Checks
+*** RIVER *** [Qh 9s 6c 9h 2s]
+16:45:57 - Enker: Checks
+16:45:59 - Shalashaska1: Bets €0.19
+16:46:39 - Enker: Folds
+*** SUMMARY ***
+Shalashaska1 wins main pot of €0.71
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735HFAYZKZ30YH09QHBMTGM
+Date & Time: 2026-11-10 16:44:26 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.22
+Rake: €0.00
+*** PLAYERS ***
+Seat 2: Shalashaska1 (€5.44)
+Seat 3: MaRiE-sTuArT (€5.00) [BTN]
+Seat 4: ABOUDEY (€5.46) [SB Hero]
+Seat 5: Enker (€5.10) [BB]
+Seat 6: dj7 (€4.95)
+*** HOLE CARDS ***
+ABOUDEY: [4s Jh]
+*** PRE-FLOP ***
+16:44:26 - ABOUDEY: Posts SB €0.02
+16:44:26 - Enker: Posts BB €0.05
+16:44:44 - dj7: Raises to €0.15
+16:44:44 - Shalashaska1: Folds
+16:44:47 - MaRiE-sTuArT: Folds
+16:44:49 - ABOUDEY: Folds
+16:44:56 - Enker: Folds
+*** SUMMARY ***
+dj7 wins main pot of €0.22
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735FB41Y3TYK3RA5FTN402C
+Date & Time: 2026-11-10 16:43:16 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.60
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: spules (€6.75)
+Seat 2: Shalashaska1 (€5.44) [BTN]
+Seat 3: MaRiE-sTuArT (€5.00) [SB]
+Seat 4: ABOUDEY (€5.56) [BB Hero]
+Seat 5: Enker (€5.10)
+Seat 6: dj7 (€5.05)
+*** HOLE CARDS ***
+ABOUDEY: [Qs 9h]
+*** PRE-FLOP ***
+16:43:16 - MaRiE-sTuArT: Posts SB €0.02
+16:43:16 - ABOUDEY: Posts BB €0.05
+16:43:20 - Enker: Folds
+16:43:21 - MaRiE-sTuArT: Sits in
+16:43:22 - spules: Sits in
+16:43:24 - dj7: Calls €0.05
+16:43:27 - spules: Raises to €0.10
+16:43:27 - Shalashaska1: Folds
+16:43:29 - spules: Sits in
+16:43:37 - MaRiE-sTuArT: Calls €0.08
+16:43:37 - ABOUDEY: Calls €0.05
+16:43:45 - dj7: Calls €0.05
+*** FLOP *** [4s Jc 7d]
+16:43:53 - spules: Sits in
+16:43:53 - MaRiE-sTuArT: Checks
+16:43:56 - ABOUDEY: Checks
+16:44:03 - dj7: Checks
+16:44:14 - spules: Bets €0.20
+16:44:19 - MaRiE-sTuArT: Folds
+16:44:19 - ABOUDEY: Folds
+16:44:23 - dj7: Folds
+*** SUMMARY ***
+spules wins main pot of €0.58
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735DQBTZ4A62X36DPZZYG3F
+Date & Time: 2026-11-10 16:42:23 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.36
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: spules (€6.75) [BTN]
+Seat 2: Shalashaska1 (€5.46) [SB]
+Seat 3: MaRiE-sTuArT (€5.00) [BB]
+Seat 4: ABOUDEY (€5.38) [Hero]
+Seat 5: Enker (€5.10)
+Seat 6: dj7 (€5.05)
+*** HOLE CARDS ***
+MaRiE-sTuArT: [Ah Kh]
+ABOUDEY: [9c Tc]
+*** PRE-FLOP ***
+16:42:23 - Shalashaska1: Posts SB €0.02
+16:42:23 - MaRiE-sTuArT: Posts BB €0.05
+16:42:26 - ABOUDEY: Calls €0.05
+16:42:28 - Enker: Folds
+16:42:28 - dj7: Folds
+16:42:33 - spules: Folds
+16:42:33 - Shalashaska1: Folds
+16:42:36 - MaRiE-sTuArT: Raises to €0.17
+16:42:37 - ABOUDEY: Calls €0.12
+*** FLOP *** [Qh 8c Td]
+16:42:43 - MaRiE-sTuArT: Checks
+16:42:44 - ABOUDEY: Checks
+*** TURN *** [Qh 8c Td 7d]
+16:42:55 - MaRiE-sTuArT: Checks
+16:43:02 - ABOUDEY: Checks
+*** RIVER *** [Qh 8c Td 7d Qd]
+16:43:09 - MaRiE-sTuArT: Checks
+16:43:10 - ABOUDEY: Checks
+*** SHOWDOWN ***
+MaRiE-sTuArT shows [Ah Kh] (Pair) [Qh Qd Ah Kh Td]
+ABOUDEY shows [9c Tc] (Two Pair) [Qh Qd Td Tc 9c]
+*** SUMMARY ***
+ABOUDEY wins main pot of €0.35
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735CRCHTKKTQTR929KBJ4QJ
+Date & Time: 2026-11-10 16:41:52 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.24
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: spules (€6.77) [SB]
+Seat 2: Shalashaska1 (€5.51) [BB]
+Seat 3: MaRiE-sTuArT (€5.00)
+Seat 4: ABOUDEY (€5.38) [Hero]
+Seat 5: Enker (€5.03)
+Seat 6: dj7 (€5.05) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [7d 8h]
+*** PRE-FLOP ***
+16:41:52 - spules: Posts SB €0.02
+16:41:52 - Shalashaska1: Posts BB €0.05
+16:41:56 - MaRiE-sTuArT: Folds
+16:41:56 - ABOUDEY: Folds
+16:41:58 - Enker: Sits in
+16:41:59 - Enker: Raises to €0.17
+16:42:05 - dj7: Folds
+16:42:15 - spules: Sits in
+16:42:20 - spules: Folds
+16:42:20 - Shalashaska1: Folds
+*** SUMMARY ***
+Enker wins main pot of €0.24
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M735BSMQ1CMHEAA3QCX4D1CB
+Date & Time: 2026-11-10 16:41:20 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.41
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: spules (€6.82) [BB]
+Seat 2: Shalashaska1 (€5.51)
+Seat 3: MaRiE-sTuArT (€5.00)
+Seat 4: ABOUDEY (€5.31) [Hero]
+Seat 5: Enker (€5.03) [BTN]
+Seat 6: dj7 (€5.07) [SB]
+*** HOLE CARDS ***
+ABOUDEY: [Qh Qd]
+*** PRE-FLOP ***
+16:41:20 - dj7: Posts SB €0.02
+16:41:20 - spules: Posts BB €0.05
+16:41:27 - Shalashaska1: Folds
+16:41:33 - MaRiE-sTuArT: Folds
+16:41:41 - ABOUDEY: Raises to €0.34
+16:41:41 - Enker: Folds
+16:41:43 - dj7: Folds
+16:41:48 - spules: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of €0.41
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M7359KV0PTDS2DV7B1M4A8ZY
+Date & Time: 2026-11-10 16:40:09 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.17
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: spules (€6.82)
+Seat 2: Shalashaska1 (€5.51)
+Seat 3: MaRiE-sTuArT (€5.00)
+Seat 4: ABOUDEY (€5.36) [BTN Hero]
+Seat 5: Enker (€5.05) [SB]
+Seat 6: dj7 (€5.00) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [8d 9c]
+*** PRE-FLOP ***
+16:40:09 - Enker: Posts SB €0.02
+16:40:09 - dj7: Posts BB €0.05
+16:40:22 - spules: Folds
+16:40:22 - Shalashaska1: Folds
+16:40:24 - spules: Sits in
+16:40:26 - MaRiE-sTuArT: Folds
+16:40:26 - ABOUDEY: Calls €0.05
+16:40:26 - Enker: Folds
+16:40:30 - spules: Sits in
+16:40:34 - dj7: Checks
+*** FLOP *** [Qd Ts Td]
+16:40:47 - dj7: Checks
+16:40:47 - ABOUDEY: Checks
+*** TURN *** [Qd Ts Td 2c]
+16:40:54 - Enker: Sits in
+16:41:02 - dj7: Checks
+16:41:02 - ABOUDEY: Checks
+*** RIVER *** [Qd Ts Td 2c 6c]
+16:41:15 - dj7: Bets €0.05
+16:41:17 - ABOUDEY: Folds
+*** SUMMARY ***
+dj7 wins main pot of €0.17
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M7358JFBE7HHJH58H8R6G68T
+Date & Time: 2026-11-10 16:39:35 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.20
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: spules (€6.82)
+Seat 2: Shalashaska1 (€5.51)
+Seat 3: MaRiE-sTuArT (€5.00) [BTN]
+Seat 4: ABOUDEY (€5.41) [SB Hero]
+Seat 5: Enker (€5.00) [BB]
+*** HOLE CARDS ***
+ABOUDEY: [4h 9d]
+*** PRE-FLOP ***
+16:39:35 - ABOUDEY: Posts SB €0.02
+16:39:35 - Enker: Posts BB €0.05
+16:39:39 - spules: Folds
+16:39:39 - Shalashaska1: Folds
+16:40:00 - MaRiE-sTuArT: Folds
+16:40:00 - ABOUDEY: Calls €0.03
+16:40:02 - Enker: Raises to €0.15
+16:40:05 - ABOUDEY: Folds
+*** SUMMARY ***
+Enker wins main pot of €0.20
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M7355W9YJY3MFMM03QE5BJJJ
+Date & Time: 2026-11-10 16:38:06 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €6.88
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: spules (€4.94)
+Seat 2: Shalashaska1 (€5.51) [BTN]
+Seat 3: MaRiE-sTuArT (€5.02) [SB]
+Seat 4: ABOUDEY (€5.46) [BB Hero]
+Seat 5: Enker (€5.15)
+*** HOLE CARDS ***
+ABOUDEY: [4c Qs]
+*** PRE-FLOP ***
+16:38:06 - MaRiE-sTuArT: Posts SB €0.02
+16:38:06 - ABOUDEY: Posts BB €0.05
+16:38:13 - Enker: Raises to €0.24
+16:38:23 - spules: Raises to €0.60
+16:38:46 - Shalashaska1: Folds
+16:38:55 - MaRiE-sTuArT: Folds
+16:38:55 - ABOUDEY: Folds
+16:38:58 - Enker: Calls €0.36
+*** FLOP *** [4d 6s Kc]
+16:39:06 - Enker: Bets €1.27
+16:39:10 - MaRiE-sTuArT: Sits in
+16:39:17 - spules: Raises to €4.34 and is all-in
+16:39:20 - spules: Sits in
+16:39:31 - Enker: Folds
+*** SUMMARY ***
+spules wins main pot of €6.82
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M7354T65Y0ZHDHQTED6XZ75S
+Date & Time: 2026-11-10 16:37:31 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €0.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: spules (€4.94) [BTN]
+Seat 2: Shalashaska1 (€5.53) [SB]
+Seat 3: MaRiE-sTuArT (€5.00) [BB]
+Seat 4: ABOUDEY (€5.46) [Hero]
+Seat 5: Enker (€5.15)
+*** HOLE CARDS ***
+ABOUDEY: [6s 2s]
+*** PRE-FLOP ***
+16:37:31 - Shalashaska1: Posts SB €0.02
+16:37:31 - MaRiE-sTuArT: Posts BB €0.05
+16:37:34 - ABOUDEY: Folds
+16:37:35 - MaRiE-sTuArT: Sits in
+16:37:39 - Enker: Folds
+16:37:52 - spules: Folds
+16:38:03 - Shalashaska1: Folds
+*** SUMMARY ***
+MaRiE-sTuArT wins main pot of €0.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M731QEJ8QQ9G2NQ8AA3EGW3R
+Hand ID: 01M7352ZSX2SF5FHGW3BW8E9NA
+Date & Time: 2026-11-10 16:36:32 (UTC)
+Table ID: 01M731QEJ8AXAH5Y4PQ0JDBSZF
+Blinds: €0.02/€0.05
+Total Pot: €1.02
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: spules (€5.34) [SB]
+Seat 2: Shalashaska1 (€5.58) [BB]
+Seat 3: flopi (€2.21)
+Seat 4: ABOUDEY (€5.00) [Hero]
+Seat 5: Enker (€5.15) [BTN]
+*** HOLE CARDS ***
+ABOUDEY: [4h Qd]
+*** PRE-FLOP ***
+16:36:32 - spules: Posts SB €0.02
+16:36:32 - Shalashaska1: Posts BB €0.05
+16:36:32 - ABOUDEY: Posts BB €0.05
+16:36:34 - flopi: Calls €0.05
+16:36:35 - ABOUDEY: Raises to €0.10
+16:36:35 - Enker: Folds
+16:36:44 - spules: Raises to €0.40
+16:36:53 - Shalashaska1: Folds
+16:36:55 - flopi: Folds
+16:36:59 - ABOUDEY: Calls €0.30
+*** FLOP *** [6d 8h 5d]
+16:37:09 - spules: Checks
+16:37:10 - ABOUDEY: Checks
+*** TURN *** [6d 8h 5d Qc]
+16:37:17 - flopi: Sits out
+16:37:17 - spules: Checks
+16:37:24 - spules: Sits in
+16:37:25 - ABOUDEY: Bets €0.12
+16:37:28 - spules: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of €0.98
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718SH1ZDT00D3WMA66QDQJX
+Date & Time: 2026-11-09 23:02:47 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 80/160
+Total Pot: 1040
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (980) [BB]
+Seat 3: ABOUDEY (520) [BTN SB Hero]
+*** HOLE CARDS ***
+jenny974: [Ah 8h]
+ABOUDEY: [Qs Kd]
+*** PRE-FLOP ***
+23:02:47 - ABOUDEY: Posts SB 80
+23:02:47 - jenny974: Posts BB 160
+23:02:50 - ABOUDEY: Raises to 320
+23:02:51 - jenny974: Calls 160
+*** FLOP *** [4h 8s 5s]
+23:02:54 - jenny974: Checks
+23:02:56 - ABOUDEY: Bets 160
+23:02:58 - jenny974: Calls 160
+*** TURN *** [4h 8s 5s 3s]
+23:03:01 - jenny974: Checks
+23:03:02 - ABOUDEY: Bets 40 and is all-in
+23:03:03 - jenny974: Calls 40
+*** RIVER *** [4h 8s 5s 3s 5h]
+*** SHOWDOWN ***
+jenny974 shows [Ah 8h] (Two Pair) [8s 8h 5s 5h Ah]
+ABOUDEY shows [Qs Kd] (Pair) [5s 5h Kd Qs 8s]
+*** SUMMARY ***
+jenny974 wins main pot of 1040
+jenny974 finished 1st and wins 0.80 EUR
+ABOUDEY finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718SC0D2268GRJBJMN7TM7J
+Date & Time: 2026-11-09 23:02:42 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 80/160
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (1060) [BTN SB]
+Seat 3: ABOUDEY (440) [BB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [5d 3s]
+*** PRE-FLOP ***
+23:02:42 - jenny974: Posts SB 80
+23:02:42 - ABOUDEY: Posts BB 160
+23:02:44 - jenny974: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of 240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718S6DQSHX2XK2B1PF7JY0P
+Date & Time: 2026-11-09 23:02:36 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 80/160
+Total Pot: 440
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (1220) [BB]
+Seat 3: ABOUDEY (280) [BTN SB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [3d Ah]
+*** PRE-FLOP ***
+23:02:36 - ABOUDEY: Posts SB 80
+23:02:36 - jenny974: Posts BB 160
+23:02:39 - ABOUDEY: Raises to 280 and is all-in
+23:02:39 - jenny974: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of 440
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718S0K9WHQP98YBVS7AZVRY
+Date & Time: 2026-11-09 23:02:30 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 80/160
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (1300) [BTN SB]
+Seat 3: ABOUDEY (200) [BB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [3d 4d]
+*** PRE-FLOP ***
+23:02:30 - jenny974: Posts SB 80
+23:02:30 - ABOUDEY: Posts BB 160
+23:02:33 - jenny974: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of 240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718R6QMCTS9HSWRW82ZRG0G
+Date & Time: 2026-11-09 23:02:04 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 80/160
+Total Pot: 1300
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (650) [BB]
+Seat 3: ABOUDEY (850) [BTN SB Hero]
+*** HOLE CARDS ***
+jenny974: [Td Jd]
+ABOUDEY: [As Th]
+*** PRE-FLOP ***
+23:02:04 - ABOUDEY: Posts SB 80
+23:02:04 - jenny974: Posts BB 160
+23:02:07 - ABOUDEY: Raises to 320
+23:02:08 - jenny974: Calls 160
+*** FLOP *** [5s Jh 4d]
+23:02:11 - jenny974: Bets 160
+23:02:14 - ABOUDEY: Calls 160
+*** TURN *** [5s Jh 4d 9c]
+23:02:17 - jenny974: Bets 160
+23:02:19 - ABOUDEY: Calls 160
+*** RIVER *** [5s Jh 4d 9c 7d]
+23:02:21 - jenny974: Bets 10 and is all-in
+23:02:23 - ABOUDEY: Calls 10
+*** SHOWDOWN ***
+jenny974 shows [Td Jd] (Pair) [Jh Jd Td 9c 7d]
+ABOUDEY shows [As Th] (High Card) [As Jh Th 9c 7d]
+*** SUMMARY ***
+jenny974 wins main pot of 1300
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718QJANFMEP65J664VK03H2
+Date & Time: 2026-11-09 23:01:43 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 60/120
+Total Pot: 360
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (770) [BTN SB]
+Seat 3: ABOUDEY (730) [BB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [3c 3d]
+*** PRE-FLOP ***
+23:01:43 - jenny974: Posts SB 60
+23:01:43 - ABOUDEY: Posts BB 120
+23:01:46 - jenny974: Calls 60
+23:01:48 - ABOUDEY: Checks
+*** FLOP *** [Kc 2s 5s]
+23:01:51 - ABOUDEY: Checks
+23:01:53 - jenny974: Checks
+*** TURN *** [Kc 2s 5s 5h]
+23:01:55 - ABOUDEY: Checks
+23:01:55 - jenny974: Checks
+*** RIVER *** [Kc 2s 5s 5h Qd]
+23:01:59 - ABOUDEY: Bets 120
+23:02:00 - jenny974: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of 360
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718QBG007FRE6ZXJ94VMASE
+Date & Time: 2026-11-09 23:01:36 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 60/120
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (710) [BB]
+Seat 3: ABOUDEY (790) [BTN SB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [3s Td]
+*** PRE-FLOP ***
+23:01:36 - ABOUDEY: Posts SB 60
+23:01:36 - jenny974: Posts BB 120
+23:01:40 - ABOUDEY: Folds
+*** SUMMARY ***
+jenny974 wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718PGW782JY54W1QW70HW5Y
+Date & Time: 2026-11-09 23:01:09 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 60/120
+Total Pot: 360
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (830) [BTN SB]
+Seat 3: ABOUDEY (670) [BB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [9s Qc]
+*** PRE-FLOP ***
+23:01:09 - jenny974: Posts SB 60
+23:01:09 - ABOUDEY: Posts BB 120
+23:01:12 - jenny974: Calls 60
+23:01:15 - ABOUDEY: Checks
+*** FLOP *** [9h 3h 2h]
+23:01:27 - ABOUDEY: Checks
+23:01:27 - jenny974: Checks
+*** TURN *** [9h 3h 2h 4c]
+23:01:31 - ABOUDEY: Bets 120
+23:01:33 - jenny974: Folds
+*** SUMMARY ***
+ABOUDEY wins main pot of 360
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718NRQATK92QVX4FCK7W3C2
+Date & Time: 2026-11-09 23:00:44 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 60/120
+Total Pot: 830
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (710) [BB]
+Seat 3: ABOUDEY (790) [BTN SB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [Js 3s]
+*** PRE-FLOP ***
+23:00:44 - ABOUDEY: Posts SB 60
+23:00:44 - jenny974: Posts BB 120
+23:00:50 - ABOUDEY: Calls 60
+23:00:51 - jenny974: Checks
+*** FLOP *** [Ts Qd 5h]
+23:00:55 - jenny974: Bets 590 and is all-in
+23:01:05 - ABOUDEY: Folds
+*** SUMMARY ***
+jenny974 wins main pot of 830
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M7183VNZJ29G3AGP4S6RZ898
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01M718MXHDJRWTA562XNV8S49R
+Date & Time: 2026-11-09 23:00:16 (UTC)
+Table ID: 01M7183VP9YE5WQP9FP776X3ZC
+Blinds: 60/120
+Total Pot: 480
+Rake: 0
+*** PLAYERS ***
+Seat 1: jenny974 (590) [BTN SB]
+Seat 3: ABOUDEY (910) [BB Hero]
+*** HOLE CARDS ***
+ABOUDEY: [Ad 9c]
+*** PRE-FLOP ***
+23:00:16 - jenny974: Posts SB 60
+23:00:16 - ABOUDEY: Posts BB 120
+23:00:22 - jenny974: Calls 60
+23:00:33 - ABOUDEY: Checks
+*** FLOP *** [7s Qs 9s]
+23:00:36 - ABOUDEY: Checks
+23:00:38 - jenny974: Bets 240
+23:00:41 - ABOUDEY: Folds
+*** SUMMARY ***
+jenny974 wins main pot of 480

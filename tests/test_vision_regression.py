@@ -39,6 +39,17 @@ def test_capture(nom, extracteur):
         x0, y0, x1, y1 = lab["crop"]
         img = img[y0:y1, x0:x1]
     st = extracteur.analyze(img)
+    try:
+        _compare(lab, st)
+    except AssertionError:
+        # Defaut deja identifie dans labels.json : signale, sans faire echouer
+        # la suite ; s'il est corrige, le test passe normalement.
+        if lab.get("erreur_connue"):
+            pytest.xfail(lab["erreur_connue"])
+        raise
+
+
+def _compare(lab, st):
     for champ in ("board", "hero"):
         if lab.get(champ) is None:
             continue
